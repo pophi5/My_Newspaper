@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bản Tin">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="apple-touch-icon" href="../icon.svg">
+  <title>Bản Tin Ngày 09/12/2026</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --header-bg: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #1f2937;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --header-bg: linear-gradient(135deg, #020617 0%, #172554 100%);
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: var(--header-bg);
+      color: #ffffff;
+      padding: calc(18px + env(safe-area-inset-top)) 16px 20px;
+    }
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .brand-badge {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #bfdbfe;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .theme-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .update-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+      white-space: nowrap;
+    }
+    .update-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(20px, 5vw, 26px);
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    .hero-meta {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .edition-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .edition-tab {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .edition-tab.active {
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }
+    .edition-tab.pending {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+    .tab-time {
+      font-size: 11.5px;
+      opacity: 0.78;
+      font-weight: 500;
+    }
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+      backdrop-filter: blur(8px);
+    }
+    .sticky-nav-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .sticky-nav-inner::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: 0 0 auto;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .nav-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 14px calc(36px + env(safe-area-inset-bottom));
+    }
+    .back-bar {
+      margin-bottom: 14px;
+    }
+    .back-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .edition-panel {
+      display: none;
+    }
+    .edition-panel.active {
+      display: block;
+    }
+    .edition-meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .news-section {
+      margin-bottom: 28px;
+      scroll-margin-top: 66px;
+    }
+    .section-title {
+      font-size: 18px;
+      margin: 0 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .news-body b {
+      color: var(--text);
+    }
+    .item-source {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .source-label {
+      font-weight: 600;
+    }
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .source-link:hover {
+      text-decoration: underline;
+    }
+    .empty-note {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    .archive-box {
+      margin-top: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .archive-title {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .archive-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .archive-chip {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 8px;
+    }
+    .archive-chip.active {
+      color: #ffffff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+  </style>
+  <script>
+    var EDITION_HEADLINES = {"sang": "☀️ BẢN TIN SÁNG — 09/12/2026"};
+    var CURRENT_VERSION = "2026-12-09T06:41:52+07:00";
+    var IS_LIVE_INDEX = false;
+    var _lastCheckMs = 0;
+
+    (function() {
+      var saved = localStorage.getItem("news-theme");
+      var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (preferDark ? "dark" : "light"));
+      if (window.location.search && window.location.search.indexOf("v=") !== -1 && window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", window.location.pathname + window.location.hash);
+      }
+    })();
+    function showToast(msg) {
+      var el = document.getElementById("update-toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(function() { el.classList.remove("show"); }, 2400);
+    }
+    function checkForNewEdition(manual) {
+      if (!IS_LIVE_INDEX || !CURRENT_VERSION) return;
+      var now = Date.now();
+      if (!manual && now - _lastCheckMs < 30000) return;
+      _lastCheckMs = now;
+      fetch("./latest.json?t=" + now, { cache: "no-store" })
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (data && data.version && data.version !== CURRENT_VERSION) {
+            showToast("🔄 Đang cập nhật bản tin mới...");
+            window.location.replace("./index.html?v=" + encodeURIComponent(data.version));
+          } else if (manual) {
+            showToast("✅ Bạn đang xem bản tin mới nhất");
+          }
+        })
+        .catch(function() {
+          if (manual) showToast("⚠️ Không kiểm tra được kết nối mạng");
+        });
+    }
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute("data-theme");
+      var next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("news-theme", next);
+      var btn = document.getElementById("theme-toggle");
+      if (btn) btn.textContent = next === "dark" ? "☀️ Sáng" : "🌙 Tối";
+    }
+    function switchEdition(slot) {
+      document.querySelectorAll(".edition-panel").forEach(function(el) {
+        el.classList.toggle("active", el.getAttribute("data-edition") === slot);
+      });
+      document.querySelectorAll(".edition-tab[data-tab]").forEach(function(btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-tab") === slot);
+      });
+      var h1 = document.getElementById("hero-headline");
+      if (h1 && EDITION_HEADLINES[slot]) {
+        h1.textContent = EDITION_HEADLINES[slot];
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function jumpToSection(secId) {
+      var activePanel = document.querySelector(".edition-panel.active");
+      if (!activePanel) return;
+      var target = activePanel.querySelector('[data-sec="' + secId + '"]');
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    window.addEventListener("DOMContentLoaded", function() {
+      var btn = document.getElementById("theme-toggle");
+      if (btn) {
+        var cur = document.documentElement.getAttribute("data-theme");
+        btn.textContent = cur === "dark" ? "☀️ Sáng" : "🌙 Tối";
+      }
+      if (IS_LIVE_INDEX) {
+        checkForNewEdition(false);
+        document.addEventListener("visibilitychange", function() {
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        });
+        window.addEventListener("pageshow", function(e) {
+          if (e.persisted) checkForNewEdition(false);
+        });
+        window.addEventListener("focus", function() { checkForNewEdition(false); });
+        setInterval(function() {
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        }, 15 * 60 * 1000);
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <span class="brand-badge">Daily News Agent · Sáng 07:00 &amp; Tối 19:30</span>
+        <div class="hero-actions">
+          
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+        </div>
+      </div>
+      <h1 id="hero-headline">☀️ BẢN TIN SÁNG — 09/12/2026</h1>
+      <div class="hero-meta">Cập nhật mới nhất lúc 06:41 · 09/12/2026 (GMT+7) · AI · Kinh tế · Chính trị</div>
+      <div class="edition-tabs" role="tablist" aria-label="Chọn bản tin Sáng hoặc Tối">
+        <button type="button" class="edition-tab active" data-tab="sang" onclick="switchEdition('sang')">☀️ Bản tin Sáng <span class="tab-time">06:41</span></button><button type="button" class="edition-tab pending" disabled title="Chưa tới khung giờ phát hành">🌙 Bản tin Tối <span class="tab-time">19:30</span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Chuyển nhanh chuyên mục">
+    <div class="sticky-nav-inner">
+      <button type="button" class="nav-pill" onclick="jumpToSection('ai')">🤖 AI &amp; Công nghệ</button><button type="button" class="nav-pill" onclick="jumpToSection('economy')">📈 Kinh tế &amp; Tài chính</button><button type="button" class="nav-pill" onclick="jumpToSection('politics')">🌍 Chính trị &amp; Thế giới</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="back-bar"><a href="../index.html">← Quay về bản tin mới nhất</a></div>
+    <div class="edition-panel active" data-edition="sang"><div class="edition-meta-bar"><span>☀️ <b>Bản tin Sáng</b></span><span>Cập nhật 06:41 · 09/12/2026 (GMT+7)</span></div><section data-sec="overview" class="news-section"><h2 class="section-title"><span class="sec-icon">📰</span> Điểm tin nổi bật</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>☀️ BẢN TIN SÁNG — 09/12/2026</b></div></article></div></section><section data-sec="ai" class="news-section"><h2 class="section-title"><span class="sec-icon">🤖</span> I. AI &amp; Công nghệ</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Đan Mạch ra mắt mạng xã hội Theta cạnh tranh với Facebook:</b> Tổ chức Os &amp; Data vừa giới thiệu nền tảng Theta với cam kết hoàn toàn không quảng cáo và phi lợi nhuận, thu hút 30.000 lượt tải ngay ngày đầu và nhận khoản hỗ trợ 3,64 triệu USD cho hai năm đầu.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/dan-mach-phat-trien-ung-dung-moi-canh-tranh-truc-tiep-voi-facebook-post1153333.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Anthropic thắt chặt quy định an toàn, chặn Claude nghiên cứu phá mã:</b> Hãng công nghệ này vừa cập nhật chính sách sử dụng nhằm ngăn chặn người dùng lợi dụng các dòng mô hình tiên tiến như Opus 5.5, Fable 5.2 và Mythos 5.2 để tìm ra các phương thức mới phá vỡ hệ thống mã hóa và an ninh mạng.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" target="_blank" rel="noopener noreferrer">The Verge ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Niantic Spatial công bố mô hình AI lập bản đồ 3D thực tế Vega:</b> Dự án mới này cho phép chuyển đổi dữ liệu từ ảnh, drone và cảm biến thành bản đồ thần kinh cập nhật liên tục, hỗ trợ robot và máy móc định hướng chính xác trong thế giới thực mà không bị ảo giác dữ liệu.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener noreferrer">MIT Technology Review ↗</a></div></article></div></section><section data-sec="economy" class="news-section"><h2 class="section-title"><span class="sec-icon">📈</span> II. Kinh tế &amp; Tài chính</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Thặng dư thương mại Canada thu hẹp trong tháng 10:</b> Kim ngạch thặng dư của nước này giảm từ 5,7 tỷ xuống còn 4,5 tỷ CAD do xuất khẩu máy bay sụt giảm 64,6% cùng với nhu cầu mua vàng từ Mỹ giảm mạnh.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/ly-do-khien-thang-du-thuong-mai-cua-canada-thu-hep-post1153331.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>COMAC nhận đơn đặt hàng 220 máy bay tại Triển lãm Hàng không Chu Hải:</b> Tại sự kiện diễn ra ở Quảng Đông, nhà sản xuất máy bay thương mại Trung Quốc đã ký kết các thỏa thuận cung cấp 210 máy bay thân hẹp C919 và 10 máy bay khu vực C909, phần lớn đến từ các công ty cho thuê tài chính.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/comac-nhan-don-dat-mua-220-may-bay-tai-trien-lam-hang-khong-chu-hai-post1153316.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Nợ toàn cầu leo thang kỷ lục, đạt 372.000 tỷ USD trong quý 3/2026:</b> Viện Tài chính Quốc tế (IIF) cho biết nợ toàn cầu đã tăng hơn 16.000 tỷ USD từ đầu năm, trong bối cảnh các chính phủ và doanh nghiệp AI đang cạnh tranh gay gắt nguồn vốn trong môi trường lãi suất cao.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/doanh-nghiep-ai-chinh-phu-canh-tranh-nguon-von-khi-no-toan-cau-tang-ky-luc-post1153332.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article></div></section><section data-sec="politics" class="news-section"><h2 class="section-title"><span class="sec-icon">🌍</span> III. Chính trị &amp; Thế giới</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Thủ tướng Cộng hòa Czech kết thúc tốt đẹp chuyến thăm chính thức Việt Nam:</b> Chuyến thăm đánh dấu bước phát triển mới trong quan hệ song phương, thúc đẩy mở rộng hợp tác chiến lược trong các lĩnh vực hạ tầng và công nghiệp giữa hai nước.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://baochinhphu.vn/thu-tuong-cong-hoa-czech-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-102261208233145669.htm" target="_blank" rel="noopener noreferrer">Báo Chính phủ ↗</a>, <a class="source-link" href="https://nhandan.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-post1008670.html" target="_blank" rel="noopener noreferrer">Báo Nhân Dân ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Chủ tịch Quốc hội Trần Thanh Mẫn hội đàm với Chủ tịch Quốc hội Kazakhstan:</b> Tại thủ đô Astana, hai nhà lãnh đạo đã thảo luận các biện pháp làm sâu sắc hơn quan hệ Đối tác Chiến lược vừa được nâng cấp, thúc đẩy hợp tác nghị viện, kinh tế và chia sẻ kinh nghiệm lập pháp.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-quoc-hoi-kazakhstan-102261208232204138.htm" target="_blank" rel="noopener noreferrer">Báo Chính phủ ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Mỹ truy tố nhóm doanh nhân liên quan cáo buộc tuồn chip AI sang Trung Quốc:</b> Bộ Tư pháp Mỹ đã công bố bản cáo trạng đối với các cá nhân, trong đó có một giám đốc điều hành liên quan đến hãng Megaspeed, với cáo buộc vi phạm lệnh cấm vận xuất khẩu khi tìm cách vận chuyển các máy chủ chứa chip Nvidia cao cấp vào Trung Quốc.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.bbc.co.uk/news/articles/cm3wg2131z7yo" target="_blank" rel="noopener noreferrer">BBC Business ↗</a>, <a class="source-link" href="https://vnexpress.net/my-truy-to-nhom-doanh-nhan-voi-cao-buoc-tuon-chip-ai-sang-trung-quoc-5153944.html" target="_blank" rel="noopener noreferrer">VnExpress Thế giới ↗</a></div></article></div></section></div>
+
+    <section class="archive-box">
+      <h3 class="archive-title">🗂️ Lưu trữ các ngày gần đây</h3>
+      <div class="archive-list">
+        <a class="archive-chip active" href="./2026-12-09.html">09/12/2026 ☀️</a><a class="archive-chip" href="./2026-12-08.html">08/12/2026 ☀️</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Tự động tổng hợp lúc 07:00 Sáng &amp; 19:30 Tối (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo chính thống.
+    </footer>
+  </main>
+  <div id="update-toast" class="update-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
