@@ -1,7 +1,7 @@
 {
-  "name": "Bản Tin Sáng — Daily News Agent",
-  "short_name": "Bản Tin Sáng",
-  "description": "Tổng hợp tin tức hằng ngày về AI, Kinh tế & Chính trị từ các nguồn báo chí uy tín.",
+  "name": "Bản Tin Hằng Ngày — Daily News Agent",
+  "short_name": "Bản Tin",
+  "description": "Tổng hợp bản tin Sáng & Tối về AI, Kinh tế & Chính trị từ các nguồn báo chí uy tín.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",

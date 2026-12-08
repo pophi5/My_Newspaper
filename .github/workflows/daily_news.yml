@@ -2,12 +2,23 @@ name: Daily News Digest
 
 on:
   schedule:
-    # 00:00 UTC hang ngay = 07:00 sang gio Viet Nam (GMT+7)
+    # 00:00 UTC = 07:00 Sang gio Viet Nam (GMT+7)
     - cron: '0 0 * * *'
+    # 12:30 UTC = 19:30 Toi gio Viet Nam (GMT+7)
+    - cron: '30 12 * * *'
   workflow_dispatch:
     inputs:
+      edition:
+        description: 'Chon so ban tin (auto = tu dong theo gio GMT+7)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - sang
+          - toi
       dry_run:
-        description: 'Chay thu nghiem (khong gui Telegram, khong commit sent_articles.json)'
+        description: 'Chay thu nghiem (khong gui Telegram, khong commit docs/ va sent_articles.json)'
         required: false
         default: false
         type: boolean
@@ -44,10 +55,11 @@ jobs:
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
           PUBLISH_GITHUB_PAGES: 'true'
         run: |
+          EDITION="${{ github.event.inputs.edition || 'auto' }}"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            python -m src.main --dry-run
+            python -m src.main --dry-run --edition "$EDITION"
           else
-            python -m src.main
+            python -m src.main --edition "$EDITION"
           fi
 
       - name: Commit and push updated sent_articles.json and GitHub Pages docs

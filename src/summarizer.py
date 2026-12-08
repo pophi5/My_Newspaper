@@ -12,31 +12,31 @@ from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
 
-from src.config import CATEGORY_DISPLAY_TITLES, CATEGORY_ORDER, Settings
+from src.config import CATEGORY_DISPLAY_TITLES, CATEGORY_ORDER, EDITION_META, VN_TZ, Settings, detect_edition_slot
 from src.fetcher import Article
 from src.notifier import sanitize_telegram_html
 
 logger = logging.getLogger(__name__)
 
-VN_TZ = timezone(timedelta(hours=7))
 FALLBACK_GEMINI_MODELS: tuple[str, ...] = (
     "gemini-3.5-flash-lite",
     "gemini-3.5-flash",
 )
 
-SYSTEM_INSTRUCTION = """Bạn là Biên tập viên trưởng (Senior News Editor) chuyên tổng hợp bản tin sáng hằng ngày bằng tiếng Việt chuẩn xác, khách quan và giàu thông tin.
+SYSTEM_INSTRUCTION = """Bạn là Biên tập viên trưởng (Senior News Editor) chuyên tổng hợp bản tin hằng ngày (bản tin Sáng và bản tin Tối) bằng tiếng Việt chuẩn xác, khách quan và giàu thông tin.
 
 BẮT BUỘC TUÂN THỦ CÁC QUY TẮC SAU:
 1. CẤU TRÚC 3 MỤC RÕ RÀNG:
-   - Mở đầu bằng tiêu đề bản tin ngày (ví dụ: <b>☀️ BẢN TIN SÁNG — DD/MM/YYYY</b>).
+   - Mở đầu bằng đúng dòng tiêu đề bản tin được yêu cầu trong prompt (ví dụ: <b>☀️ BẢN TIN SÁNG — DD/MM/YYYY</b> hoặc <b>🌙 BẢN TIN TỐI — DD/MM/YYYY</b>).
    - Chia thành đúng 3 mục theo thứ tự:
      <b>I. AI &amp; Công nghệ</b>
      <b>II. Kinh tế &amp; Tài chính</b>
      <b>III. Chính trị &amp; Thế giới</b>
-   - Nếu một mục không có bài báo đầu vào, ghi ngắn gọn: <i>Không có tin mới nổi bật trong 24 giờ qua.</i>
+   - Nếu một mục không có bài báo đầu vào, ghi ngắn gọn: <i>Không có tin mới nổi bật trong khung giờ vừa qua.</i>
 
 2. CHỌN LỌC & GỘP TIN THÔNG MINH:
    - Chỉ chọn lọc 3–5 tin quan trọng, có tác động lớn nhất cho mỗi mục (nếu dữ liệu đầu vào ít hơn 3 bài thì tóm tắt toàn bộ bài có sẵn).
+   - Ưu tiên các thông tin chính sách, quyết định điều hành từ nguồn chính thống (Báo Chính phủ, Nhân Dân, VietnamPlus/TTXVN, UN News) kết hợp tin kinh tế/công nghệ lớn trong nước và quốc tế.
    - Nếu nhiều báo đưa tin về cùng một sự kiện, BẮT BUỘC gộp thành 1 tin duy nhất nhưng liệt kê đầy đủ các nguồn đưa tin ở cuối tin đó.
 
 3. PHONG CÁCH TÓM TẮT & MẪU TRÍCH DẪN:
@@ -68,10 +68,14 @@ _CODE_FENCE_RE = re.compile(r"^```(?:html)?\s*\n?|\n?```\s*$", re.IGNORECASE)
 def build_user_prompt(
     articles_by_category: dict[str, list[Article]],
     now_utc: datetime | None = None,
+    edition: str | None = None,
 ) -> str:
     """Package articles with strict fixed metadata into JSON input for Gemini."""
-    now_vn = (now_utc or datetime.now(timezone.utc)).astimezone(VN_TZ)
+    now = now_utc or datetime.now(timezone.utc)
+    now_vn = now.astimezone(VN_TZ)
     date_str = now_vn.strftime("%d/%m/%Y")
+    slot = edition if edition in EDITION_META else detect_edition_slot(now)
+    headline_tag = f"<b>{EDITION_META[slot]['headline_prefix']} — {date_str}</b>"
 
     structured_input: dict[str, list[dict[str, str]]] = {}
     for category in CATEGORY_ORDER:
@@ -81,10 +85,11 @@ def build_user_prompt(
 
     payload_json = json.dumps(structured_input, ensure_ascii=False, indent=2)
     return (
-        f"Hôm nay là ngày {date_str} (giờ Việt Nam, GMT+7).\n"
-        "Dưới đây là toàn bộ dữ liệu bài báo đã thu thập trong 24 giờ qua (định dạng JSON). "
-        "Hãy biên tập bản tin sáng theo đúng quy tắc trong System Instruction và chỉ sử dụng "
-        "các `url` có trong JSON này:\n\n"
+        f"Hôm nay là ngày {date_str} (giờ Việt Nam, GMT+7). Đây là số {EDITION_META[slot]['label']}.\n"
+        f"BẮT BUỘC mở đầu bằng đúng dòng tiêu đề: {headline_tag}\n"
+        "Dưới đây là toàn bộ dữ liệu bài báo mới đã thu thập (định dạng JSON). "
+        "Hãy biên tập bản tin theo đúng quy tắc trong System Instruction và chỉ sử dụng "
+        "các `url` có chính xác trong JSON này:\n\n"
         f"{payload_json}"
     )
 
@@ -117,6 +122,7 @@ def summarize_news(
     articles_by_category: dict[str, list[Article]],
     settings: Settings,
     now_utc: datetime | None = None,
+    edition: str | None = None,
 ) -> str:
     """Call Gemini via google-genai SDK to generate a strictly cited Vietnamese digest."""
     if not settings.gemini_api_key:
@@ -133,7 +139,7 @@ def summarize_news(
     if not allowed_urls:
         raise ValueError("Không có bài báo nào để tóm tắt.")
 
-    user_prompt = build_user_prompt(articles_by_category, now_utc=now_utc)
+    user_prompt = build_user_prompt(articles_by_category, now_utc=now_utc, edition=edition)
     logger.info(
         "Đang gọi Gemini (%s) với %d bài báo đầu vào (~%d ký tự prompt)...",
         settings.gemini_model,
@@ -198,12 +204,16 @@ def summarize_news(
 def build_offline_dry_run_digest(
     articles_by_category: dict[str, list[Article]],
     now_utc: datetime | None = None,
+    edition: str | None = None,
 ) -> str:
     """Build a structured Telegram-HTML inspection draft when GEMINI_API_KEY is not yet configured."""
-    now_vn = (now_utc or datetime.now(timezone.utc)).astimezone(VN_TZ)
+    now = now_utc or datetime.now(timezone.utc)
+    now_vn = now.astimezone(VN_TZ)
+    slot = edition if edition in EDITION_META else detect_edition_slot(now)
+    prefix = EDITION_META[slot]["headline_prefix"]
     lines: list[str] = [
-        f"<b>🧪 BẢN NHÁP KIỂM TRA DỮ LIỆU ĐẦU VÀO — {now_vn.strftime('%d/%m/%Y %H:%M')} (GMT+7)</b>",
-        "<i>Chế độ --dry-run (chưa có GEMINI_API_KEY nên hiển thị dữ liệu đã thu thập &amp; trích xuất thực tế từ RSS/Jina/Trafilatura).</i>",
+        f"<b>{prefix} — {now_vn.strftime('%d/%m/%Y')}</b>",
+        "<i>Chế độ --dry-run (chưa có GEMINI_API_KEY nên hiển thị dữ liệu đã thu thập &amp; trích xuất thực tế).</i>",
         "",
     ]
 

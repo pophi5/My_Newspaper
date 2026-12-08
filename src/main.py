@@ -9,7 +9,7 @@ from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 
-from src.config import PREVIEW_HTML_PATH, SENT_ARTICLES_PATH, Settings
+from src.config import PREVIEW_HTML_PATH, SENT_ARTICLES_PATH, Settings, detect_edition_slot
 from src.extractor import extract_all_articles
 from src.fetcher import (
     fetch_all_articles,
@@ -60,6 +60,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Xuất bản trang web di động vào docs/index.html (kể cả khi đang chạy --dry-run).",
     )
     parser.add_argument(
+        "--edition",
+        choices=["auto", "sang", "toi"],
+        default="auto",
+        help="Chọn số bản tin: 'sang' (Sáng), 'toi' (Tối), hoặc 'auto' tự nhận theo giờ GMT+7.",
+    )
+    parser.add_argument(
         "--limit-per-category",
         type=int,
         default=None,
@@ -94,8 +100,11 @@ def run_pipeline(args: argparse.Namespace) -> int:
     if args.lookback_hours is not None:
         settings = replace(settings, lookback_hours=max(1, args.lookback_hours))
 
+    edition = detect_edition_slot(now_utc) if args.edition == "auto" else args.edition
+
     logger.info(
-        "=== Khởi chạy Daily News Agent (dry_run=%s | lookback=%dh | limit=%d/nhóm | model=%s) ===",
+        "=== Khởi chạy Daily News Agent (edition=%s | dry_run=%s | lookback=%dh | limit=%d/nhóm | model=%s) ===",
+        edition,
         args.dry_run,
         settings.lookback_hours,
         settings.max_articles_per_category,
@@ -142,6 +151,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             articles_by_category=articles_by_category,
             settings=settings,
             now_utc=now_utc,
+            edition=edition,
         )
     elif args.dry_run:
         logger.warning(
@@ -150,6 +160,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         digest_html = build_offline_dry_run_digest(
             articles_by_category=articles_by_category,
             now_utc=now_utc,
+            edition=edition,
         )
     else:
         logger.error(
@@ -164,6 +175,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
             publish_github_pages(
                 digest_html,
                 now_utc=now_utc,
+                edition=edition,
                 retention_days=settings.pages_archive_days,
             )
         print("\n" + "=" * 60)
@@ -180,6 +192,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
         publish_github_pages(
             digest_html,
             now_utc=now_utc,
+            edition=edition,
             retention_days=settings.pages_archive_days,
         )
         delivered_channels.append("GitHub Pages (docs/index.html)")

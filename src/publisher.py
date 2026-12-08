@@ -1,4 +1,4 @@
-"""Mobile-first GitHub Pages static site publisher (PWA-ready) for Daily News Agent."""
+"""Mobile-first GitHub Pages static site publisher (PWA-ready) with Morning/Evening edition tabs."""
 
 from __future__ import annotations
 
@@ -8,13 +8,19 @@ import logging
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from typing import Any
 
-from src.config import DOCS_ARCHIVE_DIR, DOCS_DIR
+from src.config import (
+    DOCS_ARCHIVE_DIR,
+    DOCS_DIR,
+    EDITION_META,
+    EDITION_ORDER,
+    VN_TZ,
+    detect_edition_slot,
+)
 from src.notifier import sanitize_telegram_html
 
 logger = logging.getLogger(__name__)
-
-VN_TZ = timezone(timedelta(hours=7))
 
 _SECTION_PATTERNS: list[tuple[str, str, str, re.Pattern[str]]] = [
     ("ai", "AI & Công nghệ", "🤖", re.compile(r"<b>\s*I\.\s*AI\b.*?</b>", re.IGNORECASE)),
@@ -23,7 +29,7 @@ _SECTION_PATTERNS: list[tuple[str, str, str, re.Pattern[str]]] = [
 ]
 
 _ANCHOR_TAG_RE = re.compile(r'<a\s+href="([^"]+)"[^>]*>(.*?)</a>', re.IGNORECASE | re.DOTALL)
-_TITLE_LINE_RE = re.compile(r"^<b>\s*☀️?\s*BẢN TIN SÁNG.*?</b>\s*$", re.IGNORECASE)
+_TITLE_LINE_RE = re.compile(r"^<b>\s*[☀️🌤️🌙🧪]?\s*BẢN TIN\b.*?</b>\s*$", re.IGNORECASE)
 
 
 def _enhance_links_for_web(fragment: str) -> str:
@@ -34,14 +40,14 @@ def _enhance_links_for_web(fragment: str) -> str:
     )
 
 
-def _parse_digest_to_sections(telegram_html: str) -> tuple[str, list[dict[str, object]]]:
+def _parse_digest_to_sections(telegram_html: str) -> tuple[str, list[dict[str, Any]]]:
     """Parse validated Telegram HTML digest into structured sections and news items for web layout."""
     cleaned = sanitize_telegram_html(telegram_html)
     lines = [line.strip() for line in cleaned.splitlines()]
 
     headline = ""
-    sections: list[dict[str, object]] = []
-    current_section: dict[str, object] | None = None
+    sections: list[dict[str, Any]] = []
+    current_section: dict[str, Any] | None = None
     current_item_lines: list[str] = []
 
     def _flush_item() -> None:
@@ -49,9 +55,7 @@ def _parse_digest_to_sections(telegram_html: str) -> tuple[str, list[dict[str, o
         if current_section is not None and current_item_lines:
             raw_item = "\n".join(current_item_lines).strip()
             if raw_item:
-                items = current_section["items"]
-                assert isinstance(items, list)
-                items.append(raw_item)
+                current_section["items"].append(raw_item)
         current_item_lines = []
 
     for line in lines:
@@ -137,9 +141,9 @@ def _write_pwa_assets(docs_dir: Path) -> None:
     (docs_dir / ".nojekyll").write_text("", encoding="utf-8")
 
     manifest = {
-        "name": "Bản Tin Sáng — Daily News Agent",
-        "short_name": "Bản Tin Sáng",
-        "description": "Tổng hợp tin tức hằng ngày về AI, Kinh tế & Chính trị từ các nguồn báo chí uy tín.",
+        "name": "Bản Tin Hằng Ngày — Daily News Agent",
+        "short_name": "Bản Tin",
+        "description": "Tổng hợp bản tin Sáng & Tối về AI, Kinh tế & Chính trị từ các nguồn báo chí uy tín.",
         "start_url": "./index.html",
         "display": "standalone",
         "background_color": "#f8fafc",
@@ -176,7 +180,25 @@ def _write_pwa_assets(docs_dir: Path) -> None:
     (docs_dir / "icon.svg").write_text(icon_svg, encoding="utf-8")
 
 
-def _load_editions_index(archive_dir: Path) -> list[dict[str, str]]:
+def _load_daily_record(archive_dir: Path, date_iso: str, date_display: str) -> dict[str, Any]:
+    """Load persisted daily record storing both 'sang' and 'toi' editions for `date_iso`."""
+    daily_json = archive_dir / f"{date_iso}.json"
+    if daily_json.exists():
+        try:
+            data = json.loads(daily_json.read_text(encoding="utf-8"))
+            if isinstance(data, dict) and isinstance(data.get("editions"), dict):
+                return data
+        except Exception as exc:
+            logger.warning("Không đọc được %s (%s), khởi tạo lại.", daily_json, exc)
+    return {
+        "date": date_iso,
+        "date_display": date_display,
+        "latest_edition": "sang",
+        "editions": {},
+    }
+
+
+def _load_editions_index(archive_dir: Path) -> list[dict[str, Any]]:
     index_path = archive_dir / "editions.json"
     if not index_path.exists():
         return []
@@ -190,16 +212,16 @@ def _load_editions_index(archive_dir: Path) -> list[dict[str, str]]:
 
 
 def _prune_old_editions(
-    editions: list[dict[str, str]],
+    editions: list[dict[str, Any]],
     archive_dir: Path,
     retention_days: int,
     today_vn: datetime,
-) -> list[dict[str, str]]:
+) -> list[dict[str, Any]]:
     cutoff_date = (today_vn - timedelta(days=retention_days)).date()
-    kept: list[dict[str, str]] = []
+    kept: list[dict[str, Any]] = []
 
     for item in editions:
-        date_str = item.get("date", "")
+        date_str = str(item.get("date", ""))
         try:
             edition_date = datetime.strptime(date_str, "%Y-%m-%d").date()
         except ValueError:
@@ -207,61 +229,126 @@ def _prune_old_editions(
         if edition_date >= cutoff_date:
             kept.append(item)
         else:
-            old_file = archive_dir / f"{date_str}.html"
-            if old_file.exists():
-                try:
-                    old_file.unlink()
-                except OSError:
-                    pass
+            for ext in (".html", ".json"):
+                old_file = archive_dir / f"{date_str}{ext}"
+                if old_file.exists():
+                    try:
+                        old_file.unlink()
+                    except OSError:
+                        pass
 
-    # Deduplicate and sort newest first
-    by_date = {item["date"]: item for item in kept}
-    return sorted(by_date.values(), key=lambda x: x["date"], reverse=True)
+    by_date = {str(item["date"]): item for item in kept}
+    return sorted(by_date.values(), key=lambda x: str(x["date"]), reverse=True)
 
 
-def _render_html_page(
-    *,
-    headline: str,
-    sections: list[dict[str, object]],
-    date_iso: str,
-    date_display: str,
-    updated_display: str,
-    editions: list[dict[str, str]],
-    is_archive_page: bool,
-) -> str:
-    """Render a standalone, mobile-first HTML page with Dark Mode toggle and archive navigation."""
-    asset_prefix = "../" if is_archive_page else "./"
-    archive_prefix = "./" if is_archive_page else "./archive/"
-
-    nav_pills = "".join(
-        f'<a class="nav-pill" href="#{sec["id"]}">{sec["icon"]} {html.escape(str(sec["label"]))}</a>'
-        for sec in sections
-    )
+def _render_edition_panel(slot: str, edition_data: dict[str, Any], is_active: bool) -> str:
+    """Render all 3 news sections for a single edition ('sang' or 'toi')."""
+    sections = edition_data.get("sections", [])
+    updated = str(edition_data.get("updated_display", ""))
+    meta = EDITION_META.get(slot, EDITION_META["sang"])
 
     sections_html_parts: list[str] = []
     for sec in sections:
-        items = sec["items"]
-        assert isinstance(items, list)
+        sec_id = str(sec.get("id", "overview"))
+        sec_icon = str(sec.get("icon", "📰"))
+        sec_heading = str(sec.get("heading", ""))
+        items = sec.get("items", [])
+
         if items:
-            cards_html = "\n".join(_render_item_card(item) for item in items)
+            cards_html = "\n".join(_render_item_card(str(item)) for item in items)
         else:
-            cards_html = '<div class="empty-note">Không có tin mới nổi bật trong 24 giờ qua.</div>'
+            cards_html = '<div class="empty-note">Không có tin mới nổi bật trong khung giờ này.</div>'
 
         sections_html_parts.append(
-            f'<section id="{sec["id"]}" class="news-section">'
-            f'<h2 class="section-title"><span class="sec-icon">{sec["icon"]}</span> {html.escape(str(sec["heading"]))}</h2>'
+            f'<section data-sec="{html.escape(sec_id)}" class="news-section">'
+            f'<h2 class="section-title"><span class="sec-icon">{sec_icon}</span> {html.escape(sec_heading)}</h2>'
             f'<div class="cards-stack">{cards_html}</div>'
             f"</section>"
         )
 
+    active_cls = " active" if is_active else ""
+    edition_banner = (
+        f'<div class="edition-meta-bar">'
+        f'<span>{meta["icon"]} <b>{html.escape(meta["label"])}</b></span>'
+        f'<span>Cập nhật {html.escape(updated)} (GMT+7)</span>'
+        f"</div>"
+    )
+    return (
+        f'<div class="edition-panel{active_cls}" data-edition="{html.escape(slot)}">'
+        f"{edition_banner}"
+        f'{"".join(sections_html_parts)}'
+        f"</div>"
+    )
+
+
+def _render_html_page(
+    *,
+    daily_record: dict[str, Any],
+    editions_index: list[dict[str, Any]],
+    is_archive_page: bool,
+) -> str:
+    """Render a standalone, mobile-first HTML page with Morning/Evening tabs and Dark Mode."""
+    date_iso = str(daily_record["date"])
+    date_display = str(daily_record["date_display"])
+    day_editions: dict[str, dict[str, Any]] = daily_record["editions"]
+    active_slot = str(daily_record.get("latest_edition", "sang"))
+    if active_slot not in day_editions:
+        active_slot = next(iter(day_editions.keys()), "sang")
+
+    active_data = day_editions[active_slot]
+    active_meta = EDITION_META.get(active_slot, EDITION_META["sang"])
+    header_title = str(active_data.get("headline") or f"{active_meta['headline_prefix']} — {date_display}")
+    updated_display = str(active_data.get("updated_display", date_display))
+
+    asset_prefix = "../" if is_archive_page else "./"
+    archive_prefix = "./" if is_archive_page else "./archive/"
+
+    # Morning / Evening segmented tab controls
+    tab_buttons: list[str] = []
+    for slot in EDITION_ORDER:
+        meta = EDITION_META[slot]
+        exists = slot in day_editions
+        if exists:
+            act = " active" if slot == active_slot else ""
+            time_badge = str(day_editions[slot].get("time_short", meta["schedule_hint"]))
+            tab_buttons.append(
+                f'<button type="button" class="edition-tab{act}" data-tab="{slot}" '
+                f'onclick="switchEdition(\'{slot}\')">'
+                f'{meta["icon"]} {html.escape(meta["label"])} <span class="tab-time">{html.escape(time_badge)}</span>'
+                f"</button>"
+            )
+        else:
+            tab_buttons.append(
+                f'<button type="button" class="edition-tab pending" disabled title="Chưa tới khung giờ phát hành">'
+                f'{meta["icon"]} {html.escape(meta["label"])} <span class="tab-time">{meta["schedule_hint"]}</span>'
+                f"</button>"
+            )
+
+    # Render edition content panels
+    panels_html = "".join(
+        _render_edition_panel(slot, day_editions[slot], is_active=(slot == active_slot))
+        for slot in EDITION_ORDER
+        if slot in day_editions
+    )
+
+    # Sticky section jump pills (target active edition's sections via JS)
+    nav_pills = (
+        '<button type="button" class="nav-pill" onclick="jumpToSection(\'ai\')">🤖 AI &amp; Công nghệ</button>'
+        '<button type="button" class="nav-pill" onclick="jumpToSection(\'economy\')">📈 Kinh tế &amp; Tài chính</button>'
+        '<button type="button" class="nav-pill" onclick="jumpToSection(\'politics\')">🌍 Chính trị &amp; Thế giới</button>'
+    )
+
     archive_links_parts: list[str] = []
-    for ed in editions[:14]:
-        ed_date = ed["date"]
-        ed_label = ed.get("label", ed_date)
+    for ed in editions_index[:14]:
+        ed_date = str(ed["date"])
+        ed_label = str(ed.get("label", ed_date))
+        slots = ed.get("slots", [])
+        slot_icons = "".join(EDITION_META[s]["icon"] for s in EDITION_ORDER if s in slots)
         active_cls = " active" if ed_date == date_iso else ""
         href = f"{archive_prefix}{ed_date}.html"
+        chip_text = f"{ed_label} {slot_icons}".strip()
         archive_links_parts.append(
-            f'<a class="archive-chip{active_cls}" href="{href}">{html.escape(ed_label)}</a>'
+            f'<a class="archive-chip{active_cls}" href="{href}">{html.escape(chip_text)}</a>'
         )
 
     back_banner = (
@@ -270,8 +357,16 @@ def _render_html_page(
         else ""
     )
 
-    page_title = f"Bản Tin Sáng — {date_display}"
-    header_title = headline or f"☀️ BẢN TIN SÁNG — {date_display}"
+    edition_headlines_js = json.dumps(
+        {
+            slot: str(day_editions[slot].get("headline") or f"{EDITION_META[slot]['headline_prefix']} — {date_display}")
+            for slot in EDITION_ORDER
+            if slot in day_editions
+        },
+        ensure_ascii=False,
+    )
+
+    page_title = f"Bản Tin Ngày {date_display}"
 
     return f"""<!DOCTYPE html>
 <html lang="vi">
@@ -281,7 +376,7 @@ def _render_html_page(
   <meta name="theme-color" content="#0f172a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Bản Tin Sáng">
+  <meta name="apple-mobile-web-app-title" content="Bản Tin">
   <link rel="manifest" href="{asset_prefix}manifest.json">
   <link rel="icon" type="image/svg+xml" href="{asset_prefix}icon.svg">
   <link rel="apple-touch-icon" href="{asset_prefix}icon.svg">
@@ -325,7 +420,7 @@ def _render_html_page(
     .hero {{
       background: var(--header-bg);
       color: #ffffff;
-      padding: calc(20px + env(safe-area-inset-top)) 16px 22px;
+      padding: calc(18px + env(safe-area-inset-top)) 16px 20px;
     }}
     .hero-inner {{
       max-width: 760px;
@@ -364,6 +459,42 @@ def _render_html_page(
       font-size: 13px;
       color: #cbd5e1;
     }}
+    .edition-tabs {{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 14px;
+    }}
+    .edition-tab {{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }}
+    .edition-tab.active {{
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }}
+    .edition-tab.pending {{
+      opacity: 0.48;
+      cursor: not-allowed;
+    }}
+    .tab-time {{
+      font-size: 11.5px;
+      opacity: 0.78;
+      font-weight: 500;
+    }}
     .sticky-nav {{
       position: sticky;
       top: 0;
@@ -384,7 +515,6 @@ def _render_html_page(
     .sticky-nav-inner::-webkit-scrollbar {{ display: none; }}
     .nav-pill {{
       flex: 0 0 auto;
-      text-decoration: none;
       color: var(--text);
       background: var(--surface-alt);
       border: 1px solid var(--border);
@@ -393,6 +523,7 @@ def _render_html_page(
       font-size: 13.5px;
       font-weight: 600;
       white-space: nowrap;
+      cursor: pointer;
     }}
     .nav-pill:hover {{
       border-color: var(--accent);
@@ -401,7 +532,7 @@ def _render_html_page(
     .container {{
       max-width: 760px;
       margin: 0 auto;
-      padding: 18px 14px calc(36px + env(safe-area-inset-bottom));
+      padding: 16px 14px calc(36px + env(safe-area-inset-bottom));
     }}
     .back-bar {{
       margin-bottom: 14px;
@@ -412,9 +543,29 @@ def _render_html_page(
       font-weight: 600;
       font-size: 14px;
     }}
+    .edition-panel {{
+      display: none;
+    }}
+    .edition-panel.active {{
+      display: block;
+    }}
+    .edition-meta-bar {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }}
     .news-section {{
       margin-bottom: 28px;
-      scroll-margin-top: 64px;
+      scroll-margin-top: 66px;
     }}
     .section-title {{
       font-size: 18px;
@@ -515,6 +666,7 @@ def _render_html_page(
     }}
   </style>
   <script>
+    var EDITION_HEADLINES = {edition_headlines_js};
     (function() {{
       var saved = localStorage.getItem("news-theme");
       var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
@@ -527,6 +679,25 @@ def _render_html_page(
       localStorage.setItem("news-theme", next);
       var btn = document.getElementById("theme-toggle");
       if (btn) btn.textContent = next === "dark" ? "☀️ Sáng" : "🌙 Tối";
+    }}
+    function switchEdition(slot) {{
+      document.querySelectorAll(".edition-panel").forEach(function(el) {{
+        el.classList.toggle("active", el.getAttribute("data-edition") === slot);
+      }});
+      document.querySelectorAll(".edition-tab[data-tab]").forEach(function(btn) {{
+        btn.classList.toggle("active", btn.getAttribute("data-tab") === slot);
+      }});
+      var h1 = document.getElementById("hero-headline");
+      if (h1 && EDITION_HEADLINES[slot]) {{
+        h1.textContent = EDITION_HEADLINES[slot];
+      }}
+      window.scrollTo({{ top: 0, behavior: "smooth" }});
+    }}
+    function jumpToSection(secId) {{
+      var activePanel = document.querySelector(".edition-panel.active");
+      if (!activePanel) return;
+      var target = activePanel.querySelector('[data-sec="' + secId + '"]');
+      if (target) target.scrollIntoView({{ behavior: "smooth", block: "start" }});
     }}
     window.addEventListener("DOMContentLoaded", function() {{
       var btn = document.getElementById("theme-toggle");
@@ -541,11 +712,14 @@ def _render_html_page(
   <header class="hero">
     <div class="hero-inner">
       <div class="hero-top">
-        <span class="brand-badge">Daily News Agent</span>
+        <span class="brand-badge">Daily News Agent · Sáng 07:00 &amp; Tối 19:30</span>
         <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
       </div>
-      <h1>{html.escape(header_title)}</h1>
-      <div class="hero-meta">Cập nhật lúc {html.escape(updated_display)} (GMT+7) · AI · Kinh tế · Chính trị</div>
+      <h1 id="hero-headline">{html.escape(header_title)}</h1>
+      <div class="hero-meta">Cập nhật mới nhất lúc {html.escape(updated_display)} (GMT+7) · AI · Kinh tế · Chính trị</div>
+      <div class="edition-tabs" role="tablist" aria-label="Chọn bản tin Sáng hoặc Tối">
+        {"".join(tab_buttons)}
+      </div>
     </div>
   </header>
 
@@ -557,17 +731,17 @@ def _render_html_page(
 
   <main class="container">
     {back_banner}
-    {"".join(sections_html_parts)}
+    {panels_html}
 
     <section class="archive-box">
-      <h3 class="archive-title">🗂️ Lưu trữ các số gần đây</h3>
+      <h3 class="archive-title">🗂️ Lưu trữ các ngày gần đây</h3>
       <div class="archive-list">
         {"".join(archive_links_parts)}
       </div>
     </section>
 
     <footer class="footer">
-      Tự động tổng hợp mỗi sáng 07:00 (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo gốc.
+      Tự động tổng hợp lúc 07:00 Sáng &amp; 19:30 Tối (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo chính thống.
     </footer>
   </main>
 </body>
@@ -578,64 +752,80 @@ def _render_html_page(
 def publish_github_pages(
     telegram_html: str,
     now_utc: datetime | None = None,
+    edition: str | None = None,
     docs_dir: Path = DOCS_DIR,
     archive_dir: Path = DOCS_ARCHIVE_DIR,
     retention_days: int = 60,
 ) -> tuple[Path, Path]:
-    """Generate mobile-friendly GitHub Pages site (`docs/index.html` + daily archive)."""
-    now_vn = (now_utc or datetime.now(timezone.utc)).astimezone(VN_TZ)
+    """Generate mobile-friendly GitHub Pages site (`docs/index.html` + daily archive with Sáng/Tối tabs)."""
+    now = now_utc or datetime.now(timezone.utc)
+    now_vn = now.astimezone(VN_TZ)
+    slot = edition if edition in EDITION_META else detect_edition_slot(now)
+
     date_iso = now_vn.strftime("%Y-%m-%d")
     date_display = now_vn.strftime("%d/%m/%Y")
     updated_display = now_vn.strftime("%H:%M · %d/%m/%Y")
+    time_short = now_vn.strftime("%H:%M")
 
     docs_dir.mkdir(parents=True, exist_ok=True)
     archive_dir.mkdir(parents=True, exist_ok=True)
     _write_pwa_assets(docs_dir)
 
     headline, sections = _parse_digest_to_sections(telegram_html)
+    meta = EDITION_META[slot]
 
-    editions = _load_editions_index(archive_dir)
-    editions.append({"date": date_iso, "label": date_display})
-    editions = _prune_old_editions(
-        editions=editions,
+    daily_record = _load_daily_record(archive_dir, date_iso=date_iso, date_display=date_display)
+    daily_record["date"] = date_iso
+    daily_record["date_display"] = date_display
+    daily_record["latest_edition"] = slot
+    daily_record["editions"][slot] = {
+        "headline": headline or f"{meta['headline_prefix']} — {date_display}",
+        "updated_display": updated_display,
+        "time_short": time_short,
+        "sections": sections,
+    }
+
+    (archive_dir / f"{date_iso}.json").write_text(
+        json.dumps(daily_record, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    available_slots = [s for s in EDITION_ORDER if s in daily_record["editions"]]
+    editions_index = _load_editions_index(archive_dir)
+    editions_index.append({"date": date_iso, "label": date_display, "slots": available_slots})
+    editions_index = _prune_old_editions(
+        editions=editions_index,
         archive_dir=archive_dir,
         retention_days=retention_days,
         today_vn=now_vn,
     )
 
     (archive_dir / "editions.json").write_text(
-        json.dumps(editions, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(editions_index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
     archive_html = _render_html_page(
-        headline=headline,
-        sections=sections,
-        date_iso=date_iso,
-        date_display=date_display,
-        updated_display=updated_display,
-        editions=editions,
+        daily_record=daily_record,
+        editions_index=editions_index,
         is_archive_page=True,
     )
     archive_path = archive_dir / f"{date_iso}.html"
     archive_path.write_text(archive_html, encoding="utf-8")
 
     index_html = _render_html_page(
-        headline=headline,
-        sections=sections,
-        date_iso=date_iso,
-        date_display=date_display,
-        updated_display=updated_display,
-        editions=editions,
+        daily_record=daily_record,
+        editions_index=editions_index,
         is_archive_page=False,
     )
     index_path = docs_dir / "index.html"
     index_path.write_text(index_html, encoding="utf-8")
 
     logger.info(
-        "Đã xuất bản GitHub Pages tại %s và lưu trữ tại %s (%d số lưu trữ).",
+        "Đã xuất bản GitHub Pages (%s) tại %s và %s (%d ngày lưu trữ).",
+        meta["label"],
         index_path,
         archive_path,
-        len(editions),
+        len(editions_index),
     )
     return index_path, archive_path

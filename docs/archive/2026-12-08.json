@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "date_display": "08/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 08/12/2026",
+      "updated_display": "10:29 · 08/12/2026",
+      "time_short": "10:29",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 08/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Phê duyệt 19 nhiệm vụ công nghệ chiến lược:</b> Chính phủ vừa phê duyệt 19 nhiệm vụ công nghệ chiến lược với tổng kinh phí đầu tư hơn 6.600 tỷ đồng nhằm thúc đẩy nghiên cứu và ứng dụng khoa học công nghệ trọng điểm. — Nguồn: <a href=\"https://baochinhphu.vn/19-nhiem-vu-cong-nghe-chien-luoc-duoc-phe-duyet-kinh-phi-hon-6600-ty-dong-102261207190151433.htm\">Báo Chính phủ (KH&amp;CN)</a>",
+            "<b>Giải quyết nghịch lý đào tạo nhân lực thời AI:</b> Tại Diễn đàn Lãnh đạo về Đổi mới Giáo dục Đại học 2026, các chuyên gia thảo luận tháo gỡ nghịch lý khi 90% lãnh đạo đại học tin sinh viên đã sẵn sàng cho kỷ nguyên AI nhưng chỉ 15% nhà tuyển dụng đánh giá phù hợp yêu cầu công việc. — Nguồn: <a href=\"https://www.vietnamplus.vn/tim-cach-thao-go-nghich-ly-90-15-trong-dao-tao-nhan-luc-thoi-ai-post1153116.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Sáng chế sợi vải thông minh tích hợp kim loại lỏng:</b> PGS Trương Vĩ Khánh cùng các cộng sự tại Đại học Flinders (Australia) phát triển vật liệu dệt tích hợp kim loại lỏng gallium giúp quần áo có khả năng theo dõi sức khỏe và cảm nhận thay đổi sinh học. — Nguồn: <a href=\"https://vnexpress.net/nha-khoa-hoc-viet-tao-soi-vai-thong-minh-co-kha-nang-cam-nhan-5153345.html\">VnExpress Khoa học &amp; Công nghệ</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Thành lập Khu kinh tế đặc biệt Long Thành:</b> Bộ Chính trị đã đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, tạo động lực phát triển kinh tế đột phá cho khu vực phía nam. — Nguồn: <a href=\"https://baochinhphu.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-102261208100928038.htm\">Báo Chính phủ (Kinh tế)</a>",
+            "<b>Khai mạc Kỳ họp thứ Tám HĐND TP.HCM khóa XI:</b> Kỳ họp diễn ra sáng 8/12 nhằm đánh giá tình hình kinh tế - xã hội năm 2026 và quyết định các định hướng trọng tâm năm 2027, với sự tham dự của Phó Chủ tịch Quốc hội Nguyễn Hồng Diên. — Nguồn: <a href=\"https://www.vietnamplus.vn/tp-ho-chi-minh-the-che-hoa-va-thuc-hien-hieu-qua-co-che-tao-dot-pha-manh-me-cho-su-phat-trien-post1153117.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Xuất khẩu của Trung Quốc tăng mạnh:</b> Kim ngạch xuất khẩu của Trung Quốc ghi nhận mức tăng trưởng một phần ba bất chấp áp lực và các biện pháp áp thuế từ Mỹ và Liên minh châu Âu. — Nguồn: <a href=\"https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1\">Financial Times</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Yêu cầu hoàn thiện chế độ lương và phụ cấp công chức:</b> Trong nghị quyết phiên họp thường kỳ, Chính phủ giao Bộ Nội vụ hoàn thiện đề án tiền lương, giải quyết tổng thể chế độ phụ cấp và khắc phục bất cập đối với cán bộ cấp xã. — Nguồn: <a href=\"https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html\">VnExpress Thời sự</a>",
+            "<b>Trung Quốc ra mắt động cơ tiêm kích Tianshan:</b> Tại triển lãm hàng không Chu Hải, Tập đoàn Động cơ Hàng không Trung Quốc (AECC) giới thiệu động cơ quân sự Tianshan có lực đẩy 9.000 kg, sử dụng lá cánh tua-bin đơn tinh thể. — Nguồn: <a href=\"https://vnexpress.net/trung-quoc-khoe-dong-co-tiem-kich-noi-dia-co-kim-cuong-cong-nghe-5153533.html\">VnExpress Thế giới</a>",
+            "<b>Cổ phiếu Nvidia tiếp tục sụt giảm:</b> Cổ phiếu Nvidia giảm gần 6% sau khi công ty hoãn báo cáo tài chính quý do những yếu kém nội bộ liên quan đến vụ bê bối của Giám đốc điều hành Jensen Huang. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo\">BBC World</a>"
+          ]
+        }
+      ]
+    }
+  }
+}

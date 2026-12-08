@@ -18,7 +18,7 @@ import feedparser
 import requests
 from dateutil import parser as date_parser
 
-from src.config import CATEGORY_ORDER, RSS_SOURCES, RSSSource, Settings
+from src.config import CATEGORY_ORDER, RSS_SOURCES, VN_TZ, RSSSource, Settings
 
 logger = logging.getLogger(__name__)
 
@@ -91,8 +91,26 @@ def _clean_html_snippet(text: str) -> str:
     return re.sub(r"\s+", " ", unescaped).strip()
 
 
-def parse_entry_published_utc(entry: Any) -> datetime | None:
-    """Extract and normalize an RSS/Atom entry timestamp to timezone-aware UTC."""
+def parse_entry_published_utc(
+    entry: Any,
+    default_tz: timezone = timezone.utc,
+) -> datetime | None:
+    """Extract and normalize an RSS/Atom entry timestamp to timezone-aware UTC.
+
+    For feeds that emit naive local timestamps (e.g. baochinhphu.vn in GMT+7),
+    `default_tz` ensures accurate conversion into UTC.
+    """
+    for field in ("published", "updated", "created"):
+        raw_str = entry.get(field)
+        if raw_str and isinstance(raw_str, str):
+            try:
+                dt = date_parser.parse(raw_str)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=default_tz)
+                return dt.astimezone(timezone.utc)
+            except (ValueError, TypeError, OverflowError):
+                continue
+
     for field in ("published_parsed", "updated_parsed", "created_parsed"):
         parsed_struct = entry.get(field)
         if parsed_struct:
@@ -100,17 +118,6 @@ def parse_entry_published_utc(entry: Any) -> datetime | None:
                 ts = calendar.timegm(parsed_struct)
                 return datetime.fromtimestamp(ts, tz=timezone.utc)
             except (OverflowError, OSError, ValueError, TypeError):
-                continue
-
-    for field in ("published", "updated", "created"):
-        raw_str = entry.get(field)
-        if raw_str and isinstance(raw_str, str):
-            try:
-                dt = date_parser.parse(raw_str)
-                if dt.tzinfo is None:
-                    dt = dt.replace(tzinfo=timezone.utc)
-                return dt.astimezone(timezone.utc)
-            except (ValueError, TypeError, OverflowError):
                 continue
 
     return None
@@ -200,6 +207,8 @@ def _fetch_single_source(
     collected: list[tuple[datetime, Article]] = []
     seen_in_feed: set[str] = set()
 
+    default_tz = VN_TZ if source.language == "vi" else timezone.utc
+
     for entry in parsed.entries:
         raw_link = entry.get("link") or entry.get("id") or ""
         url = normalize_url(raw_link)
@@ -208,7 +217,7 @@ def _fetch_single_source(
         if url in sent_urls or url in seen_in_feed:
             continue
 
-        published_utc = parse_entry_published_utc(entry)
+        published_utc = parse_entry_published_utc(entry, default_tz=default_tz)
         if published_utc is None:
             continue
         if published_utc < cutoff_utc or published_utc > future_tolerance:

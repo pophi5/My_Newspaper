@@ -1,6 +1,6 @@
-# Daily News Agent — Bản Tin Sáng Tự Động (AI, Kinh Tế, Chính Trị)
+# Daily News Agent — Bản Tin Sáng & Tối Tự Động (AI, Kinh Tế, Chính Trị)
 
-Hệ thống tự động thu thập, trích xuất toàn văn, tổng hợp và tóm tắt tin tức quan trọng hằng ngày từ 12 nguồn báo chí uy tín trong nước và quốc tế bằng **Google Gemini (`google-genai`)**, đảm bảo **trích dẫn nguồn gốc chính xác tuyệt đối (Strict Citation)** và gửi về **Telegram** lúc **07:00 sáng giờ Việt Nam (00:00 UTC)** mỗi ngày qua **GitHub Actions**.
+Hệ thống tự động thu thập, trích xuất toàn văn, tổng hợp và tóm tắt tin tức quan trọng **2 lần mỗi ngày** (**07:00 Sáng** & **19:30 Tối** giờ Việt Nam GMT+7) từ **25 nguồn báo chí chính thống và uy tín hàng đầu** trong nước & quốc tế bằng **Google Gemini (`google-genai`)**, đảm bảo **trích dẫn nguồn gốc chính xác tuyệt đối (Strict Citation)**, xuất bản lên **GitHub Pages (tối ưu điện thoại + tab Sáng/Tối)** và tùy chọn gửi về **Telegram**.
 
 ---
 
@@ -47,22 +47,35 @@ daily-news-agent/
 
 ---
 
-## Danh sách 12 nguồn RSS mặc định
+## Danh sách 25 nguồn RSS chính thống & uy tín
 
-| Nhóm | Nguồn báo | Đường dẫn RSS |
-| :--- | :--- | :--- |
-| **I. AI & Công nghệ** | VnExpress Khoa học & Công nghệ | `https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss` |
-| | MIT Technology Review | `https://www.technologyreview.com/feed/` |
-| | The Verge (AI) | `https://www.theverge.com/rss/ai-artificial-intelligence/index.xml` |
-| | Ars Technica | `https://feeds.arstechnica.com/arstechnica/index` |
-| **II. Kinh tế & Tài chính** | VnExpress Kinh doanh | `https://vnexpress.net/rss/kinh-doanh.rss` |
-| | VnEconomy | `https://vneconomy.vn/tin-moi.rss` |
-| | BBC Business | `https://feeds.bbci.co.uk/news/business/rss.xml` |
-| | CNBC Economy | `https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258` |
-| **III. Chính trị & Thế giới** | VnExpress Thời sự | `https://vnexpress.net/rss/thoi-su.rss` |
-| | VnExpress Thế giới | `https://vnexpress.net/rss/the-gioi.rss` |
-| | BBC World | `https://feeds.bbci.co.uk/news/world/rss.xml` |
-| | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` |
+| Nhóm | Nguồn báo | Phân loại | Đường dẫn RSS |
+| :--- | :--- | :--- | :--- |
+| **I. AI & Công nghệ** | Báo Chính phủ (KH&CN) | Chính phủ VN | `https://baochinhphu.vn/khoa-hoc-cong-nghe.rss` |
+| | VietnamPlus (TTXVN) | Thông tấn xã VN | `https://www.vietnamplus.vn/rss/cong-nghe-318.rss` |
+| | VnExpress Khoa học & Công nghệ | Báo uy tín VN | `https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss` |
+| | MIT Technology Review | Quốc tế (MIT) | `https://www.technologyreview.com/feed/` |
+| | The Verge (AI) | Quốc tế | `https://www.theverge.com/rss/ai-artificial-intelligence/index.xml` |
+| | TechCrunch AI | Quốc tế | `https://techcrunch.com/category/artificial-intelligence/feed/` |
+| | Ars Technica | Quốc tế | `https://feeds.arstechnica.com/arstechnica/index` |
+| | OpenAI News | Chính thức (AI) | `https://openai.com/news/rss.xml` |
+| **II. Kinh tế & Tài chính** | Báo Chính phủ (Kinh tế) | Chính phủ VN | `https://baochinhphu.vn/kinh-te.rss` |
+| | VietnamPlus (TTXVN) | Thông tấn xã VN | `https://www.vietnamplus.vn/rss/kinh-te-311.rss` |
+| | VnExpress Kinh doanh | Báo uy tín VN | `https://vnexpress.net/rss/kinh-doanh.rss` |
+| | VnEconomy | Kinh tế VN | `https://vneconomy.vn/tin-moi.rss` |
+| | BBC Business | Quốc tế (Anh) | `https://feeds.bbci.co.uk/news/business/rss.xml` |
+| | CNBC Economy | Quốc tế (Mỹ) | `https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258` |
+| | Financial Times | Quốc tế (Tài chính) | `https://www.ft.com/rss/home` |
+| | The Economist | Quốc tế (Kinh tế) | `https://www.economist.com/finance-and-economics/rss.xml` |
+| **III. Chính trị & Thế giới** | Báo Chính phủ | Chính phủ VN | `https://baochinhphu.vn/chinh-tri.rss` |
+| | Báo Nhân Dân | Cơ quan TW Đảng | `https://nhandan.vn/rss/chinhtri-1171.rss` |
+| | VietnamPlus (TTXVN) | Thông tấn xã VN | `https://www.vietnamplus.vn/rss/chinh-tri-209.rss` |
+| | VnExpress Thời sự | Báo uy tín VN | `https://vnexpress.net/rss/thoi-su.rss` |
+| | VnExpress Thế giới | Báo uy tín VN | `https://vnexpress.net/rss/the-gioi.rss` |
+| | BBC World | Quốc tế (Anh) | `https://feeds.bbci.co.uk/news/world/rss.xml` |
+| | Al Jazeera | Quốc tế | `https://www.aljazeera.com/xml/rss/all.xml` |
+| | UN News | Liên Hợp Quốc | `https://news.un.org/feed/subscribe/en/news/all/rss.xml` |
+| | France 24 | Đài quốc gia Pháp | `https://www.france24.com/en/rss` |
 
 ---
 
@@ -153,7 +166,7 @@ git push -u origin main
 ### Bước 4: Kiểm tra quyền commit cho Actions & chạy thử
 1. Vào **Settings** → **Actions** → **General** → mục **Workflow permissions**, đảm bảo chọn **Read and write permissions** (workflow cũng đã khai báo `permissions: contents: write`).
 2. Vào tab **Actions** → chọn workflow **Daily News Digest** → nhấn **Run workflow** để chạy ngay lập tức.
-3. Từ hôm sau trở đi, hệ thống sẽ tự động chạy lúc **00:00 UTC (07:00 sáng giờ Việt Nam)**, cập nhật `docs/index.html` lên GitHub Pages (và gửi Telegram nếu bạn đã điền Secret Telegram).
+3. Từ hôm sau trở đi, hệ thống sẽ tự động chạy **2 lần/ngày** vào lúc **07:00 Sáng (00:00 UTC)** và **19:30 Tối (12:30 UTC)** theo giờ Việt Nam, cập nhật tab **Sáng / Tối** trên `docs/index.html` (và gửi Telegram nếu bạn đã điền Secret Telegram).
 
 ---
 
