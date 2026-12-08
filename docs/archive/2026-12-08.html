@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
   <meta name="theme-color" content="#0f172a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -70,6 +72,11 @@
       text-transform: uppercase;
       color: #bfdbfe;
     }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
     .theme-btn {
       background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
@@ -78,6 +85,29 @@
       padding: 6px 12px;
       font-size: 13px;
       cursor: pointer;
+    }
+    .update-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+      white-space: nowrap;
+    }
+    .update-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
     .hero h1 {
       margin: 0 0 6px;
@@ -297,11 +327,45 @@
   </style>
   <script>
     var EDITION_HEADLINES = {"sang": "☀️ BẢN TIN SÁNG — 08/12/2026"};
+    var CURRENT_VERSION = "2026-12-08T10:37:13+07:00";
+    var IS_LIVE_INDEX = false;
+    var _lastCheckMs = 0;
+
     (function() {
       var saved = localStorage.getItem("news-theme");
       var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.setAttribute("data-theme", saved || (preferDark ? "dark" : "light"));
+      if (window.location.search && window.location.search.indexOf("v=") !== -1 && window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", window.location.pathname + window.location.hash);
+      }
     })();
+    function showToast(msg) {
+      var el = document.getElementById("update-toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(function() { el.classList.remove("show"); }, 2400);
+    }
+    function checkForNewEdition(manual) {
+      if (!IS_LIVE_INDEX || !CURRENT_VERSION) return;
+      var now = Date.now();
+      if (!manual && now - _lastCheckMs < 30000) return;
+      _lastCheckMs = now;
+      fetch("./latest.json?t=" + now, { cache: "no-store" })
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (data && data.version && data.version !== CURRENT_VERSION) {
+            showToast("🔄 Đang cập nhật bản tin mới...");
+            window.location.replace("./index.html?v=" + encodeURIComponent(data.version));
+          } else if (manual) {
+            showToast("✅ Bạn đang xem bản tin mới nhất");
+          }
+        })
+        .catch(function() {
+          if (manual) showToast("⚠️ Không kiểm tra được kết nối mạng");
+        });
+    }
     function toggleTheme() {
       var cur = document.documentElement.getAttribute("data-theme");
       var next = cur === "dark" ? "light" : "dark";
@@ -335,6 +399,19 @@
         var cur = document.documentElement.getAttribute("data-theme");
         btn.textContent = cur === "dark" ? "☀️ Sáng" : "🌙 Tối";
       }
+      if (IS_LIVE_INDEX) {
+        checkForNewEdition(false);
+        document.addEventListener("visibilitychange", function() {
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        });
+        window.addEventListener("pageshow", function(e) {
+          if (e.persisted) checkForNewEdition(false);
+        });
+        window.addEventListener("focus", function() { checkForNewEdition(false); });
+        setInterval(function() {
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        }, 15 * 60 * 1000);
+      }
     });
   </script>
 </head>
@@ -343,12 +420,15 @@
     <div class="hero-inner">
       <div class="hero-top">
         <span class="brand-badge">Daily News Agent · Sáng 07:00 &amp; Tối 19:30</span>
-        <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+        <div class="hero-actions">
+          
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+        </div>
       </div>
       <h1 id="hero-headline">☀️ BẢN TIN SÁNG — 08/12/2026</h1>
-      <div class="hero-meta">Cập nhật mới nhất lúc 10:29 · 08/12/2026 (GMT+7) · AI · Kinh tế · Chính trị</div>
+      <div class="hero-meta">Cập nhật mới nhất lúc 10:37 · 08/12/2026 (GMT+7) · AI · Kinh tế · Chính trị</div>
       <div class="edition-tabs" role="tablist" aria-label="Chọn bản tin Sáng hoặc Tối">
-        <button type="button" class="edition-tab active" data-tab="sang" onclick="switchEdition('sang')">☀️ Bản tin Sáng <span class="tab-time">10:29</span></button><button type="button" class="edition-tab pending" disabled title="Chưa tới khung giờ phát hành">🌙 Bản tin Tối <span class="tab-time">19:30</span></button>
+        <button type="button" class="edition-tab active" data-tab="sang" onclick="switchEdition('sang')">☀️ Bản tin Sáng <span class="tab-time">10:37</span></button><button type="button" class="edition-tab pending" disabled title="Chưa tới khung giờ phát hành">🌙 Bản tin Tối <span class="tab-time">19:30</span></button>
       </div>
     </div>
   </header>
@@ -361,7 +441,7 @@
 
   <main class="container">
     <div class="back-bar"><a href="../index.html">← Quay về bản tin mới nhất</a></div>
-    <div class="edition-panel active" data-edition="sang"><div class="edition-meta-bar"><span>☀️ <b>Bản tin Sáng</b></span><span>Cập nhật 10:29 · 08/12/2026 (GMT+7)</span></div><section data-sec="overview" class="news-section"><h2 class="section-title"><span class="sec-icon">📰</span> Điểm tin nổi bật</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>☀️ BẢN TIN SÁNG — 08/12/2026</b></div></article></div></section><section data-sec="ai" class="news-section"><h2 class="section-title"><span class="sec-icon">🤖</span> I. AI &amp; Công nghệ</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Phê duyệt 19 nhiệm vụ công nghệ chiến lược:</b> Chính phủ vừa phê duyệt 19 nhiệm vụ công nghệ chiến lược với tổng kinh phí đầu tư hơn 6.600 tỷ đồng nhằm thúc đẩy nghiên cứu và ứng dụng khoa học công nghệ trọng điểm.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://baochinhphu.vn/19-nhiem-vu-cong-nghe-chien-luoc-duoc-phe-duyet-kinh-phi-hon-6600-ty-dong-102261207190151433.htm" target="_blank" rel="noopener noreferrer">Báo Chính phủ (KH&amp;CN) ↗</a></div></article>
+    <div class="edition-panel active" data-edition="sang"><div class="edition-meta-bar"><span>☀️ <b>Bản tin Sáng</b></span><span>Cập nhật 10:37 · 08/12/2026 (GMT+7)</span></div><section data-sec="overview" class="news-section"><h2 class="section-title"><span class="sec-icon">📰</span> Điểm tin nổi bật</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>☀️ BẢN TIN SÁNG — 08/12/2026</b></div></article></div></section><section data-sec="ai" class="news-section"><h2 class="section-title"><span class="sec-icon">🤖</span> I. AI &amp; Công nghệ</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Phê duyệt 19 nhiệm vụ công nghệ chiến lược:</b> Chính phủ vừa phê duyệt 19 nhiệm vụ công nghệ chiến lược với tổng kinh phí đầu tư hơn 6.600 tỷ đồng nhằm thúc đẩy nghiên cứu và ứng dụng khoa học công nghệ trọng điểm.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://baochinhphu.vn/19-nhiem-vu-cong-nghe-chien-luoc-duoc-phe-duyet-kinh-phi-hon-6600-ty-dong-102261207190151433.htm" target="_blank" rel="noopener noreferrer">Báo Chính phủ (KH&amp;CN) ↗</a></div></article>
 <article class="news-card"><div class="news-body"><b>Giải quyết nghịch lý đào tạo nhân lực thời AI:</b> Tại Diễn đàn Lãnh đạo về Đổi mới Giáo dục Đại học 2026, các chuyên gia thảo luận tháo gỡ nghịch lý khi 90% lãnh đạo đại học tin sinh viên đã sẵn sàng cho kỷ nguyên AI nhưng chỉ 15% nhà tuyển dụng đánh giá phù hợp yêu cầu công việc.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/tim-cach-thao-go-nghich-ly-90-15-trong-dao-tao-nhan-luc-thoi-ai-post1153116.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article>
 <article class="news-card"><div class="news-body"><b>Sáng chế sợi vải thông minh tích hợp kim loại lỏng:</b> PGS Trương Vĩ Khánh cùng các cộng sự tại Đại học Flinders (Australia) phát triển vật liệu dệt tích hợp kim loại lỏng gallium giúp quần áo có khả năng theo dõi sức khỏe và cảm nhận thay đổi sinh học.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://vnexpress.net/nha-khoa-hoc-viet-tao-soi-vai-thong-minh-co-kha-nang-cam-nhan-5153345.html" target="_blank" rel="noopener noreferrer">VnExpress Khoa học &amp; Công nghệ ↗</a></div></article></div></section><section data-sec="economy" class="news-section"><h2 class="section-title"><span class="sec-icon">📈</span> II. Kinh tế &amp; Tài chính</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Thành lập Khu kinh tế đặc biệt Long Thành:</b> Bộ Chính trị đã đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, tạo động lực phát triển kinh tế đột phá cho khu vực phía nam.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://baochinhphu.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-102261208100928038.htm" target="_blank" rel="noopener noreferrer">Báo Chính phủ (Kinh tế) ↗</a></div></article>
 <article class="news-card"><div class="news-body"><b>Khai mạc Kỳ họp thứ Tám HĐND TP.HCM khóa XI:</b> Kỳ họp diễn ra sáng 8/12 nhằm đánh giá tình hình kinh tế - xã hội năm 2026 và quyết định các định hướng trọng tâm năm 2027, với sự tham dự của Phó Chủ tịch Quốc hội Nguyễn Hồng Diên.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.vietnamplus.vn/tp-ho-chi-minh-the-che-hoa-va-thuc-hien-hieu-qua-co-che-tao-dot-pha-manh-me-cho-su-phat-trien-post1153117.vnp" target="_blank" rel="noopener noreferrer">VietnamPlus (TTXVN) ↗</a></div></article>
@@ -380,5 +460,6 @@
       Tự động tổng hợp lúc 07:00 Sáng &amp; 19:30 Tối (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo chính thống.
     </footer>
   </main>
+  <div id="update-toast" class="update-toast" role="status" aria-live="polite"></div>
 </body>
 </html>

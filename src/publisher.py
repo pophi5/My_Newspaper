@@ -286,6 +286,7 @@ def _render_html_page(
     daily_record: dict[str, Any],
     editions_index: list[dict[str, Any]],
     is_archive_page: bool,
+    build_version: str = "",
 ) -> str:
     """Render a standalone, mobile-first HTML page with Morning/Evening tabs and Dark Mode."""
     date_iso = str(daily_record["date"])
@@ -365,6 +366,13 @@ def _render_html_page(
         },
         ensure_ascii=False,
     )
+    current_version_js = json.dumps(build_version)
+    is_live_index_js = "false" if is_archive_page else "true"
+    refresh_btn_html = (
+        ""
+        if is_archive_page
+        else '<button id="refresh-btn" class="theme-btn" type="button" onclick="checkForNewEdition(true)" title="Kiểm tra tin mới">↻</button>'
+    )
 
     page_title = f"Bản Tin Ngày {date_display}"
 
@@ -373,6 +381,8 @@ def _render_html_page(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
   <meta name="theme-color" content="#0f172a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -440,6 +450,11 @@ def _render_html_page(
       text-transform: uppercase;
       color: #bfdbfe;
     }}
+    .hero-actions {{
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }}
     .theme-btn {{
       background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
@@ -448,6 +463,29 @@ def _render_html_page(
       padding: 6px 12px;
       font-size: 13px;
       cursor: pointer;
+    }}
+    .update-toast {{
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+      white-space: nowrap;
+    }}
+    .update-toast.show {{
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }}
     .hero h1 {{
       margin: 0 0 6px;
@@ -667,11 +705,45 @@ def _render_html_page(
   </style>
   <script>
     var EDITION_HEADLINES = {edition_headlines_js};
+    var CURRENT_VERSION = {current_version_js};
+    var IS_LIVE_INDEX = {is_live_index_js};
+    var _lastCheckMs = 0;
+
     (function() {{
       var saved = localStorage.getItem("news-theme");
       var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.setAttribute("data-theme", saved || (preferDark ? "dark" : "light"));
+      if (window.location.search && window.location.search.indexOf("v=") !== -1 && window.history && window.history.replaceState) {{
+        window.history.replaceState(null, "", window.location.pathname + window.location.hash);
+      }}
     }})();
+    function showToast(msg) {{
+      var el = document.getElementById("update-toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(function() {{ el.classList.remove("show"); }}, 2400);
+    }}
+    function checkForNewEdition(manual) {{
+      if (!IS_LIVE_INDEX || !CURRENT_VERSION) return;
+      var now = Date.now();
+      if (!manual && now - _lastCheckMs < 30000) return;
+      _lastCheckMs = now;
+      fetch("./latest.json?t=" + now, {{ cache: "no-store" }})
+        .then(function(r) {{ return r.ok ? r.json() : null; }})
+        .then(function(data) {{
+          if (data && data.version && data.version !== CURRENT_VERSION) {{
+            showToast("🔄 Đang cập nhật bản tin mới...");
+            window.location.replace("./index.html?v=" + encodeURIComponent(data.version));
+          }} else if (manual) {{
+            showToast("✅ Bạn đang xem bản tin mới nhất");
+          }}
+        }})
+        .catch(function() {{
+          if (manual) showToast("⚠️ Không kiểm tra được kết nối mạng");
+        }});
+    }}
     function toggleTheme() {{
       var cur = document.documentElement.getAttribute("data-theme");
       var next = cur === "dark" ? "light" : "dark";
@@ -705,6 +777,19 @@ def _render_html_page(
         var cur = document.documentElement.getAttribute("data-theme");
         btn.textContent = cur === "dark" ? "☀️ Sáng" : "🌙 Tối";
       }}
+      if (IS_LIVE_INDEX) {{
+        checkForNewEdition(false);
+        document.addEventListener("visibilitychange", function() {{
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        }});
+        window.addEventListener("pageshow", function(e) {{
+          if (e.persisted) checkForNewEdition(false);
+        }});
+        window.addEventListener("focus", function() {{ checkForNewEdition(false); }});
+        setInterval(function() {{
+          if (document.visibilityState === "visible") checkForNewEdition(false);
+        }}, 15 * 60 * 1000);
+      }}
     }});
   </script>
 </head>
@@ -713,7 +798,10 @@ def _render_html_page(
     <div class="hero-inner">
       <div class="hero-top">
         <span class="brand-badge">Daily News Agent · Sáng 07:00 &amp; Tối 19:30</span>
-        <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+        <div class="hero-actions">
+          {refresh_btn_html}
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+        </div>
       </div>
       <h1 id="hero-headline">{html.escape(header_title)}</h1>
       <div class="hero-meta">Cập nhật mới nhất lúc {html.escape(updated_display)} (GMT+7) · AI · Kinh tế · Chính trị</div>
@@ -744,6 +832,7 @@ def _render_html_page(
       Tự động tổng hợp lúc 07:00 Sáng &amp; 19:30 Tối (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo chính thống.
     </footer>
   </main>
+  <div id="update-toast" class="update-toast" role="status" aria-live="polite"></div>
 </body>
 </html>
 """
@@ -805,10 +894,28 @@ def publish_github_pages(
         encoding="utf-8",
     )
 
+    build_version = now_vn.isoformat(timespec="seconds")
+
+    (docs_dir / "latest.json").write_text(
+        json.dumps(
+            {
+                "version": build_version,
+                "date": date_iso,
+                "edition": slot,
+                "updated_display": updated_display,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
     archive_html = _render_html_page(
         daily_record=daily_record,
         editions_index=editions_index,
         is_archive_page=True,
+        build_version=build_version,
     )
     archive_path = archive_dir / f"{date_iso}.html"
     archive_path.write_text(archive_html, encoding="utf-8")
@@ -817,6 +924,7 @@ def publish_github_pages(
         daily_record=daily_record,
         editions_index=editions_index,
         is_archive_page=False,
+        build_version=build_version,
     )
     index_path = docs_dir / "index.html"
     index_path.write_text(index_html, encoding="utf-8")
