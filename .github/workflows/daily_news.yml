@@ -1,0 +1,64 @@
+name: Daily News Digest
+
+on:
+  schedule:
+    # 00:00 UTC hang ngay = 07:00 sang gio Viet Nam (GMT+7)
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Chay thu nghiem (khong gui Telegram, khong commit sent_articles.json)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Daily News Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
+          PUBLISH_GITHUB_PAGES: 'true'
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -m src.main --dry-run
+          else
+            python -m src.main
+          fi
+
+      - name: Commit and push updated sent_articles.json and GitHub Pages docs
+        if: ${{ inputs.dry_run != true && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sent_articles.json docs/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: publish daily news digest & update history"
+            git push
+          else
+            echo "Khong co thay doi trong data/sent_articles.json va docs/."
+          fi

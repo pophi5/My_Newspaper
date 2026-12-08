@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bản Tin Sáng">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="apple-touch-icon" href="../icon.svg">
+  <title>Bản Tin Sáng — 08/12/2026</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --header-bg: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #1f2937;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --header-bg: linear-gradient(135deg, #020617 0%, #172554 100%);
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: var(--header-bg);
+      color: #ffffff;
+      padding: calc(20px + env(safe-area-inset-top)) 16px 22px;
+    }
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .brand-badge {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #bfdbfe;
+    }
+    .theme-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(20px, 5vw, 26px);
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    .hero-meta {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+      backdrop-filter: blur(8px);
+    }
+    .sticky-nav-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .sticky-nav-inner::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 18px 14px calc(36px + env(safe-area-inset-bottom));
+    }
+    .back-bar {
+      margin-bottom: 14px;
+    }
+    .back-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .news-section {
+      margin-bottom: 28px;
+      scroll-margin-top: 64px;
+    }
+    .section-title {
+      font-size: 18px;
+      margin: 0 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .news-body b {
+      color: var(--text);
+    }
+    .item-source {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .source-label {
+      font-weight: 600;
+    }
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .source-link:hover {
+      text-decoration: underline;
+    }
+    .empty-note {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    .archive-box {
+      margin-top: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .archive-title {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .archive-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .archive-chip {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 8px;
+    }
+    .archive-chip.active {
+      color: #ffffff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+  </style>
+  <script>
+    (function() {
+      var saved = localStorage.getItem("news-theme");
+      var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (preferDark ? "dark" : "light"));
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute("data-theme");
+      var next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("news-theme", next);
+      var btn = document.getElementById("theme-toggle");
+      if (btn) btn.textContent = next === "dark" ? "☀️ Sáng" : "🌙 Tối";
+    }
+    window.addEventListener("DOMContentLoaded", function() {
+      var btn = document.getElementById("theme-toggle");
+      if (btn) {
+        var cur = document.documentElement.getAttribute("data-theme");
+        btn.textContent = cur === "dark" ? "☀️ Sáng" : "🌙 Tối";
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <span class="brand-badge">Daily News Agent</span>
+        <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()">🌙 Tối</button>
+      </div>
+      <h1>☀️ BẢN TIN SÁNG — 08/12/2026</h1>
+      <div class="hero-meta">Cập nhật lúc 10:15 · 08/12/2026 (GMT+7) · AI · Kinh tế · Chính trị</div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Chuyển nhanh chuyên mục">
+    <div class="sticky-nav-inner">
+      <a class="nav-pill" href="#ai">🤖 AI &amp; Công nghệ</a><a class="nav-pill" href="#economy">📈 Kinh tế &amp; Tài chính</a><a class="nav-pill" href="#politics">🌍 Chính trị &amp; Thế giới</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="back-bar"><a href="../index.html">← Quay về bản tin mới nhất</a></div>
+    <section id="ai" class="news-section"><h2 class="section-title"><span class="sec-icon">🤖</span> I. AI &amp; Công nghệ</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Nhà khoa học Việt Nam phát triển sợi vải thông minh tích hợp kim loại lỏng:</b> PGS Trương Vĩ Khánh tại Đại học Flinders (Australia) và các cộng sự đã tạo ra vật liệu dệt tích hợp kim loại lỏng gallium, giúp quần áo thông thường có khả năng cảm nhận sinh học để theo dõi nhịp tim, chuyển động và hỗ trợ phát hiện bất thường sức khỏe mà không cần đeo thiết bị rời.</div><div class="item-source"><span class="source-label">Nguồn:</span> VnExpress Khoa học &amp; Công nghệ</div></article>
+<article class="news-card"><div class="news-body"><b>Luật Sở hữu trí tuệ sửa đổi giúp cắt giảm thủ tục hành chính:</b> Được Quốc hội thông qua và có hiệu lực, Luật Sở hữu trí tuệ sửa đổi bãi bỏ 18 thủ tục hành chính và cắt giảm 5 điều kiện kinh doanh, bao gồm việc đưa hoạt động giám định sở hữu trí tuệ ra khỏi danh mục ngành nghề kinh doanh có điều kiện nhằm rút ngắn thời gian xử lý hồ sơ.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://vnexpress.net/luat-so-huu-tri-tue-sua-doi-gop-phan-rut-ngan-thoi-gian-xu-ly-ho-so-5153453.html" target="_blank" rel="noopener noreferrer">VnExpress Khoa học &amp; Công nghệ ↗</a></div></article></div></section><section id="economy" class="news-section"><h2 class="section-title"><span class="sec-icon">📈</span> II. Kinh tế &amp; Tài chính</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Elon Musk mất 36 tỷ USD sau khi thương vụ Tesla - SpaceX đổ bể:</b> Cổ phiếu Tesla giảm 10,3% và SpaceX sụt gần 3% trong phiên đầu tuần sau khi Tesla thông báo chấm dứt đàm phán sáp nhập do không thể thống nhất các điều khoản và định giá, khiến tài sản của Elon Musk sụt giảm 36,3 tỷ USD nhưng ông vẫn là người giàu nhất thế giới với 822,6 tỷ USD.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://vnexpress.net/elon-musk-mat-36-ty-usd-vi-thuong-vu-tesla-spacex-do-be-5153515.html" target="_blank" rel="noopener noreferrer">VnExpress Kinh doanh ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Ty phú Pháp Vincent Bolloré bị tát khi đến tòa án Paris:</b> Tỷ phú truyền thông 74 tuổi Vincent Bolloré – người đang đối mặt với các cáo buộc tham gia và vi phạm lòng tin liên quan đến bầu cử ở Togo và Guinea – đã bất ngờ bị một người đàn ông tát vào mặt khi bước vào tòa án.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.bbc.co.uk/news/videos/cx24e80149deo" target="_blank" rel="noopener noreferrer">BBC Business ↗</a></div></article></div></section><section id="politics" class="news-section"><h2 class="section-title"><span class="sec-icon">🌍</span> III. Chính trị &amp; Thế giới</h2><div class="cards-stack"><article class="news-card"><div class="news-body"><b>Chính phủ yêu cầu hoàn thiện chế độ tiền lương và phụ cấp công chức:</b> Trong nghị quyết phiên họp thường kỳ tháng 11, Chính phủ giao Bộ Nội vụ hoàn thiện đề án tiền lương, phụ cấp và giải quyết các bất cập đối với cán bộ, công chức cấp xã, đồng thời xây dựng hệ thống vị trí việc làm giai đoạn 2027-2031 trong quý IV/2026.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html" target="_blank" rel="noopener noreferrer">VnExpress Thời sự ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Cổ phiếu Nvidia tiếp tục sụt giảm do hoãn nộp báo cáo tài chính:</b> Cổ phiếu Nvidia tiếp tục giảm mạnh gần 6% trong ngày thứ Hai sau khi sụt gần 8% trước đó, do hãng chip phải hoãn nộp báo cáo tài chính định kỳ quý (báo cáo 10-Q) với Ủy ban Chứng khoán và Giao dịch Mỹ (SEC) do phát hiện những điểm yếu nội bộ liên quan đến vụ bê bối đời tư của CEO Jensen Huang.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo" target="_blank" rel="noopener noreferrer">BBC World ↗</a></div></article>
+<article class="news-card"><div class="news-body"><b>Miền Bắc trải qua đợt nắng nóng kỷ lục trong tháng 12:</b> Do không khí lạnh suy yếu kết hợp với hiện tượng El Nino mạnh, nhiều trạm khí tượng tại miền Bắc ghi nhận nền nhiệt ngày lên tới 32-34 độ C, phá vỡ hàng loạt kỷ lục nhiệt độ trong tháng 12 và khiến thời tiết oi bức như mùa hè.</div><div class="item-source"><span class="source-label">Nguồn:</span> <a class="source-link" href="https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html" target="_blank" rel="noopener noreferrer">VnExpress Thời sự ↗</a></div></article></div></section>
+
+    <section class="archive-box">
+      <h3 class="archive-title">🗂️ Lưu trữ các số gần đây</h3>
+      <div class="archive-list">
+        <a class="archive-chip active" href="./2026-12-08.html">08/12/2026</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Tự động tổng hợp mỗi sáng 07:00 (GMT+7) bởi Daily News Agent · Trích dẫn trực tiếp từ nguồn báo gốc.
+    </footer>
+  </main>
+</body>
+</html>
