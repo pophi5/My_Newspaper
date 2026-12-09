@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "date_display": "09/12/2026",
-  "latest_edition": "sang",
+  "latest_edition": "toi",
   "editions": {
     "sang": {
       "headline": "☀️ BẢN TIN SÁNG — 09/12/2026",
@@ -48,6 +48,44 @@
             "<b>Thủ tướng Cộng hòa Czech kết thúc tốt đẹp chuyến thăm chính thức Việt Nam:</b> Chuyến thăm đánh dấu bước phát triển mới trong quan hệ song phương, thúc đẩy mở rộng hợp tác chiến lược trong các lĩnh vực hạ tầng và công nghiệp giữa hai nước.\n— Nguồn: <a href=\"https://baochinhphu.vn/thu-tuong-cong-hoa-czech-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-102261208233145669.htm\">Báo Chính phủ</a>, <a href=\"https://nhandan.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-post1008670.html\">Báo Nhân Dân</a>",
             "<b>Chủ tịch Quốc hội Trần Thanh Mẫn hội đàm với Chủ tịch Quốc hội Kazakhstan:</b> Tại thủ đô Astana, hai nhà lãnh đạo đã thảo luận các biện pháp làm sâu sắc hơn quan hệ Đối tác Chiến lược vừa được nâng cấp, thúc đẩy hợp tác nghị viện, kinh tế và chia sẻ kinh nghiệm lập pháp.\n— Nguồn: <a href=\"https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-quoc-hoi-kazakhstan-102261208232204138.htm\">Báo Chính phủ</a>",
             "<b>Mỹ truy tố nhóm doanh nhân liên quan cáo buộc tuồn chip AI sang Trung Quốc:</b> Bộ Tư pháp Mỹ đã công bố bản cáo trạng đối với các cá nhân, trong đó có một giám đốc điều hành liên quan đến hãng Megaspeed, với cáo buộc vi phạm lệnh cấm vận xuất khẩu khi tìm cách vận chuyển các máy chủ chứa chip Nvidia cao cấp vào Trung Quốc.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cm3wg2131z7yo\">BBC Business</a>, <a href=\"https://vnexpress.net/my-truy-to-nhom-doanh-nhan-voi-cao-buoc-tuon-chip-ai-sang-trung-quoc-5153944.html\">VnExpress Thế giới</a>"
+          ]
+        }
+      ]
+    },
+    "toi": {
+      "headline": "🌙 BẢN TIN TỐI — 09/12/2026",
+      "updated_display": "16:39 · 09/12/2026",
+      "time_short": "16:39",
+      "sections": [
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Robot hình người ném bóng rổ chính xác tuyệt đối:</b> Nhóm nghiên cứu tại Đại học Khoa học và Công nghệ Hong Kong (HKUST) đã phát triển mô hình AnyShot, giúp robot hình người như Unitree G1 và Agibot A3 đạt tỷ lệ ném bóng rổ chính xác 100% trong 50 cú ném liên tiếp từ các vị trí khác nhau trên sân. — Nguồn: <a href=\"https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html\">VnExpress Khoa học &amp; Công nghệ</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Việt Nam và Mỹ hoàn tất đàm phán thương mại đối ứng:</b> Thủ tướng Lê Minh Hưng cho biết Việt Nam và Mỹ đã hoàn tất đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng, chuẩn bị công bố kết quả để tạo môi trường cạnh tranh và thuận lợi cho các nhà đầu tư. — Nguồn: <a href=\"https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html\">VnExpress Kinh doanh</a>",
+            "<b>Đề xuất gỡ thông báo tạm hoãn xuất cảnh cho người bị mạo danh lập doanh nghiệp:</b> Bộ Tài chính và Cục Thuế đang tham mưu cơ chế tháo gỡ, cho phép gỡ thông báo tạm hoãn xuất cảnh ngay khi cơ quan công an xác nhận tiếp nhận vụ việc đối với các cá nhân bị mạo danh thông tin để thành lập doanh nghiệp phát sinh nợ thuế. — Nguồn: <a href=\"https://www.vietnamplus.vn/de-xuat-go-thong-bao-tam-hoan-xuat-canh-voi-nguoi-bi-mao-danh-lap-doanh-nghiep-post1153512.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Vụ JCB bị cáo buộc cung cấp máy móc cho Nga:</b> Giám đốc điều hành hãng chế tạo máy xây dựng JCB đã được triệu tập trước các nghị sĩ Anh để giải trình về cáo buộc thiết bị của hãng tiếp tục được đưa sang Nga sau các lệnh trừng phạt. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cq1j62w4drdgo\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Tấn công vào tòa nhà chọc trời Kingdom Tower tại Riyadh:</b> Một vật thể bay từ lực lượng Houthi tại Yemen đã tấn công tòa tháp biểu tượng Kingdom Tower ở thủ đô Riyadh của Saudi Arabia, khiến ít nhất 13 người bị thương và gây thiệt hại vật chất. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cr782q4gv2glo\">BBC World</a>, <a href=\"https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1\">Financial Times</a>",
+            "<b>Ấn Độ cách ly hơn 400 người sau các ca tử vong vì virus Nipah:</b> Giới chức bang Telangana (miền nam Ấn Độ) đã tiến hành cách ly hơn 400 người, đẩy mạnh xét nghiệm và vệ sinh sau khi ghi nhận 4 ca tử vong do nhiễm virus Nipah khởi nguồn từ một buổi tụ tập uống nước cọ. — Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss\">Al Jazeera</a>",
+            "<b>Sáp nhập và sắp xếp lại bộ máy hành chính tại TP.HCM:</b> HĐND TP.HCM thông qua nghị quyết sáp nhập Sở Du lịch vào Sở Văn hóa và Thể thao thành Sở Văn hóa, Thể thao và Du lịch, đồng thời chuyển Sở An toàn thực phẩm thành Chi cục An toàn thực phẩm trực thuộc Sở Y tế từ ngày 1/1/2027. — Nguồn: <a href=\"https://vnexpress.net/hai-so-du-lich-an-toan-thuc-pham-tp-hcm-dung-hoat-dong-5153805.html\">VnExpress Thời sự</a>"
           ]
         }
       ]
