@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-10",
+  "date_display": "10/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 10/12/2026",
+      "updated_display": "10:27 · 10/12/2026",
+      "time_short": "10:27",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 10/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>ChatGPT bổ sung tính năng can thiệp khẩn cấp đối với hội thoại có dấu hiệu bạo lực:</b> OpenAI vừa triển khai các biện pháp bảo vệ mới nhằm đưa ra cảnh báo trong khung chat, kết thúc cuộc trò chuyện hoặc tạm ngưng quyền truy cập tài khoản khi phát hiện người dùng có biểu hiện bám chấp vào hành vi bạo lực đối với người khác. Trong quá trình thử nghiệm, các tài khoản bật tính năng này đã giảm 43% số tin nhắn có nguy cơ gây hại.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations\">The Verge</a>, <a href=\"https://openai.com/index/violence-interventions-in-chatgpt\">OpenAI News</a>",
+            "<b>Nút tắt nguồn ẩn trên iPhone khiến nhiều người dùng bất ngờ:</b> Cộng đồng mạng đang xôn xao trước một video chia sẻ tính năng tắt nguồn nhanh thông qua biểu tượng ảo nằm ở góc trên cùng của Trung tâm điều khiển (Control Center). Dù đã được Apple âm thầm tích hợp từ năm 2024 cùng bản cập nhật iOS 18, nhiều người dùng vẫn không hay biết và duy trì thói quen dùng phím cứng trong nhiều năm qua.\n— Nguồn: <a href=\"https://vnexpress.net/nut-tat-nguon-an-it-nguoi-biet-tren-iphone-5154391.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>Tàu quỹ đạo Mars Odyssey của NASA cạn kiệt nhiên liệu sau 25 năm hoạt động:</b> Sau hơn một phần tư thế kỷ thực hiện sứ mệnh lập kỷ lục về độ bền, thăm dò các mỏ nước đá và làm cầu nối liên lạc vô tuyến cho các rover trên Sao Hỏa, tàu Mars Odyssey đã chính thức ngừng hoạt động sau khi cạn kiệt nhiên liệu hydrazine.\n— Nguồn: <a href=\"https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/\">Ars Technica</a>",
+            "<b>Microsoft cập nhật Windows 11 Search nhằm giải quyết các phàn nàn lâu năm:</b> Bản cập nhật KB5135566 vừa được phát hành mang lại thay đổi vĩnh viễn cho thanh tìm kiếm trên thanh tác vụ của Windows 11, qua đó loại bỏ lớp vỏ WebView2 và khung xem trước từng gây nhiều bất tiện cho người dùng.\n— Nguồn: <a href=\"https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/\">Ars Technica</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Nvidia giảm lương của CEO Jensen Huang xuống 1 USD và đối mặt cảnh báo tiền phạt lớn:</b> Sau khi được tái bổ nhiệm, CEO Jensen Huang đã đồng ý giảm lương cơ bản xuống còn 1 USD và không nhận thưởng đến năm 2028, đồng thời từ bỏ 189 triệu USD quyền chọn cổ phiếu sau khi vướng bê bối cá nhân. Hãng chip này cũng cảnh báo có thể phải đối mặt với các khoản tiền phạt lớn do vướng mắc liên quan đến quy định hạn chế xuất khẩu sang Trung Quốc.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cw62pd2vdv0go\">BBC Business</a>, <a href=\"https://vnexpress.net/nvidia-giam-luong-jensen-huang-con-1-usd-sau-be-boi-tinh-ai-5154450.html\">VnExpress Thế giới</a>",
+            "<b>Hà Nội phấn đấu cấp sổ đỏ cho hơn 12.300 căn hộ trong quý III/2027:</b> Thành phố Hà Nội đặt mục tiêu tháo gỡ vướng mắc đất đai để hoàn thành việc cấp giấy chứng nhận cho 12.322 căn hộ chung cư chưa được cấp sổ và giải quyết khoảng 22.000 trường hợp tồn đọng về giao đất dịch vụ trong năm 2027.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/ha-noi-phan-dau-cap-so-do-cho-12322-can-ho-trong-quy-iii2027-post1153668.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Lâm Đồng đặt mục tiêu tăng trưởng GRDP năm 2027 đạt 11%:</b> Tại kỳ họp HĐND tỉnh khóa XI, lãnh đạo Lâm Đồng định hướng ưu tiên bố trí nguồn lực đầu tư các công trình kết nối vùng và phục vụ dân sinh, đồng thời đẩy nhanh tiến độ các dự án trọng điểm như các tuyến cao tốc để hoàn thành mục tiêu tăng trưởng kinh tế trong năm tới.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/lam-dong-uu-tien-bo-tri-nguon-luc-dau-tu-cac-cong-trinh-phuc-vu-dan-sinh-post1153669.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Ngành rượu vang California oằn mình trước áp lực thương chiến và thói quen tiêu dùng thay đổi:</b> Các nhà sản xuất rượu vang tại California đang chịu tổn thất nặng nề sau khi các tỉnh của Canada cấm nhập khẩu rượu vang Mỹ để đáp trả thuế quan, trong bối cảnh lượng người tiêu dùng không uống rượu (teetotallers) ngày càng gia tăng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/crx20e1vw5gno\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Ban Bí thư ban hành Quy chế mới về tổ chức và hoạt động của hội quần chúng ở Trung ương:</b> Thường trực Ban Bí thư Trần Cẩm Tú vừa ký Quyết định số 665-QĐ/TW ban hành Quy chế tổ chức và hoạt động của hội quần chúng do Đảng, Nhà nước giao nhiệm vụ ở Trung ương, có hiệu lực từ ngày ký và thay thế các quyết định trước đó nhằm siết chặt quản lý và nâng cao hiệu quả hoạt động.\n— Nguồn: <a href=\"https://baochinhphu.vn/quy-che-to-chuc-va-hoat-dong-cua-hoi-quan-chung-do-dang-nha-nuoc-giao-nhiem-vu-o-trung-uong-102261210092953075.htm\">Báo Chính phủ</a>",
+            "<b>Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Chủ tịch cơ quan Kiểm toán tối cao Kazakhstan:</b> Trong khuôn khổ chuyến thăm chính thức Kazakhstan, các lãnh đạo cấp cao hai nước tiếp tục thúc đẩy hợp tác song phương, trong khi Phu nhân Chủ tịch Quốc hội Nguyễn Thị Thanh Nga đã đến thăm Học viện Vũ đạo quốc gia Kazakhstan.\n— Nguồn: <a href=\"https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-chu-tich-co-quan-kiem-toan-toi-cao-kazakhstan-102261210095226795.htm\">Báo Chính phủ</a>, <a href=\"https://www.vietnamplus.vn/phu-nhan-chu-tich-quoc-hoi-tham-hoc-vien-vu-dao-quoc-gia-kazakhstan-post1153650.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Iraq chính thức cấm phát hành trò chơi điện tử Grand Theft Auto VI:</b> Cơ quan quản lý truyền thông và viễn thông Iraq đã ra lệnh cấm tựa game bom tấn này nhằm bảo vệ trẻ em và xã hội khỏi các nội dung kỹ thuật số có hại, đồng thời tuyên bố sẽ xử phạt nặng các doanh nghiệp vi phạm.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss\">Al Jazeera</a>",
+            "<b>Khảo sát cho thấy trẻ em Úc vẫn truy cập mạng xã hội bất chấp lệnh cấm:</b> Báo cáo từ cơ quan giám sát an toàn trực tuyến eSafety ghi nhận số lượng trẻ em sử dụng Instagram và TikTok sau sáu tháng triển khai luật cấm mạng xã hội cho người dưới 16 tuổi thậm chí còn cao hơn trước, trong khi TikTok vừa phải nhận án phạt tài chính đầu tiên vì không hợp tác cung cấp tài liệu theo yêu cầu của cơ quan chức năng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c64gn0jqnp09o\">BBC World</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
