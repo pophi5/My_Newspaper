@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-11",
+  "date_display": "11/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 11/12/2026",
+      "updated_display": "13:02 · 11/12/2026",
+      "time_short": "13:02",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 11/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Hỗ trợ khởi nghiệp sáng tạo vượt “thung lũng chết”:</b> Việt Nam đang triển khai 5 nhịp cầu vững chắc nhằm hỗ trợ hệ sinh thái khởi nghiệp sáng tạo vượt qua giai đoạn khó khăn, thu hút sự đồng hành của Nhà nước và cộng đồng.\n— Nguồn: <a href=\"https://baochinhphu.vn/viet-nam-xay-5-nhip-cau-vung-chac-dua-khoi-nghiep-sang-tao-vuot-thung-lung-chet-102261211102819765.htm\">Báo Chính phủ (KH&amp;CN)</a>, <a href=\"https://vnexpress.net/nha-nuoc-va-cong-dong-xay-cau-de-startup-vuot-qua-thung-lung-chet-5154952.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>Nvidia thay đổi mô hình kinh doanh chip AI:</b> Giám đốc điều hành Jensen Huang cho biết Nvidia sẽ giữ quyền sở hữu các hệ thống đám mây AI và giám sát chặt chẽ vị trí sử dụng chip để ngăn chặn tình trạng buôn lậu và chuyển hướng công nghệ trái phép sang thị trường nước ngoài.\n— Nguồn: <a href=\"https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing\">The Verge</a>, <a href=\"https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/\">TechCrunch AI</a>, <a href=\"https://www.bbc.co.uk/news/articles/cmglr31p7w87o\">BBC Business</a>",
+            "<b>OpenAI cam kết 100 triệu USD phát triển nhà ở San Francisco:</b> OpenAI công bố khoản tài trợ lên tới 100 triệu USD dưới dạng các khoản vay chi phí thấp nhằm thúc đẩy các dự án nhà ở đang bị trì trệ do chi phí xây dựng cao tại thành phố San Francisco.\n— Nguồn: <a href=\"https://openai.com/index/investing-in-san-francisco-housing\">OpenAI News</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Hà Nội xử lý dứt điểm hồ sơ sổ đỏ trong quý 1/2027:</b> Ban Thường vụ Thành ủy Hà Nội vừa có văn bản yêu cầu các cấp ngành giải quyết dứt điểm các hồ sơ đề nghị cấp giấy chứng nhận quyền sử dụng đất tồn đọng, quá hạn đối với các trường hợp đủ điều kiện trong quý 1 năm 2027.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/ha-noi-xu-ly-dut-diem-ho-so-cap-so-do-trong-quy-1-nam-2027-post1153971.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Bộ Công Thương làm rõ tiêu chí xuất xứ Việt Nam với doanh nghiệp AmCham:</b> Bộ Công Thương khẳng định thương nhân được tự xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước theo Nghị định 384/2026/NĐ-CP, hoàn toàn không phải xin giấy chứng nhận xuất xứ nội địa hay phát sinh thủ tục hành chính.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/bo-cong-thuong-lam-ro-tieu-chi-xac-dinh-xuat-xu-viet-nam-voi-doanh-nghiep-amcham-post1153956.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Thị trường châu Á giảm điểm và lạm phát Mỹ:</b> Chỉ số giá tiêu dùng (CPI) tháng 11 của Mỹ ghi nhận mức giảm nhẹ nhưng tỷ lệ lạm phát hàng năm vẫn ở mức 3,7%, trong khi thị trường chứng khoán châu Á đồng loạt giảm điểm do lo ngại Cục Dự trữ Liên bang Mỹ (Fed) có thể tiếp tục tăng lãi suất.\n— Nguồn: <a href=\"https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html\">CNBC Economy</a>, <a href=\"https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1\">Financial Times</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Công bố Lệnh của Chủ tịch nước về 19 luật mới:</b> Văn phòng Chủ tịch nước đã công bố Lệnh công bố 19 đạo luật vừa được Quốc hội khóa mới thông qua nhằm hoàn thiện hành lang pháp lý cho phát triển kinh tế - xã hội đất nước.\n— Nguồn: Báo Chính phủ",
+            "<b>Tổng thống Mỹ Donald Trump bác bỏ khả năng chấm dứt xung đột với Iran:</b> Lãnh đạo Nhà Trắng tuyên bố tiếp tục duy trì áp lực quân sự và ngoại giao tại Trung Đông, đồng thời để ngỏ khả năng tấn công các cơ sở hạt nhân ngầm của Tehran.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/tong-thong-my-donald-trump-bac-bo-kha-nang-cham-dut-xung-dot-voi-iran-post1153836.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Triều Tiên tái khẳng định lập trường hạt nhân:</b> Bình Nhưỡng tuyên bố không từ bỏ vũ khí hạt nhân và bác bỏ mục tiêu phi hạt nhân hóa Bán đảo Triều Tiên mà Mỹ và Hàn Quốc vừa đưa ra tại cuộc họp Nhóm Tham vấn hạt nhân (NCG).\n— Nguồn: <a href=\"https://www.vietnamplus.vn/trieu-tien-tiep-tuc-duy-tri-lap-truong-ve-van-de-hat-nhan-post1153928.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
