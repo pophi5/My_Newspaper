@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-12",
+  "date_display": "12/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 12/12/2026",
+      "updated_display": "13:00 · 12/12/2026",
+      "time_short": "13:00",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 12/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>OpenAI ra mắt mô hình hàng đầu GPT-6.3 Astra:</b> Phiên bản mới được tích hợp khả năng hiểu trực tiếp âm thanh và video thay vì chuyển đổi qua hình ảnh tĩnh hay văn bản, đồng thời vượt trội trên nhiều tiêu chuẩn đánh giá về lập trình và tác vụ chuyên môn.\n— Nguồn: <a href=\"https://openai.com/index/introducing-gpt-6-3-astra\">OpenAI News</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\">The Verge</a>",
+            "<b>Cơ chế phát hiện SynthID của Google tích hợp C2PA:</b> Công cụ này giờ đây có thể kiểm tra thông tin xác thực nội dung C2PA để phát hiện hình ảnh và video do AI tạo ra, đồng thời hiển thị lịch sử chỉnh sửa và các ứng dụng đã sử dụng.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\">The Verge</a>",
+            "<b>Kiểm tra độ bền màn hình gập của iPhone Duo:</b> Trợ giúp từ hệ thống robot chuyên dụng, chuyên trang CNet ghi nhận thiết bị màn hình gập của Apple vẫn hoạt động ổn định sau hơn một triệu lần gập mở, tương đương khoảng 27 năm sử dụng thực tế.\n— Nguồn: <a href=\"https://vnexpress.net/iphone-duo-van-hoat-dong-sau-mot-trieu-lan-gap-mo-5154390.html\">VnExpress Khoa học &amp; Công nghệ</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Hội thảo quốc tế ngành dừa - CocoNext 2026:</b> Phát biểu tại sự kiện ở Vĩnh Long, Phó Thủ tướng Hồ Quốc Dũng nhấn mạnh mục tiêu chuyển dịch ngành dừa từ phát triển số lượng sang nâng cao chất lượng và giá trị gia tăng, hướng tới cột mốc xuất khẩu 1,15 tỷ USD và đưa Việt Nam vào nhóm 3 quốc gia xuất khẩu dừa hàng đầu thế giới.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nganh-dua-vinh-long-huong-toi-cot-moc-xuat-khau-1-ty-usd-post1154178.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://baochinhphu.vn/pho-thu-tuong-ho-quoc-dung-nang-gia-tri-tao-dong-luc-phat-trien-moi-cho-nganh-dua-viet-nam-102261212103558923.htm\">Báo Chính phủ</a>",
+            "<b>Chứng khoán Mỹ giảm điểm do lo ngại vốn đầu tư AI:</b> Phố Wall ghi nhận tuần sụt giảm mạnh khi chỉ số Dow Jones mất 3,5%, S&amp;P; 500 giảm 3,2% và Nasdaq Composite giảm 2,5%, chịu áp lực từ các hoài nghi về hiệu quả vốn đầu tư trí tuệ nhân tạo cùng động thái thắt chặt tiền tệ của Cục Dự trữ Liên bang Mỹ (Fed).\n— Nguồn: <a href=\"https://www.vietnamplus.vn/noi-lo-ve-nguon-von-cho-tri-tue-nhan-tao-keo-pho-wall-di-xuong-post1154169.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Ryanair thông báo sự cố rò rỉ dữ liệu hành khách:</b> Hãng hàng không giá rẻ Ryanair xác nhận một vụ vi phạm bảo mật tại bên thứ ba APEXX đã ảnh hưởng đến thông tin cá nhân của khoảng nửa triệu hành khách, tuy nhiên dữ liệu thanh toán không bị xâm nhập.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cwgkl47djn35o\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Thượng viện Mỹ thông qua dự luật ngân sách tránh đóng cửa chính phủ:</b> Với tỷ lệ 82-14, các thượng nghị sĩ đã bỏ phiếu thông qua gói chi tiêu giúp duy trì hoạt động của các cơ quan liên bang cho đến ngày 19/3, qua đó ngăn chặn nguy cơ chính phủ đóng cửa ngay trước kỳ nghỉ lễ.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cwj0538ngd21o\">BBC World</a>",
+            "<b>Vụ xả súng tại trung tâm Hồi giáo ở Milwaukee:</b> Cảnh sát Mỹ xác nhận một tay súng 19 tuổi mặc áo chống đạn có ký hiệu chữ vạn đã thực hiện cuộc tấn công nhắm vào cộng đồng Hồi giáo tại bang Wisconsin, khiến 1 người thiệt mạng và 1 người bị thương trước khi nghi phạm bị tiêu diệt bởi một người dân có vũ trang.\n— Nguồn: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss\">Al Jazeera</a>, <a href=\"https://www.bbc.co.uk/news/articles/cq4gnd3v81dro\">BBC World</a>",
+            "<b>Trung Quốc và Campuchia hợp tác trấn áp tội phạm lừa đảo xuyên biên giới:</b> Lực lượng chức năng hai nước đã tiến hành kiểm tra 13 cơ sở tại Sihanoukville, Kandal và Svay Rieng, đồng thời triệt phá hơn 380 địa điểm lừa đảo trực tuyến trong năm nay nhằm bắt giữ các đối tượng cầm đầu và tài trợ mạng lưới tội phạm.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/trung-quoc-va-campuchia-phoi-hop-tran-ap-toi-pham-lua-dao-xuyen-bien-gioi-post1154177.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
