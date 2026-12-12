@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_display": "12/12/2026",
-  "latest_edition": "sang",
+  "latest_edition": "toi",
   "editions": {
     "sang": {
       "headline": "☀️ BẢN TIN SÁNG — 12/12/2026",
@@ -48,6 +48,45 @@
             "<b>Thượng viện Mỹ thông qua dự luật ngân sách tránh đóng cửa chính phủ:</b> Với tỷ lệ 82-14, các thượng nghị sĩ đã bỏ phiếu thông qua gói chi tiêu giúp duy trì hoạt động của các cơ quan liên bang cho đến ngày 19/3, qua đó ngăn chặn nguy cơ chính phủ đóng cửa ngay trước kỳ nghỉ lễ.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cwj0538ngd21o\">BBC World</a>",
             "<b>Vụ xả súng tại trung tâm Hồi giáo ở Milwaukee:</b> Cảnh sát Mỹ xác nhận một tay súng 19 tuổi mặc áo chống đạn có ký hiệu chữ vạn đã thực hiện cuộc tấn công nhắm vào cộng đồng Hồi giáo tại bang Wisconsin, khiến 1 người thiệt mạng và 1 người bị thương trước khi nghi phạm bị tiêu diệt bởi một người dân có vũ trang.\n— Nguồn: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss\">Al Jazeera</a>, <a href=\"https://www.bbc.co.uk/news/articles/cq4gnd3v81dro\">BBC World</a>",
             "<b>Trung Quốc và Campuchia hợp tác trấn áp tội phạm lừa đảo xuyên biên giới:</b> Lực lượng chức năng hai nước đã tiến hành kiểm tra 13 cơ sở tại Sihanoukville, Kandal và Svay Rieng, đồng thời triệt phá hơn 380 địa điểm lừa đảo trực tuyến trong năm nay nhằm bắt giữ các đối tượng cầm đầu và tài trợ mạng lưới tội phạm.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/trung-quoc-va-campuchia-phoi-hop-tran-ap-toi-pham-lua-dao-xuyen-bien-gioi-post1154177.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    },
+    "toi": {
+      "headline": "🌙 BẢN TIN TỐI — 12/12/2026",
+      "updated_display": "20:41 · 12/12/2026",
+      "time_short": "20:41",
+      "sections": [
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Hà Nội ra mắt quỹ HANSTIF và các nền tảng số:</b> Thành phố Hà Nội chính thức thành lập Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo (HANSTIF), đồng thời giới thiệu SuperApp iHanoi và Cổng hỗ trợ chính sách HanoiNext nhằm khơi thông nguồn lực tài chính và thúc đẩy hệ sinh thái đổi mới sáng tạo. — Nguồn: <a href=\"https://www.vietnamplus.vn/ha-noi-chinh-thuc-ra-mat-quy-phat-trien-khcn-va-doi-moi-sang-tao-hanstif-post1154239.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Bill Gates cảnh báo rủi ro an ninh mạng do AI:</b> Trong cuộc phỏng vấn với CNBC, nhà đồng sáng lập Microsoft lo ngại các vụ tấn công mạng có sự tiếp tay của AI tiên tiến có thể xảy ra hàng tuần vào năm tới, gây đình trệ doanh nghiệp và mất mát dữ liệu quy mô lớn. — Nguồn: <a href=\"https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html\">VnExpress Khoa học &amp; Công nghệ</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Nông sản và đặc sản Việt Nam hút khách tại Hong Kong:</b> Các gian hàng trưng bày nông sản Việt đã thu hút đông đảo người dân bản địa và du khách quốc tế ngay trong ngày khai mạc Hội chợ Hàng tiêu dùng Hong Kong (Trung Quốc) lần thứ 60 tại Công viên Victoria. — Nguồn: <a href=\"https://www.vietnamplus.vn/nong-san-viet-hut-khach-tai-hoi-cho-hang-tieu-dung-hong-kong-trung-quoc-post1154229.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Định hướng phát triển Đồng Nai thành cực tăng trưởng mạnh:</b> Làm việc với lãnh đạo địa phương, Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc yêu cầu Đồng Nai đổi mới mô hình tăng trưởng, chuyển dịch sang kinh tế tri thức và lấy Cảng hàng không quốc tế Long Thành làm hạt nhân để phát triển Khu kinh tế đặc biệt. — Nguồn: <a href=\"https://www.vietnamplus.vn/dua-dong-nai-tro-thanh-cuc-tang-truong-manh-cua-ca-nuoc-post1154224.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Kỷ niệm 30 năm thành lập Công đoàn Agribank:</b> Tổ chức Công đoàn Agribank đã tổ chức Lễ kỷ niệm 30 năm Ngày thành lập (26/12/1996 - 26/12/2026) nhằm tri ân các thế hệ đoàn viên, khẳng định vai trò chăm lo đời sống người lao động và đồng hành cùng chiến lược phát triển bền vững của ngân hàng. — Nguồn: <a href=\"https://www.vietnamplus.vn/cong-doan-agribank-30-nam-vun-dap-suc-manh-doan-ket-dong-hanh-cung-phat-trien-post1154215.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Hơn 1.000 người bị thương trong vụ nổ nhà máy tại Serbia:</b> Bộ Y tế Serbia xác nhận hơn 1.000 người đang được điều trị sau vụ nổ lớn tại nhà máy đạn dược Prva Iskra ở thị trấn Baric, ngoại ô Belgrade. Bộ Quốc phòng Serbia không loại trừ khả năng đây là hành vi phá hoại và đang khẩn trương điều tra nguyên nhân. — Nguồn: <a href=\"https://www.vietnamplus.vn/vu-no-nha-may-nghiem-trong-tai-serbia-khien-hon-1000-nguoi-bi-thuong-post1154242.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Làn sóng tuần hành lớn tại Mỹ đòi công lý cho đầu bếp gốc Hoa:</b> Hàng chục nghìn người tại ít nhất 85 thành phố Mỹ đã tham gia các cuộc tuần hành trong \"Ngày Quốc gia Jacky Liang\" để tưởng nhớ đầu bếp gốc Hoa qua đời sau khi bị hành hung dã man, đồng thời kêu gọi cải thiện an ninh công cộng và chống tội phạm thù hận. — Nguồn: <a href=\"https://vnexpress.net/hang-chuc-nghin-nguoi-my-se-tuan-hanh-doi-cong-ly-cho-dau-bep-goc-hoa-5155439.html\">VnExpress Thế giới</a>",
+            "<b>Cựu lãnh đạo ly khai Catalonia trở về Tây Ban Nha:</b> Carles Puigdemont đã về đến Barcelona trên một chuyến bay thuê chuyến sau 9 năm sống lưu vong ở nước ngoài, sau khi Tòa án tối cao Tây Ban Nha hủy bỏ lệnh bắt giữ liên quan đến cuộc trưng cầu ý định độc lập năm 2017. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko\">BBC World</a>"
           ]
         }
       ]
