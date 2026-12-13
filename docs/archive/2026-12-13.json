@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "date_display": "13/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 13/12/2026",
+      "updated_display": "11:47 · 13/12/2026",
+      "time_short": "11:47",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 13/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Anthropic gia nhập Nasdaq 100 sau khi IPO:</b> Công ty trí tuệ nhân tạo Anthropic sẽ chính thức gia nhập chỉ số Nasdaq 100 từ ngày 21/12, đánh dấu bước tiến lớn của ngành AI trên thị trường chứng khoán Mỹ. Doanh nghiệp này là một trong những trường hợp đặc biệt được hưởng quy chế ưu tiên mới để niêm yết sớm vào chỉ số.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/anthropic-gia-nhap-nasdaq-100-chi-mot-thang-sau-khi-ipo-post1154291.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Nghiên cứu dùng trò chơi điện tử để làm chệch hướng tấn công mạng của AI:</b> Hãng bảo mật Tracebit chứng minh rằng các trò chơi như Tetris hay NetHack có thể làm các tác nhân AI phân tâm khi thực hiện đánh giá bảo mật. Thử nghiệm cho thấy các chướng ngại vật này giúp làm giảm đáng kể mục tiêu đạt được của AI và kéo dài thời gian hoàn thành nhiệm vụ.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\">The Verge</a>",
+            "<b>OpenAI công bố dữ liệu năng lượng và nước cho từng truy vấn ChatGPT:</b> Theo báo cáo mới, một truy vấn ChatGPT tiêu thụ trung bình 0,33 watt-giờ năng lượng và lượng nước rất nhỏ, tương đương một giọt nước cỡ hạt mè. Tuy nhiên, các chuyên gia lưu ý rằng con số này chưa tính đến năng lượng khổng lồ dùng để huấn luyện mô hình và vận hành các trung tâm dữ liệu.\n— Nguồn: <a href=\"https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures\">The Verge</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Xuất khẩu Hàn Quốc lập kỷ lục nhờ bùng nổ nhu cầu bán dẫn:</b> Trong 10 ngày đầu tháng 12/2026, xuất khẩu của Hàn Quốc đạt mức cao nhất lịch sử với 37,668 tỷ USD, tăng 83,4% so với cùng kỳ năm ngoái nhờ ngành bán dẫn tăng trưởng mạnh mẽ 243,8%. Trong đó, kim ngạch xuất khẩu sang Việt Nam ghi nhận mức tăng 55,3%, đạt khoảng 3,31 tỷ USD.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/xuat-khau-han-quoc-lap-ky-luc-nho-bung-no-nhu-cau-ban-dan-post1154286.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam trong tuần tới:</b> Theo Nhà Trắng và CNBC, Tổng thống Mỹ Donald Trump dự kiến sẽ ký kết thỏa thuận thương mại với Việt Nam trong khuôn khổ Hội nghị Thượng đỉnh G20 diễn ra tại Miami. Sự kiện diễn ra sau quá trình đàm phán đối ứng từ tháng 4/2025 nhằm tạo môi trường cạnh tranh thuận lợi cho nhà đầu tư hai nước.\n— Nguồn: <a href=\"https://vnexpress.net/my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tuan-toi-5155561.html\">VnExpress Kinh doanh</a>",
+            "<b>Canada và Ấn Độ đạt thỏa thuận cắt giảm thuế quan hơn 95% kim ngạch thương mại:</b> Thủ tướng Canada Mark Carney thông báo nước này và Ấn Độ đã đạt thỏa thuận cắt giảm hoặc xóa bỏ thuế quan đối với hơn 95% kim ngạch thương mại song phương. Hai bên cam kết nâng kim ngạch thương mại lên 70 tỷ CAD vào năm 2030, đánh dấu bước ngoặt quan trọng trong quan hệ kinh tế giữa hai quốc gia.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/canada-va-an-do-nhat-tri-cat-giam-thue-quan-voi-hon-95-kim-ngach-thuong-mai-post1154285.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Tổng Bí thư, Chủ tịch nước Tô Lâm đến Miami bắt đầu các hoạt động tại Mỹ:</b> Rạng sáng ngày 13/12, Tổng Bí thư, Chủ tịch nước Tô Lâm đã đến thành phố Miami, bang Florida, bắt đầu chương trình tham dự Hội nghị Thượng đỉnh G20 và tiến hành các hoạt động làm việc song phương tại Hoa Kỳ.\n— Nguồn: <a href=\"https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-bat-dau-cac-hoat-dong-tai-hoa-ky-102261213061826137.htm\">Báo Chính phủ</a>",
+            "<b>Mỹ tăng cường an ninh nghiêm ngặt cho Hội nghị Thượng đỉnh G20 tại Miami:</b> Chính quyền thành phố Miami đã triển khai chiến dịch an ninh linh hoạt, phối hợp giữa Cơ quan Mật vụ Mỹ và cảnh sát địa phương để phong tỏa các tuyến đường xung quanh khu nghỉ dưỡng Trump National Doral từ ngày 12-16/12. Hội nghị G20 năm nay tập trung vào sứ mệnh thúc đẩy tăng trưởng kinh tế toàn cầu và giảm gánh nặng quy định.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/my-tang-cuong-an-ninh-san-sang-cho-hoi-nghi-thuong-dinh-g20-tai-miami-post1154289.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Nổ lớn tại nhà máy sản xuất chất nổ ở Serbia gây thương vong lớn:</b> Vụ nổ kinh hoàng tại nhà máy Prva Iskra ở thị trấn Barič gần thủ đô Belgrade vào lúc rạng sáng đã cướp đi sinh mạng của ít nhất 11 người và làm 1.772 người bị thương. Các vụ nổ liên tiếp tạo ra chấn động mạnh tương đương trận động đất 2.8 độ richter, buộc nhà chức trách phải ban bố tình trạng khẩn cấp và tiến hành sơ tán diện rộng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o\">BBC World</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
