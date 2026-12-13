@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "date_display": "13/12/2026",
-  "latest_edition": "sang",
+  "latest_edition": "toi",
   "editions": {
     "sang": {
       "headline": "☀️ BẢN TIN SÁNG — 13/12/2026",
@@ -48,6 +48,45 @@
             "<b>Tổng Bí thư, Chủ tịch nước Tô Lâm đến Miami bắt đầu các hoạt động tại Mỹ:</b> Rạng sáng ngày 13/12, Tổng Bí thư, Chủ tịch nước Tô Lâm đã đến thành phố Miami, bang Florida, bắt đầu chương trình tham dự Hội nghị Thượng đỉnh G20 và tiến hành các hoạt động làm việc song phương tại Hoa Kỳ.\n— Nguồn: <a href=\"https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-bat-dau-cac-hoat-dong-tai-hoa-ky-102261213061826137.htm\">Báo Chính phủ</a>",
             "<b>Mỹ tăng cường an ninh nghiêm ngặt cho Hội nghị Thượng đỉnh G20 tại Miami:</b> Chính quyền thành phố Miami đã triển khai chiến dịch an ninh linh hoạt, phối hợp giữa Cơ quan Mật vụ Mỹ và cảnh sát địa phương để phong tỏa các tuyến đường xung quanh khu nghỉ dưỡng Trump National Doral từ ngày 12-16/12. Hội nghị G20 năm nay tập trung vào sứ mệnh thúc đẩy tăng trưởng kinh tế toàn cầu và giảm gánh nặng quy định.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/my-tang-cuong-an-ninh-san-sang-cho-hoi-nghi-thuong-dinh-g20-tai-miami-post1154289.vnp\">VietnamPlus (TTXVN)</a>",
             "<b>Nổ lớn tại nhà máy sản xuất chất nổ ở Serbia gây thương vong lớn:</b> Vụ nổ kinh hoàng tại nhà máy Prva Iskra ở thị trấn Barič gần thủ đô Belgrade vào lúc rạng sáng đã cướp đi sinh mạng của ít nhất 11 người và làm 1.772 người bị thương. Các vụ nổ liên tiếp tạo ra chấn động mạnh tương đương trận động đất 2.8 độ richter, buộc nhà chức trách phải ban bố tình trạng khẩn cấp và tiến hành sơ tán diện rộng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o\">BBC World</a>"
+          ]
+        }
+      ]
+    },
+    "toi": {
+      "headline": "🌙 BẢN TIN TỐI — 13/12/2026",
+      "updated_display": "18:40 · 13/12/2026",
+      "time_short": "18:40",
+      "sections": [
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Ra mắt thiết bị lặn tự hành DOLPHIN VAUV-01:</b> Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Viettel lần đầu giới thiệu thiết bị lặn tự hành đa năng DOLPHIN VAUV-01 do các kỹ sư Việt Nam thiết kế và chế tạo, có khả năng hoạt động ở độ sâu tới 200m phục vụ nhiệm vụ quân sự và khảo sát biển.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/kham-pha-thiet-bi-lan-tu-hanh-dolphin-vauv-01-do-nguoi-viet-thiet-ke-che-tao-post1154341.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Nga sẵn sàng cấp phép sản xuất UAV tại Đông Nam Á:</b> Bên lề Triển lãm Quốc phòng quốc tế Việt Nam 2026, đại diện tập đoàn Rosoboronexport cho biết Nga sẵn sàng hợp tác sản xuất thiết bị bay không người lái (UAV) theo giấy phép tại các nước Đông Nam Á, hướng tới mục tiêu nội địa hóa và đào tạo nhân lực.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nga-san-sang-cap-phep-san-xuat-thiet-bi-bay-khong-nguoi-lai-tai-dong-nam-a-post1154338.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Đẩy mạnh xây dựng cơ sở dữ liệu và hệ sinh thái khởi nghiệp sáng tạo:</b> Trong khuôn khổ sự kiện TECHFEST Việt Nam 2026, Bộ Khoa học và Công nghệ cùng các đơn vị liên quan đã công bố Báo cáo hệ sinh thái khởi nghiệp sáng tạo 2026 và tiến hành triển khai nền tảng dữ liệu thống nhất nhằm thúc đẩy mạnh mẽ hệ sinh thái trong nước.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/xay-dung-nen-tang-co-so-du-lieu-thuc-day-he-sinh-thai-khoi-nghiep-sang-tao-post1154346.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Cổ phiếu HNX sẽ chuyển sàn sang HOSE từ ngày 28/12/2026:</b> Theo quy định của Bộ Tài chính, các cổ phiếu đang niêm yết tại Sở Giao dịch Chứng khoán Hà Nội (HNX) sẽ chính thức chuyển sang giao dịch tại Sở Giao dịch Chứng khoán TP. Hồ Chí Minh (HOSE) từ ngày 28/12/2026, đưa tổng số mã niêm yết tại HOSE lên khoảng 703 mã.\n— Nguồn: <a href=\"https://vneconomy.vn/nhung-luu-y-voi-co-phieu-hnx-chuyen-san-sang-hose.htm\">VnEconomy</a>",
+            "<b>ECB đối mặt khả năng tăng lãi suất lần thứ ba do lạm phát dai dẳng:</b> Ngân hàng Trung ương châu Âu (ECB) dự kiến sẽ họp vào ngày 17/12 tới và có thể đưa ra đợt tăng lãi suất thứ ba trong năm 2026, nâng lãi suất tham chiếu lên 2,75% trong bối cảnh lạm phát tại Eurozone vẫn duy trì ở mức 3,7%, cao hơn nhiều mục tiêu 2%.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/lam-phat-dai-dang-dat-ecb-truoc-kha-nang-tang-lai-suat-lan-thu-ba-post1154324.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Giá càphê trong nước giảm sâu dưới mốc 70.000 đồng/kg:</b> Do áp lực từ nguồn cung dồi dào từ Việt Nam và Brazil, giá càphê trong nước tuần qua đã giảm mạnh từ 2.700 - 3.000 đồng/kg, lùi xuống dưới 70.000 đồng/kg tại nhiều địa phương như Gia Lai, Đắk Lắk và Lâm Đồng.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/gia-caphe-trong-nuoc-giam-sau-mat-moc-70000-dong-moi-kg-post1154321.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Chủ tịch Quốc hội Trần Thanh Mẫn kết thúc tốt đẹp chuyến thăm Kazakhstan và Nga:</b> Chuyến thăm chính thức từ ngày 8-13/12 đã thành công tốt đẹp, góp phần củng cố tin cậy chính trị, đẩy mạnh ngoại giao nghị viện và thúc đẩy mục tiêu nâng kim ngạch thương mại song phương giữa Việt Nam với Kazakhstan và Nga trong giai đoạn mới.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/chuyen-tham-chinh-thuc-toi-kazakhstan-va-lien-bang-nga-cua-chu-tich-quoc-hoi-tran-thanh-man-vun-dap-tinh-huu-nghi-kien-tao-dong-luc-hop-tac-trong-giai-doan-moi-post1154340.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Điều tra vụ nổ kho vũ khí tại Serbia khiến nhiều người thương vong:</b> Cơ quan chức năng Serbia đang khẩn trương điều tra nguyên nhân vụ nổ lớn tại nhà máy chất nổ Prva Iskra ở Barič khiến 13 người thiệt mạng và gần 1.800 người bị thương, trong bối cảnh giới chức nước này không loại trừ khả năng xảy ra hành vi phá hoại.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo\">BBC World</a>, <a href=\"https://www.bbc.co.uk/news/videos/cq39gmk09wk7o\">BBC World</a>"
           ]
         }
       ]
