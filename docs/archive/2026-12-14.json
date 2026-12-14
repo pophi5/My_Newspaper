@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "date_display": "14/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 14/12/2026",
+      "updated_display": "10:55 · 14/12/2026",
+      "time_short": "10:55",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 14/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>An Giang thúc đẩy phát triển công nghệ và thử nghiệm có kiểm soát:</b> Tỉnh An Giang triển khai hỗ trợ từ ngân sách nhà nước giai đoạn 2026-2030 cho các dự án ứng dụng, chuyển giao công nghệ và sản xuất thử nghiệm, với mức hỗ trợ tối đa lên đến 50% tổng dự toán (hạn mức 2 tỷ đồng) cho các dự án công nghệ chiến lược. — Nguồn: <a href=\"https://www.vietnamplus.vn/an-giang-ho-tro-thuc-day-phat-trien-cong-nghe-va-thu-nghiem-co-kiem-soat-post1154425.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Triển lãm Quốc phòng quốc tế Việt Nam 2026 khép lại:</b> Sự kiện thu hút khoảng 680.000-700.000 lượt khách tham quan, giới thiệu 131 vũ khí và trang bị, trong đó có 55 loại mới lần đầu ra mắt như xe tăng hạng nhẹ T-1 và xe thiết giáp XTC-03, khẳng định năng lực tự chủ công nghiệp quốc phòng. — Nguồn: <a href=\"https://www.vietnamplus.vn/viet-nam-khang-dinh-nang-luc-cong-nghiep-quoc-phong-mo-rong-hop-tac-quoc-te-post1154418.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Hà Nội đặt mục tiêu GRDP năm 2027 tăng 11,1%:</b> Hội đồng Nhân dân thành phố Hà Nội đã thông qua nghị quyết xác định năm 2027 là năm tạo chuyển biến rõ nét về chất lượng tăng trưởng, kiểm soát lạm phát, thúc đẩy kinh tế dựa trên khoa học công nghệ, chuyển đổi số và đổi mới sáng tạo. — Nguồn: <a href=\"https://www.vietnamplus.vn/ha-noi-mot-so-chi-tieu-phat-trien-kinh-te-xa-hoi-nam-2027-post1154444.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>BP thoái vốn hoàn toàn khỏi Biển Bắc sau 60 năm:</b> Tập đoàn năng lượng BP của Anh đã đạt thỏa thuận trị giá 3,6 tỷ USD để bán lại các tài sản còn lại tại Biển Bắc cho công ty Serica Energy của Anh, dự kiến hoàn tất giao dịch vào cuối năm tới. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o\">BBC Business</a>",
+            "<b>Tân binh hàng không ký kết loạt thỏa thuận lớn tại Hoa Kỳ:</b> Trong khuôn khổ chuyến công tác tại Hoa Kỳ, các hãng hàng không Việt Nam đã thúc đẩy hợp tác thương mại với các đối tác lớn như Boeing, ký kết các thỏa thuận và hợp đồng mua bán, thuê tàu bay có tổng giá trị lên tới hàng tỷ USD nhằm mở rộng mạng bay quốc tế. — Nguồn: <a href=\"https://baochinhphu.vn/vietnam-airlines-thuc-day-hop-tac-kinh-te-thuong-mai-viet-nam-hoa-ky-thong-qua-cac-thoa-thuan-tri-gia-hon-7-ty-usd-102261214092759152.htm\">Báo Chính phủ (Kinh tế)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Động đất mạnh tại Tây Bắc Trung Quốc gây thương vong lớn:</b> Trận động đất cường độ 5,8 độ đã xảy ra tại huyện Hội Ninh, tỉnh Cam Túc, khiến ít nhất 39 người thiệt mạng, 88 người bị thương và hàng chục người còn mắc kẹt dưới đống đổ nát. Chủ tịch Trung Quốc Tập Cận Bình, đang tham dự hội nghị G20 tại Mỹ, đã ra chỉ thị khẩn yêu cầu tập trung toàn lực cứu hộ. — Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss\">Al Jazeera</a>, <a href=\"https://www.vietnamplus.vn/trung-quoc-no-luc-tim-kiem-cuu-nan-sau-dong-dat-tai-tinh-cam-tuc-post1154423.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-39-nguoi-chet-5155840.html\">VnExpress Thế giới</a>, <a href=\"https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china\">France 24</a>",
+            "<b>Tổng Bí thư, Chủ tịch nước Tô Lâm dự Diễn đàn Công nghệ Toàn cầu và chứng kiến lễ ký kết văn kiện hợp tác tại Hoa Kỳ:</b> Trong chuyến công tác tham dự Hội nghị Thượng đỉnh G20 và làm việc tại Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm đã chứng kiến lễ trao các văn kiện hợp tác và hợp đồng thương mại trị giá hàng tỷ USD giữa các cơ quan, doanh nghiệp hai nước trong các lĩnh vực trí tuệ nhân tạo, công nghệ số và hàng không. — Nguồn: <a href=\"https://baochinhphu.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-dien-dan-cong-nghe-toan-cau-nam-2026-o-hoa-ky-102261214093652099.htm\">Báo Chính phủ</a>, <a href=\"https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chung-kien-le-trao-cac-van-kien-hop-tac-viet-nam-hoa-ky-102261214081101482.htm\">Báo Chính phủ</a>",
+            "<b>Chủ tịch Trung Quốc gặp gỡ lãnh đạo EU trước thềm G20:</b> Chủ tịch Trung Quốc Tập Cận Bình đã có các cuộc gặp với lãnh đạo Hội đồng châu Âu, Ủy ban châu Âu và Thủ tướng Đức tại Miami (Mỹ) nhằm thảo luận về việc giải quyết các bất đồng thương mại liên quan đến hàng hóa và xe điện. — Nguồn: <a href=\"https://www.vietnamplus.vn/chu-tich-trung-quoc-gap-go-nhieu-nha-lanh-dao-eu-truoc-them-hoi-nghi-g20-post1154443.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
