@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "date_display": "18/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 18/12/2026",
+      "updated_display": "00:59 · 18/12/2026",
+      "time_short": "00:59",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 18/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Phổ cập chữ ký số cá nhân cho toàn dân:</b> Phó Thủ tướng Hồ Quốc Dũng vừa ký Quyết định số 2461/QĐ-TTg phê duyệt Đề án triển khai, cấp chữ ký số tập trung trên nền tảng định danh quốc gia VNeID giai đoạn 2026 - 2030, tầm nhìn đến năm 2035. Mục tiêu đến năm 2030 là 100% công dân đủ điều kiện được phổ cập và cấp miễn phí chữ ký số cá nhân hoàn toàn không mất chi phí đăng ký, cấp và sử dụng.\n— Nguồn: Báo Chính phủ (KH&amp;CN)",
+            "<b>TikTok nhận án phạt kỷ lục hơn 2 tỷ USD từ Liên minh châu Âu:</b> Ủy ban châu Âu đã công bố khoản tiền phạt 1,91 tỷ euro (2,04 tỷ USD) đối với TikTok theo Đạo luật Dịch vụ Kỹ thuật số (DSA) do nền tảng này sử dụng thiết kế gây nghiện có hại cho người dùng. Cơ quan quản lý yêu cầu TikTok vô hiệu hóa các tính năng như cuộn vô hạn, tự động chạy và phải nộp kế hoạch khắc phục trước tháng 5/2027.\n— Nguồn: <a href=\"https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>Thượng viện Mỹ triệu tập ban điều hành Nvidia điều trần về nghi án buôn lậu chip:</b> Chủ tịch Ủy ban Ngân hàng Thượng viện Tim Scott và thành viên cấp cao Elizabeth Warren đã gửi thư yêu cầu Chủ tịch Nvidia Harvey Jones cùng các thành viên ủy ban an ninh quốc gia ra làm chứng công khai vào tháng 1 tại phiên điều trần về cáo buộc chip AI tiên tiến bị chuyển hướng buôn lậu sang Trung Quốc.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/\">TechCrunch AI</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Chứng khoán HD (HD Securities) huy động hơn 4.737 tỷ đồng qua IPO:</b> HD Securities đã phân phối thành công toàn bộ gần 121,8 triệu cổ phiếu chào bán với giá 38.900 đồng/cổ phiếu, nâng vốn điều lệ lên 12.179 tỷ đồng và đạt mức định giá vốn hóa gần 47.400 tỷ đồng sau IPO. Đợt phát hành ghi nhận sức cầu mua hợp lệ cao gấp 3,39 lần lượng chào bán, với 99,4% tài khoản mở mới đăng ký trực tuyến qua eKYC.\n— Nguồn: <a href=\"https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html\">VnExpress Kinh doanh</a>",
+            "<b>Ngân hàng Trung ương Châu Âu tăng lãi suất lên 2,75%:</b> ECB đã quyết định nâng lãi suất cơ bản thêm 25 điểm cơ bản lên 2,75% nhằm kiềm chế áp lực lạm phát do cú sốc giá năng lượng kéo dài từ đầu năm. Động thái này diễn ra ngay sau khi Cục Dự trữ Liên bang Mỹ tăng lãi suất và trong bối cảnh Ngân hàng Trung ương Anh (BoE) gây bất ngờ khi giữ nguyên lãi suất ở mức 4%.\n— Nguồn: <a href=\"https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html\">CNBC Economy</a>",
+            "<b>Vĩnh Long đầu tư hơn 27.400 tỷ đồng phát triển các dự án điện gió:</b> Tỉnh Vĩnh Long vừa khánh thành 2 nhà máy điện gió và khởi động thêm 2 dự án điện gió mới với tổng công suất thiết kế đạt 577 MW nhằm cung cấp khoảng 1,52 tỷ kWh điện mỗi năm. Địa phương đang hoàn thiện Đề án trở thành trung tâm xuất khẩu năng lượng tái tạo của vùng và cả nước theo định hướng chiến lược đến năm 2050.\n— Nguồn: <a href=\"https://baochinhphu.vn/hon-27400-ty-dong-dau-tu-dien-gio-vinh-long-huong-toi-trung-tam-xuat-khau-nang-luong-102261217150654917.htm\">Báo Chính phủ (Kinh tế)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Phó Chủ tịch Quốc hội Nguyễn Khắc Định giữ chức Chủ tịch Ủy ban Hòa bình Việt Nam:</b> Tại Đại hội đại biểu Ủy ban Hòa bình Việt Nam nhiệm kỳ 2026-2031, các đại biểu đã bầu ra Ban Chấp hành gồm 38 ủy viên. Phó Chủ tịch Quốc hội Nguyễn Khắc Định được tín nhiệm bầu giữ chức Chủ tịch Ủy ban Hòa bình Việt Nam nhiệm kỳ mới, tiếp tục thúc đẩy hiệu quả công tác đối ngoại nhân dân đa phương.\n— Nguồn: <a href=\"https://nhandan.vn/pho-chu-tich-quoc-hoi-nguyen-khac-dinh-duoc-bau-lam-chu-tich-uy-ban-hoa-binh-viet-nam-nhiem-ky-2026-2031-post1011276.html\">Báo Nhân Dân</a>",
+            "<b>Tổng Bí thư, Chủ tịch nước Tô Lâm chỉ đạo xây dựng Văn phòng Chủ tịch nước tinh, gọn, mạnh:</b> Phát biểu tại hội nghị tổng kết công tác năm 2026 của Văn phòng Chủ tịch nước, Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu cơ quan này tiếp tục đổi mới mạnh mẽ, nâng cao chất lượng tham mưu chiến lược, rà soát chức năng và sắp xếp bộ máy tinh gọn, hiệu quả nhằm thực hiện thắng lợi các nhiệm vụ trong năm 2027.\n— Nguồn: <a href=\"https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-chu-tich-nuoc-phai-tinh-gon-manh-5157384.html\">VnExpress Thời sự</a>",
+            "<b>Bộ Xây dựng đặt mục tiêu phấn đấu khởi công đường sắt tốc độ cao vào cuối năm 2027:</b> Làm việc với liên danh tư vấn quốc tế, Bộ trưởng Xây dựng Trần Hồng Minh đề nghị nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam thành các dự án thành phần và đẩy nhanh tiến độ để có thể ưu tiên khởi công các đoạn tuyến Hà Nội - Vinh và TP HCM - Nha Trang vào cuối năm 2027, sớm hơn kế hoạch ban đầu một năm.\n— Nguồn: <a href=\"https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html\">VnExpress Thời sự</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
