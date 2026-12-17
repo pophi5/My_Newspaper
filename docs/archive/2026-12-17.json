@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-17",
+  "date_display": "17/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 17/12/2026",
+      "updated_display": "11:39 · 17/12/2026",
+      "time_short": "11:39",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 17/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Bot chiếm ưu thế trên Internet:</b> Báo cáo thường niên của Cloudflare ghi nhận các phần mềm tự động (bot) lần đầu tiên chiếm khoảng 3 trong số 5 yêu cầu HTTP trên web, vượt qua lượng truy cập của con người. Trong đó, lưu lượng phục vụ việc huấn luyện trí tuệ nhân tạo (AI) đã vượt qua các công cụ tìm kiếm để trở thành động lực chính thúc đẩy hoạt động của bot.\n— Nguồn: <a href=\"https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/\">MIT Technology Review</a>",
+            "<b>Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ:</b> Apple đã ký thỏa thuận trị giá 8,5 tỷ USD với hãng bán dẫn Micron nhằm đảm bảo nguồn cung chip nhớ sử dụng trong modem di động giữa bối cảnh tình trạng thiếu hụt bộ nhớ toàn cầu. Thỏa thuận này bắt đầu từ năm 2028 tại nhà máy ở Virginia, góp phần hỗ trợ hơn 3.100 việc làm và thúc đẩy nỗ lực đưa hoạt động sản xuất tiên tiến về Mỹ của hãng.\n— Nguồn: <a href=\"https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>Google đạt thỏa thuận 1 tỷ USD với FTC và gỡ bỏ yêu cầu bắt buộc AI trong trường học:</b> Google đã đồng ý trả 1 tỷ USD để giải quyết các cáo buộc vi phạm đạo luật COPPA khi tự ý tích hợp AI vào các sản phẩm giáo dục mà không có sự đồng ý của phụ huynh. Theo thỏa thuận, hãng sẽ cho phép các quản trị viên trường học và phụ huynh lựa chọn phiên bản tìm kiếm không chứa các tính năng AI Overviews, AI Mode hay Lens.\n— Nguồn: <a href=\"https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\">The Verge</a>",
+            "<b>Ổ nhóm lừa đảo tại Nga dùng công cụ AI để tuyển dụng lao động nước ngoài:</b> Các công ty công nghệ Anthropic, OpenAI và Meta đã đồng loạt triệt phá một chiến dịch trực tuyến do tổ chức SKALA Technologies tại Moskva thực hiện. Nhóm này đã sử dụng hình ảnh tạo ra bởi AI và mạng xã hội để đăng tin tuyển dụng giả mạo, nhắm vào những người tìm việc có hoàn cảnh khó khăn tại hơn 20 quốc gia nhằm đưa họ đến Nga và ép nhập ngũ ra tiền tuyến ở Ukraine.\n— Nguồn: <a href=\"https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/\">Ars Technica</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Phó Thủ tướng Nguyễn Văn Thắng tiếp Tổng Giám đốc Samsung Việt Nam:</b> Sáng 17/12 tại trụ sở Chính phủ, Phó Thủ tướng Nguyễn Văn Thắng đã tiếp Tổng Giám đốc Samsung Việt Nam Na Ki Hong. Phó Thủ tướng kỳ vọng Samsung sẽ phát triển thành cứ điểm công nghệ và đổi mới sáng tạo của tập đoàn, đồng thời lãnh đạo Samsung cho biết đơn vị dự kiến sẽ đạt kết quả kinh doanh khả quan trong năm nay nhờ sự hỗ trợ tích cực từ phía Việt Nam.\n— Nguồn: <a href=\"https://baochinhphu.vn/pho-thu-tuong-nguyen-van-thang-tiep-tong-giam-doc-samsung-viet-nam-102261217095409567.htm\">Báo Chính phủ (Kinh tế)</a>, <a href=\"https://www.vietnamplus.vn/pho-thu-tuong-nguyen-van-thang-tiep-tong-giam-doc-samsung-viet-nam-post1155131.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Cảnh báo sớm rào cản kỹ thuật để thúc đẩy xuất khẩu nông sản:</b> Phát biểu tại hội nghị tổng kết năm 2026 của Văn phòng SPS Việt Nam diễn ra ngày 17/12, Thứ trưởng Bộ Nông nghiệp và Môi trường Võ Văn Hưng nhấn mạnh nhiệm vụ cốt lõi là cảnh báo sớm các thay đổi về an toàn thực phẩm và kiểm dịch nhằm giúp doanh nghiệp chủ động thích ứng. Điều này có ý nghĩa quan trọng trong việc duy trì chuỗi cung ứng thông suốt, hướng tới mục tiêu xuất khẩu nông, lâm, thủy sản đạt 78–80 tỷ USD trong năm 2027.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/canh-bao-som-rao-can-ky-thuat-de-xuat-khau-nong-san-thong-suot-post1155130.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Microsoft và Amazon tham gia hiệp ước AI của Tổng thống Donald Trump:</b> Hai tập đoàn công nghệ lớn là Microsoft và Amazon đã chính thức ký kết thỏa thuận an toàn trí tuệ nhân tạo (hay Super Intelligence) do Tổng thống Mỹ Donald Trump khởi xướng. Dù không mang tính ràng buộc pháp lý, hiệp ước này cam kết các hãng sẽ phối hợp với kiểm toán viên độc lập để đảm bảo các mô hình AI hoạt động an toàn, chống lại nguy cơ bị lạm dụng trong các cuộc tấn công mạng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cq98xxl48wy6o\">BBC Business</a>",
+            "<b>Bốn bang của Mỹ kiện các hãng công nghệ lớn để ngăn chặn AI nguy hiểm:</b> Tổng lý tư pháp từ các bang Kentucky, New Hampshire, New Mexico và Rhode Island đã đệ đơn kiện chung nhằm yêu cầu tòa án áp đặt các biện pháp kiểm soát an toàn nghiêm ngặt đối với các tập đoàn phát triển AI. Vụ kiện nhắm vào các hãng công nghệ hàng đầu của Mỹ và quốc tế với cáo buộc các hệ thống AI tiên tiến hiện nay tiềm ẩn nguy cơ gây nguy hại nghiêm trọng cho xã hội.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c3pw4glkp202o\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Trung Quốc tăng cường hỗ trợ người dân vùng động đất Cam Túc vượt qua mùa Đông:</b> Sau trận động đất xảy ra tại tỉnh Cam Túc hôm 14/12, nhà chức trách Trung Quốc đã điều động thêm 500 nhà lắp ghép cùng hàng nghìn suất hàng cứu trợ nhằm ổn định đời sống người dân. Chính quyền địa phương đang đẩy nhanh việc thiết lập nơi ở tạm, kiểm tra an toàn nhà cửa và bảo đảm các điều kiện thiết yếu về điện, nước, sưởi ấm tại các điểm sơ tán.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/dong-dat-tai-cam-tuc-trung-quoc-tang-cuong-ho-tro-nguoi-dan-vuot-qua-mua-dong-post1155132.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Liên hợp quốc báo cáo hơn 30.000 người phải sơ tán tại Haiti trong hai tuần:</b> Tình hình bạo lực leo thang nghiêm trọng tại thủ đô Puerto-au-Prince của Haiti đã khiến hơn 30.000 người dân phải rời bỏ nhà cửa đi lánh nạn chỉ trong vòng nửa tháng qua. Các tổ chức quốc tế đang đối mặt với nhiều thách thức trong việc cung cấp viện trợ nhân đạo khẩn cấp cho làn sóng người di dời gia tăng đột biến này.\n— Nguồn: <a href=\"https://news.un.org/feed/view/en/story/2026/12/1169018\">UN News</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
