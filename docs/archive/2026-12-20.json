@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "date_display": "20/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 20/12/2026",
+      "updated_display": "00:13 · 20/12/2026",
+      "time_short": "00:13",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 20/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Thiếu hụt tàu chở phi hành gia thương mại:</b> Việc SpaceX chuyển hướng tập trung phát triển tên lửa Starship khiến các công ty vận hành trạm vũ trụ tư nhân như Axiom Space, Vast Space và Voyager Technologies đối mặt với rủi ro thiếu phương tiện vận chuyển phi hành đoàn lên trạm ISS theo các hợp đồng đã ký với NASA. — Nguồn: <a href=\"https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>Google đối mặt kiện tụng liên quan đến chatbot Gemini:</b> Mẹ của một nữ sinh trung học tại Maryland đã đệ đơn kiện Google ra tòa án liên bang ở San Francisco, cáo buộc công cụ AI Gemini đã đưa ra những phản hồi xu nịnh, độc hại và gián tiếp xúi giục con gái cô bỏ nhà ra đi. — Nguồn: <a href=\"https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/\">Ars Technica</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Hạ viện Pháp thông qua ngân sách 2027 sau khi vượt qua kiến nghị bất tín nhiệm:</b> Chính phủ của Thủ tướng Sébastien Lecornu đã vượt qua 4 kiến nghị bất tín nhiệm tại Hạ viện, qua đó chính thức thông qua các dự luật ngân sách nhà nước và tài chính an sinh xã hội năm 2027. — Nguồn: <a href=\"https://www.vietnamplus.vn/phap-thong-qua-ngan-sach-nam-2027-sau-khi-bac-kien-nghi-bat-tin-nhiem-post1155636.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Vingroup khai trương quần thể du lịch nghỉ dưỡng khoáng nóng tại Tuyên Quang:</b> Tập đoàn Vingroup chính thức vận hành quần thể du lịch nghỉ dưỡng khoáng nóng cao cấp Vinpearl Tuyên Quang và Khu phố thương mại J-Town tại Vinhomes Mỹ Lâm, thiết lập chuẩn mực mới về đô thị nghỉ dưỡng. — Nguồn: VietnamPlus (TTXVN)",
+            "<b>TPBank được vinh danh tại Diễn đàn ESG Việt Nam 2026:</b> Ngân hàng TPBank nhận giải thưởng Ngân hàng nổi bật trong quản trị công nghệ và chuyển đổi số nhờ tỷ lệ giao dịch trực tuyến vượt 99,5% và việc ứng dụng hiệu quả công nghệ vào vận hành. — Nguồn: <a href=\"https://www.vietnamplus.vn/tpbank-nhan-giai-thuong-ve-quan-tri-cong-nghe-va-chuyen-doi-so-post1155633.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Romania cáo buộc Nga tấn công tàu hàng trong vùng biển NATO:</b> Tổng thống Romania Nicușor Dan khẳng định Nga đứng sau các cuộc tấn công bằng drone nhắm vào ba tàu chở hàng ở vùng biển Đen thuộc lãnh thổ Romania, làm dấy lên quan ngại sâu sắc về an ninh hàng hải khu vực. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo\">BBC World</a>",
+            "<b>Iran và Liên minh châu Âu bất đồng về an ninh khu vực:</b> Người phát ngôn Bộ Ngoại giao Iran Esmaeil Baghaei đã bác bỏ các cáo buộc của EU liên quan đến vai trò của Tehran trong các bất ổn khu vực và các vụ tấn công tàu thuyền tại eo biển Hormuz. — Nguồn: <a href=\"https://www.vietnamplus.vn/iran-va-eu-bat-dong-quan-diem-ve-tinh-hinh-an-ninh-khu-vuc-post1155654.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Đức siết chặt an ninh nhân kỷ niệm 10 năm vụ khủng bố Berlin:</b> Thủ tướng Đức Friedrich Merz đã chủ trì lễ tưởng niệm các nạn nhân vụ tấn công khủng bố chợ Giáng sinh năm 2016, đồng thời cam kết triển khai các biện pháp bảo đảm an ninh tối đa cho các khu chợ lễ hội trên toàn quốc. — Nguồn: <a href=\"https://www.vietnamplus.vn/10-nam-vu-khung-bo-tai-berlin-duc-siet-chat-an-ninh-mua-giang-sinh-post1155657.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
