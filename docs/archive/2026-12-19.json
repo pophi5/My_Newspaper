@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-19",
+  "date_display": "19/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 19/12/2026",
+      "updated_display": "10:51 · 19/12/2026",
+      "time_short": "10:51",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 19/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Loạt thiết bị Apple dự kiến ra mắt trong nửa đầu năm 2027:</b> Apple lên kế hoạch công bố 8 sản phẩm mới trong nửa đầu năm 2027, bao gồm dòng iPhone 18 tiêu chuẩn, iPhone 18e giá dễ tiếp cận, cùng các thế hệ MacBook và iPad mới. Đợt ra mắt đầu tiên dự kiến diễn ra vào tháng 2 hoặc đầu tháng 3/2027 với nhóm thiết bị phổ thông dùng chip A20 và RAM 9 GB.\n— Nguồn: <a href=\"https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html\">VnExpress Khoa học &amp; Công nghệ</a>",
+            "<b>OpenAI công bố nghiên cứu về mức độ giám sát của con người đối với AI:</b> OpenAI vừa chia sẻ các báo cáo mới về quyết định nghiên cứu do các tác nhân AI thực hiện, qua đó đo lường mức độ hiểu biết và sự giám sát của các nhà nghiên cứu con người đối với hệ thống. Kết quả cho thấy các nhà nghiên cứu thường gặp khó khăn trong việc nắm bắt toàn bộ các quyết định thiết kế quan trọng do AI tự động thực hiện trong quá trình thử nghiệm.\n— Nguồn: <a href=\"https://openai.com/index/human-oversight-of-ai-research\">OpenAI News</a>",
+            "<b>Hóa học gia biến đổi CO2 từ không khí thành nhựa tái chế:</b> Một nghiên cứu mới trên tạp chí Science do các nhà khoa học dẫn đầu bởi Takuzo Aida thực hiện đã tìm ra phản ứng tạo ra nhựa từ carbon dioxide trong không khí chỉ trong vài giây ở nhiệt độ phòng mà không cần chất xúc tác hay áp suất. Khi không còn sử dụng, loại nhựa này có thể dễ dàng chuyển hóa ngược lại thành đá vôi thông qua một bồn tắm đơn giản.\n— Nguồn: <a href=\"https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/\">Ars Technica</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Vốn hóa Anthropic lần đầu tiên vượt mốc 2.000 tỷ USD:</b> Đóng cửa phiên giao dịch 18/12, cổ phiếu của công ty mẹ Claude tăng 12,7% lên 155 USD, đưa tổng vốn hóa vượt ngưỡng 2.000 tỷ USD sau một tháng niêm yết. Động thái này diễn ra trong bối cảnh thị trường hồi phục niềm tin vào lĩnh vực AI và kỳ vọng cổ phiếu Anthropic chuẩn bị được đưa vào chỉ số Nasdaq-100.\n— Nguồn: <a href=\"https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html\">VnExpress Kinh doanh</a>",
+            "<b>Amazon hợp tác với Zipline mở rộng dịch vụ giao hàng bằng drone tại Mỹ:</b> Từ năm 2027, Amazon sẽ sử dụng công nghệ thiết bị bay không người lái của Zipline để vận chuyển các đơn hàng siêu tốc thuộc dịch vụ Amazon Now nhằm cam kết giao hàng trong vòng 30 phút. Thỏa thuận này đánh dấu bước chuyển chiến lược khi hãng kết hợp với một cựu đối thủ để phát triển mạng lưới vận chuyển đường không.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/amazon-va-tham-vong-bien-bau-troi-thanh-tuyen-giao-hang-sieu-toc-post1155538.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Thượng viện Mỹ thông qua Dự luật Nông nghiệp trị giá 1.400 tỷ USD:</b> Với 88 phiếu thuận và 9 phiếu chống, Thượng viện Mỹ đã thông qua dự luật có thời hạn 5 năm nhằm tái phê chuẩn các chương trình hỗ trợ nông nghiệp, đồng thời hoãn đến tháng 10/2029 quy định buộc các bang có tỷ lệ sai sót cao phải chia sẻ chi phí tem phiếu thực phẩm SNAP. Văn bản hiện đã được chuyển tới Tổng thống Donald Trump để chờ ký ban hành.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1400-ty-usd-post1155531.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Trọng thể tổ chức Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến:</b> Sáng 19/12, Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026) đã được tổ chức trọng thể tại Trung tâm Hội nghị quốc gia với sự tham dự của khoảng 3.000 đại biểu. Vào lúc 20h03 cùng ngày, hệ thống thông tin cơ sở trên cả nước sẽ đồng loạt phát thanh toàn văn \"Lời kêu gọi toàn quốc kháng chiến\" của Chủ tịch Hồ Chí Minh.\n— Nguồn: <a href=\"https://baochinhphu.vn/sang-19-12-to-chuc-le-ky-niem-cap-quoc-gia-80-nam-ngay-toan-quoc-khang-chien-102261218190440442.htm\">Báo Chính phủ</a>, <a href=\"https://nhandan.vn/anh-tong-bi-thu-chu-tich-nuoc-to-lam-du-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1011646.html\">Báo Nhân Dân</a>, <a href=\"https://baochinhphu.vn/phat-thanh-toan-van-loi-keu-goi-toan-quoc-khang-chien-103261219085113942.htm\">Báo Chính phủ</a>",
+            "<b>Chuyên gia phân tích ý nghĩa chuyến thăm Việt Nam của đồng chí Vương Hộ Ninh:</b> Chuyên gia Ngụy Vi khẳng định chuyến thăm Việt Nam từ ngày 20-22/12/2026 của Ủy viên Thường vụ Bộ Chính trị Trung Quốc Vương Hộ Ninh nhằm triển khai nhận thức chung chiến lược, làm sâu sắc trao đổi kinh nghiệm quản trị Đảng và củng cố nền tảng lòng dân nhân dịp kỷ niệm 75 năm thiết lập quan hệ ngoại giao.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/chuyen-gia-thuc-day-quan-he-trung-quoc-viet-nam-theo-huong-thiet-thuc-hoa-post1155557.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Liên hợp quốc chuẩn bị bổ nhiệm lãnh đạo lâm thời khi hết nhiệm kỳ Tổng thư ký Antonio Guterres:</b> Do chưa thể đạt được sự đồng thuận để bầu ra Tổng thư ký mới khi nhiệm kỳ của ông Antonio Guterres kết thúc vào ngày 31/12, các nhà ngoại giao cho biết Catherine Pollard đã được đề cử giữ vị trí lãnh đạo lâm thời của tổ chức này.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss\">Al Jazeera</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
