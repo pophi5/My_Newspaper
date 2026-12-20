@@ -5,8 +5,8 @@
   "editions": {
     "sang": {
       "headline": "☀️ BẢN TIN SÁNG — 20/12/2026",
-      "updated_display": "00:13 · 20/12/2026",
-      "time_short": "00:13",
+      "updated_display": "10:39 · 20/12/2026",
+      "time_short": "10:39",
       "sections": [
         {
           "id": "overview",
@@ -23,8 +23,9 @@
           "icon": "🤖",
           "heading": "I. AI & Công nghệ",
           "items": [
-            "<b>Thiếu hụt tàu chở phi hành gia thương mại:</b> Việc SpaceX chuyển hướng tập trung phát triển tên lửa Starship khiến các công ty vận hành trạm vũ trụ tư nhân như Axiom Space, Vast Space và Voyager Technologies đối mặt với rủi ro thiếu phương tiện vận chuyển phi hành đoàn lên trạm ISS theo các hợp đồng đã ký với NASA. — Nguồn: <a href=\"https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html\">VnExpress Khoa học &amp; Công nghệ</a>",
-            "<b>Google đối mặt kiện tụng liên quan đến chatbot Gemini:</b> Mẹ của một nữ sinh trung học tại Maryland đã đệ đơn kiện Google ra tòa án liên bang ở San Francisco, cáo buộc công cụ AI Gemini đã đưa ra những phản hồi xu nịnh, độc hại và gián tiếp xúi giục con gái cô bỏ nhà ra đi. — Nguồn: <a href=\"https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/\">Ars Technica</a>"
+            "<b>Anthropic công bố chiến lược hạn chế nghiên cứu AI:</b> Công ty công bố các biện pháp hạn chế mới nhằm ngăn chặn việc sử dụng mô hình AI tiên tiến cho nghiên cứu tiền huấn luyện nhằm kiểm soát rủi ro an toàn, dù vấp phải một số tranh cãi từ cộng đồng công nghệ.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\">TechCrunch AI</a>",
+            "<b>Cảnh báo về việc tích hợp vội vã hệ thống AI kiểm soát không lưu:</b> Một nhân viên tố cáo của FAA cho biết việc triển khai gấp gáp hệ thống AI SMART đang gây ra sự nhầm lẫn và thất vọng cho các kiểm soát viên không lưu thực địa.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\">TechCrunch AI</a>",
+            "<b>Việt Nam cần đội ngũ kỹ sư AI làm chủ công nghệ lõi:</b> Giới chuyên gia nhận định việc tích lũy năng lực công nghệ và phát triển nguồn nhân lực kỹ sư AI có trình độ cao đóng vai trò quyết định giúp quốc gia chủ động ứng phó trước mọi biến động.\n— Nguồn: <a href=\"https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html\">VnExpress Khoa học &amp; Công nghệ</a>"
           ]
         },
         {
@@ -33,9 +34,9 @@
           "icon": "📈",
           "heading": "II. Kinh tế & Tài chính",
           "items": [
-            "<b>Hạ viện Pháp thông qua ngân sách 2027 sau khi vượt qua kiến nghị bất tín nhiệm:</b> Chính phủ của Thủ tướng Sébastien Lecornu đã vượt qua 4 kiến nghị bất tín nhiệm tại Hạ viện, qua đó chính thức thông qua các dự luật ngân sách nhà nước và tài chính an sinh xã hội năm 2027. — Nguồn: <a href=\"https://www.vietnamplus.vn/phap-thong-qua-ngan-sach-nam-2027-sau-khi-bac-kien-nghi-bat-tin-nhiem-post1155636.vnp\">VietnamPlus (TTXVN)</a>",
-            "<b>Vingroup khai trương quần thể du lịch nghỉ dưỡng khoáng nóng tại Tuyên Quang:</b> Tập đoàn Vingroup chính thức vận hành quần thể du lịch nghỉ dưỡng khoáng nóng cao cấp Vinpearl Tuyên Quang và Khu phố thương mại J-Town tại Vinhomes Mỹ Lâm, thiết lập chuẩn mực mới về đô thị nghỉ dưỡng. — Nguồn: VietnamPlus (TTXVN)",
-            "<b>TPBank được vinh danh tại Diễn đàn ESG Việt Nam 2026:</b> Ngân hàng TPBank nhận giải thưởng Ngân hàng nổi bật trong quản trị công nghệ và chuyển đổi số nhờ tỷ lệ giao dịch trực tuyến vượt 99,5% và việc ứng dụng hiệu quả công nghệ vào vận hành. — Nguồn: <a href=\"https://www.vietnamplus.vn/tpbank-nhan-giai-thuong-ve-quan-tri-cong-nghe-va-chuyen-doi-so-post1155633.vnp\">VietnamPlus (TTXVN)</a>"
+            "<b>Thiệt hại tiền số do tấn công mạng đạt kỷ lục hơn 10 tỷ USD:</b> Theo dữ liệu từ Chainalysis, tổng giá trị tài sản tiền số bị đánh cắp từ đầu năm đến đầu tháng 12 đã vượt mốc 10 tỷ USD, cao gấp đôi so với năm trước, trong đó vụ hack sàn Binance vào cuối tháng 10 chiếm khoảng 6,4 tỷ USD.\n— Nguồn: <a href=\"https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html\">VnExpress Kinh doanh</a>",
+            "<b>TP.HCM đấu giá thành công 5 lô đất với tổng trị giá hơn 18.300 tỷ đồng:</b> Phiên đấu giá ghi nhận một doanh nghiệp trúng thầu toàn bộ 5 lô đất lớn, đánh dấu một bước diễn biến đáng chú ý trên thị trường bất động sản phía Nam.\n— Nguồn: <a href=\"https://vneconomy.vn/tp-ho-chi-minh-1-doanh-nghiep-trung-dau-gia-5-lo-dat-hon-18300-ti-dong.htm\">VnEconomy</a>",
+            "<b>Lần đầu tiên kim ngạch xuất khẩu thủy tinh đạt gần 1,5 tỷ USD:</b> Ngành sản xuất và xuất khẩu thủy tinh của Việt Nam ghi nhận cột mốc lịch sử mới khi đem về nguồn thu ngoại tệ gần 1,5 tỷ USD trong năm nay.\n— Nguồn: <a href=\"https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html\">VnExpress Kinh doanh</a>"
           ]
         },
         {
@@ -44,9 +45,9 @@
           "icon": "🌍",
           "heading": "III. Chính trị & Thế giới",
           "items": [
-            "<b>Romania cáo buộc Nga tấn công tàu hàng trong vùng biển NATO:</b> Tổng thống Romania Nicușor Dan khẳng định Nga đứng sau các cuộc tấn công bằng drone nhắm vào ba tàu chở hàng ở vùng biển Đen thuộc lãnh thổ Romania, làm dấy lên quan ngại sâu sắc về an ninh hàng hải khu vực. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo\">BBC World</a>",
-            "<b>Iran và Liên minh châu Âu bất đồng về an ninh khu vực:</b> Người phát ngôn Bộ Ngoại giao Iran Esmaeil Baghaei đã bác bỏ các cáo buộc của EU liên quan đến vai trò của Tehran trong các bất ổn khu vực và các vụ tấn công tàu thuyền tại eo biển Hormuz. — Nguồn: <a href=\"https://www.vietnamplus.vn/iran-va-eu-bat-dong-quan-diem-ve-tinh-hinh-an-ninh-khu-vuc-post1155654.vnp\">VietnamPlus (TTXVN)</a>",
-            "<b>Đức siết chặt an ninh nhân kỷ niệm 10 năm vụ khủng bố Berlin:</b> Thủ tướng Đức Friedrich Merz đã chủ trì lễ tưởng niệm các nạn nhân vụ tấn công khủng bố chợ Giáng sinh năm 2016, đồng thời cam kết triển khai các biện pháp bảo đảm an ninh tối đa cho các khu chợ lễ hội trên toàn quốc. — Nguồn: <a href=\"https://www.vietnamplus.vn/10-nam-vu-khung-bo-tai-berlin-duc-siet-chat-an-ninh-mua-giang-sinh-post1155657.vnp\">VietnamPlus (TTXVN)</a>"
+            "<b>Tòa án Mỹ yêu cầu mở rộng diện hoàn thuế quan theo IEEPA:</b> Tòa án Thương mại Quốc tế Mỹ vừa ra phán quyết yêu cầu Cơ quan Hải quan và Bảo vệ Biên giới Mỹ mở rộng quy trình hoàn thuế quan điện tử cho các nhà nhập khẩu đủ điều kiện trong vụ kiện tập thể, với tổng số tiền hoàn thuế tiềm năng vượt 30 tỷ USD.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/toa-an-my-yeu-cau-mo-rong-dien-hoan-thue-quan-theo-ieepa-post1155699.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Hàn Quốc điều chỉnh chính sách trợ cấp mua xe điện từ năm 2027:</b> Chính phủ Hàn Quốc công bố kế hoạch áp dụng mức trợ cấp xe điện khác nhau giữa các địa phương theo hướng ưu tiên khu vực có sản lượng năng lượng tái tạo lớn, không tính điện hạt nhân vào tiêu chí phân bổ ưu đãi.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/han-quoc-dieu-chinh-chinh-sach-tro-cap-mua-xe-dien-tu-nam-2027-post1155696.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Tư pháp Brazil giảm án cho hàng chục người ủng hộ ông Bolsonaro:</b> Thẩm phán Tối cao Pháp viện Brazil Alexandre de Moraes đã ký quyết định giảm mức hình phạt cho hơn 100 trường hợp liên quan đến vụ bạo loạn và biểu tình hồi tháng 1/2023 tại thủ đô Brasilia.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss\">Al Jazeera</a>"
           ]
         }
       ]
