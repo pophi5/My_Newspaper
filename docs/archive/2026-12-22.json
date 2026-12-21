@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "date_display": "22/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 22/12/2026",
+      "updated_display": "04:13 · 22/12/2026",
+      "time_short": "04:13",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 22/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Anthropic ra mắt dòng mô hình Claude 5.6 với các giới hạn nghiên cứu gây tranh cãi:</b> Anthropic vừa giới thiệu hai mô hình mới là Claude Opus 5.6 và Claude Sonnet 5.6 tập trung vào công việc chuyên môn, đồng thời áp dụng các biện pháp kiểm soát chặt chẽ nhằm chặn việc sử dụng AI cho nghiên cứu tiên tiến để tránh rủi ro tự cải thiện kiểm soát ngoài ý muốn. Quyết định này vấp phải nhiều chỉ trích từ cộng đồng vì có nguy cơ kìm hãm đối thủ cạnh tranh trong khi vẫn duy trì ngoại lệ cho nội bộ công ty.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\">The Verge</a>, <a href=\"https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/\">TechCrunch AI</a>",
+            "<b>OpenAI giới thiệu chương trình Voyager và mô hình GPT-Ada hỗ trợ giải quyết bài toán khoa học:</b> Chương trình OpenAI Voyager mới cung cấp cho các công ty và tổ chức nghiên cứu quyền tiếp cận các mô hình tiên tiến như GPT-Ada, giúp AMD, Shopify và Epic Games đạt hiệu suất vượt trội trong thiết kế kỹ thuật. Đặc biệt, các nhà vật lý học cũng đã tận dụng thành công GPT-Ada để tiến hành các mô phỏng phức tạp và tạo ra mô hình đơn giản hơn về vũ trụ đang giãn nở nhanh trong thuyết M.\n— Nguồn: <a href=\"https://openai.com/index/voyager\">OpenAI News</a>, <a href=\"https://openai.com/index/gpt-ada-physics\">OpenAI News</a>",
+            "<b>Google xin lỗi vì sự cố biên tập liên quan đến bài viết sụt giảm lưu lượng tìm kiếm AI:</b> Google đã gỡ bỏ và xin lỗi về bài đăng trên blog Google Cloud thừa nhận AI Overviews khiến số lượng người nhấp chuột vào nguồn gốc giảm sút, gọi đây là một \"sai sót biên tập\" không phản ánh đúng định hướng chính thức của bộ phận Tìm kiếm.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\">TechCrunch AI</a>",
+            "<b>Robot tự động hóa ứng dụng xây dựng trang trại năng lượng mặt trời tại Mỹ:</b> Trước tình trạng thiếu hụt lao động, nền tảng AI vật lý của Maximo Robotics đang được triển khai rộng rãi để tự động hóa việc định vị và lắp đặt các tấm pin năng lượng mặt trời với độ chính xác cao, giúp tăng năng suất lao động lên gấp 2.5 lần.\n— Nguồn: Ars Technica"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Tổng công ty Thuốc lá Việt Nam đạt lợi nhuận và doanh thu kỷ lục trong năm 2026:</b> Vinataba ước tính doanh thu năm 2026 đạt gần 48.000 tỷ đồng (tăng 15%) và lợi nhuận trước thuế đạt 3.338 tỷ đồng, đồng thời đóng góp 24.370 tỷ đồng vào ngân sách nhà nước, vươn lên nhóm 5 doanh nghiệp nhà nước đóng góp lớn nhất toàn quốc.\n— Nguồn: <a href=\"https://vnexpress.net/tong-cong-ty-thuoc-la-lai-ky-luc-hon-3-300-ty-dong-5158636.html\">VnExpress Kinh doanh</a>",
+            "<b>Mỹ tiếp nhận lô đồng lớn từ CHDC Congo qua Hành lang Lobito:</b> Lô hàng 12.000 tấn đồng tinh luyện đã cập cảng New Orleans của Mỹ qua tuyến đường sắt xuyên Congo và Angola, phản ánh nỗ lực đa dạng hóa chuỗi cung ứng khoáng sản quan trọng của Washington.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/my-tiep-nhan-lo-dong-lon-dau-tien-tu-cong-hoa-dan-chu-congo-post1156007.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Giám đốc điều hành Microsoft chỉ trích \"thuế AI\" đối với an ninh doanh nghiệp:</b> Satya Nadella cảnh báo việc các phòng thí nghiệm AI liên tục tung ra mô hình mới đặt ra gánh nặng chi phí phòng thủ an ninh mạng khổng lồ, tạo thành một loại thuế toàn cầu đòi hỏi các nhà phát triển phải chú trọng hơn vào các biện pháp phòng ngừa bảo mật.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cwm22n3r0575o\">BBC Business</a>",
+            "<b>Chuyên gia Nhật Bản đánh giá cao tiềm năng chuỗi giá trị toàn cầu của Việt Nam:</b> Nghiên cứu viên Toshiro Nishizawa nhận định Hiệp định Thương mại đối ứng (ART) với Mỹ cùng dòng vốn đầu tư chất lượng cao là cơ sở quan trọng để Việt Nam nâng cao vị thế và tính chống chịu trong chuỗi cung ứng toàn cầu.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/chuyen-gia-nhat-ban-viet-nam-co-the-tien-xa-hon-trong-chuoi-gia-tri-toan-cau-post1156005.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Phu nhân Ngô Phương Ly cùng Phu nhân Tổng thống Singapore dự triển lãm mỹ thuật và thăm trung tâm nhân đạo:</b> Trong khuôn khổ chuyến công tác, bà Ngô Phương Ly đã cùng phu nhân Tổng thống Singapore Jane Yumiko Ittogi khai mạc triển lãm \"Mỹ thuật Việt Nam: 40 năm Đổi mới (1986 - 2026)\" tại Học viện Mỹ thuật Nanyang và thăm trung tâm hỗ trợ người khuyết tật Creative Lab, thắt chặt quan hệ văn hóa xã hội giữa hai nước.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/goi-mo-thiet-thuc-thuc-day-hop-tac-van-hoa-xa-hoi-giua-viet-nam-va-singapore-post1156008.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://vnexpress.net/ba-ngo-phuong-ly-khai-mac-trien-lam-my-thuat-viet-nam-tai-singapore-5158652.html\">VnExpress Thế giới</a>",
+            "<b>Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp các lãnh đạo cấp cao Campuchia và Trung Quốc:</b> Lãnh đạo cấp cao Việt Nam đã có các cuộc tiếp đón Phó Thủ tướng Vương quốc Campuchia cùng Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh, nhấn mạnh việc củng cố quan hệ hữu nghị và hợp tác chiến lược toàn diện.\n— Nguồn: <a href=\"https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-vuong-quoc-campuchia-102261221220327548.htm\">Báo Chính phủ</a>, Báo Chính phủ",
+            "<b>Bão mùa đông gây mất điện diện rộng tại Tây Bắc nước Mỹ trước kỳ nghỉ lễ Giáng sinh:</b> Hàng trăm nghìn hộ gia đình tại bang Washington, Oregon và California rơi vào cảnh mất điện do bão lớn, đe dọa làm gián đoạn lịch trình di chuyển của hàng triệu hành khách trong dịp lễ Noel.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cq6228l377mdo\">BBC World</a>",
+            "<b>Tòa án Anh tuyên án tù chung thân vụ án cưỡng bức chấn động:</b> Một tòa án tại Anh đã tuyên án tù chung thân đối với Philip Young sau khi phạm 56 tội danh, bao gồm việc đánh thuốc mê và cưỡng hiếp vợ cũ trong một vụ việc có nhiều điểm tương đồng với vụ án Gisele Pelicot ở Pháp.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss\">Al Jazeera</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
