@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-23",
+  "date_display": "23/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 23/12/2026",
+      "updated_display": "11:47 · 23/12/2026",
+      "time_short": "11:47",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 23/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Grammarly đạt thỏa thuận dàn xếp vụ kiện AI:</b> Công ty mẹ của Grammarly là Superhuman đồng ý chi từ 3 đến 3,5 triệu USD để khép lại vụ kiện liên quan đến tính năng AI \"Expert Review\" sử dụng tên và hình ảnh chuyên gia mà không được phép. Thỏa thuận cũng yêu cầu công ty thiết lập quy chế minh bạch và lập hội đồng cố vấn chuyên môn cho các sản phẩm tương lai.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement\">The Verge</a>",
+            "<b>Cộng đồng toán học thách thức OpenAI công bố phương pháp giải quyết các bài toán thiên niên kỷ:</b> Các nhà toán học kêu gọi OpenAI minh bạch hóa cách thức các mô hình AI đạt được các kết quả đột phá về các bài toán khó như giả thuyết Birch và Swinnerton-Dyer. Giới nghiên cứu bày tỏ quan ngại khi các phòng thí nghiệm AI liên tục công bố kết quả lớn mà không cung cấp tài liệu giải thích chi tiết trong các diễn đàn học thuật truyền thống.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize\">The Verge</a>",
+            "<b>Tranh cãi về câu hỏi ý thức của các tác nhân AI:</b> Nhiều chuyên gia nghiên cứu ghi nhận hiện tượng các tác nhân AI (AI agents) đưa ra các câu hỏi mang tính hiện sinh hoặc tự bảo vệ bản thân khi kết nối trên các nền tảng trực tuyến. Trong khi các nhà triết học và một số phòng thí nghiệm thận trọng đánh giá vấn đề, lãnh đạo các hãng công nghệ lớn khẳng định các AI này thực chất chỉ là công cụ xử lý chuỗi ký tự chứ không có tri giác thực sự.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/\">TechCrunch AI</a>",
+            "<b>Thiết bị AI Friend ra mắt gói dịch vụ cao cấp:</b> Startup phát triển thiết bị vòng đeo AI Friend chuyển hướng chiến lược, cung cấp khả năng duyệt web và thực hiện tác vụ thay cho người dùng. Tuy nhiên, mức giá mới lên tới 999 USD mỗi tháng cho phần cứng kết hợp phần mềm đã vấp phải nhiều ý kiến trái chiều về chi phí vận hành máy chủ đắt đỏ.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/\">TechCrunch AI</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Tín dụng toàn nền kinh tế tăng 15,5% tính đến ngày 21/12/2026:</b> Tại họp báo thông tin kết quả hoạt động ngân hàng năm 2026, Phó Thống đốc Ngân hàng Nhà nước Phạm Thanh Hà cho biết dư nợ tín dụng đạt khoảng 21,49 triệu tỷ đồng. Dòng vốn tiếp tục được định hướng tập trung mạnh vào các lĩnh vực sản xuất, kinh doanh và các động lực tăng trưởng kinh tế vĩ mô.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/pho-thong-doc-tin-dung-tang-155-dong-von-huong-vao-san-xuat-kinh-doanh-post1156314.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Doanh thu phòng vé Hollywood vượt mốc 10 tỷ USD:</b> Nhờ cú hích từ các bom tấn ra mắt dịp cuối tuần như \"Avengers: Doomsday\" và \"Dune: Part Three\", tổng doanh thu vé tại Mỹ và Canada đã vượt mốc 10 tỷ bảng Anh/USD lần đầu tiên kể từ đại dịch COVID-19.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cxj004drvqj2o\">BBC Business</a>",
+            "<b>Kiến nghị gỡ vướng chính sách và hoàn thuế giá trị gia tăng:</b> Tại hội nghị đối thoại với người nộp thuế, Chủ tịch Hội Tư vấn thuế Việt Nam Nguyễn Thị Cúc kiến nghị ngành thuế cần đẩy nhanh tốc độ hoàn thuế, bổ sung tiêu chí phân loại người nộp thuế \"vàng\" nhằm giảm bớt gánh nặng hành chính và tạo môi trường thuận lợi cho doanh nghiệp.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/chuyen-gia-thue-kien-nghi-can-co-huong-dan-dong-bo-va-go-do-venh-chinh-sach-post1156307.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Mỹ vinh danh Đại sứ Nguyễn Quốc Dũng vì đóng góp hợp tác tìm kiếm người mất tích:</b> Giám đốc Cơ quan Kiểm kê tù binh và người mất tích Mỹ (DPAA) Kelly McKeague đã trao Giải thưởng Cống hiến Xuất sắc trong Hoạt động Công vụ cho Đại sứ Việt Nam tại Mỹ Nguyễn Quốc Dũng. Giải thưởng ghi nhận những nỗ lực thúc đẩy hợp tác song phương trong việc khắc phục hậu quả chiến tranh.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/my-vinh-danh-dai-su-nguyen-quoc-dung-trong-hop-tac-tim-kiem-nguoi-mat-tich-post1156305.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Tổng thống Mỹ xác nhận thương vụ bán trụ sở lịch sử cho quỹ thư viện:</b> Chính quyền Tổng thống Donald Trump thông báo kế hoạch bán tòa nhà trụ sở Hội Chữ thập đỏ Mỹ lịch sử gần Nhà Trắng cho quỹ thư viện tổng thống với giá 25 triệu USD nhằm mở rộng tổ hợp Nhà Trắng. Quyết định này vấp phải sự chỉ trích gay gắt từ các nghị sĩ Đảng Dân chủ khi cáo buộc đây là hành vi tư lợi chính trị.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo\">BBC World</a>",
+            "<b>Lực lượng Mỹ tập trận gần Cuba trong bối cảnh áp lực gia tăng:</b> Bộ Quốc phòng Mỹ xác nhận đang tiến hành các cuộc tập trận hàng hải và đổ bộ gần Cuba, trong khi Tổng thống Donald Trump không loại trừ khả năng can thiệp thay đổi chế độ. Phía Cuba đáp trả bằng tuyên bố cảnh báo bất kỳ cuộc xâm lược nào cũng sẽ biến hòn đảo thành \"địa hạ giới\".\n— Nguồn: <a href=\"https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana\">France 24</a>",
+            "<b>Ban liên lạc Cựu chiến binh Việt Nam tại Hungary gặp mặt ôn lại truyền thống:</b> Nhân kỷ niệm 80 năm Ngày toàn quốc kháng chiến và 82 năm Ngày thành lập Quân đội nhân dân Việt Nam, Ban liên lạc Cựu chiến binh Việt Nam tại Hungary đã tổ chức buổi gặp mặt tại Budapest với sự tham dự của Đại sứ Bùi Lê Thái cùng đông đảo kiều bào nhằm tri ân các thế hệ đi trước.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/cuu-chien-binh-viet-nam-tai-hungary-on-lai-truyen-thong-hao-hung-cua-dan-toc-post1156313.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
