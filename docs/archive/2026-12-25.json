@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-25",
+  "date_display": "25/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 25/12/2026",
+      "updated_display": "02:03 · 25/12/2026",
+      "time_short": "02:03",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 25/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Rabbit R1 nhận bản cập nhật lớn OS3:</b> Thiết bị AI cầm tay Rabbit R1 vừa đón nhận đợt đại tu phần mềm mang tên OS3, mang lại giao diện và tính năng hoàn toàn mới nhằm vực dậy trải nghiệm người dùng.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update\">The Verge</a>",
+            "<b>Ứng dụng Things tích hợp ChatGPT và Claude:</b> Ứng dụng quản lý công việc nổi tiếng Things đã triển khai hỗ trợ Model Context Protocol (MCP) dưới dạng bản beta công khai, cho phép người dùng kết nối các trợ lý AI để tự động tạo và quản lý danh sách việc cần làm.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/\">TechCrunch AI</a>",
+            "<b>Nhiều ứng dụng AI gây lo ngại về quyền riêng tư và tương lai:</b> Giới công nghệ ghi nhận nhiều tranh luận xoay quanh tác động tâm lý của AI, trong khi các tài liệu chưa được biên tập từ vụ kiện Meta hé lộ nhân viên từng lo ngại câu trả lời từ AI có thể hút lưu lượng truy cập rời xa các nhà xuất bản.\n— Nguồn: <a href=\"https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\">MIT Technology Review</a>, <a href=\"https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/\">TechCrunch AI</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\">The Verge</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Thủ tướng và Phó Thủ tướng yêu cầu đảm bảo nguồn điện và thúc đẩy tín dụng:</b> Phó Thủ tướng Thường trực Phạm Gia Túc nhấn mạnh cần đầu tư đồng bộ nguồn điện và lưới điện để tuyệt đối không để thiếu điện, trong khi Thủ tướng yêu cầu không gây sức ép hạ lãi suất mà đẩy mạnh tín dụng để hỗ trợ tăng trưởng kinh tế.\n— Nguồn: <a href=\"https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-dau-tu-dong-bo-nguon-dien-va-luoi-dien-khong-de-thieu-dien-102261224210004387.htm\">Báo Chính phủ (Kinh tế)</a>, <a href=\"https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html\">VnExpress Kinh doanh</a>, <a href=\"https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html\">VnExpress Kinh doanh</a>",
+            "<b>Tòa án Hà Lan ra lệnh cấm bán kính thông minh của Meta:</b> Tòa án Quận Amsterdam phán quyết Meta phải ngay lập tức dừng bán kính thông minh tại Hà Lan do thiếu biện pháp bảo vệ quyền riêng tư đầy đủ, đồng thời cấm sử dụng dữ liệu người dân nước này để huấn luyện AI.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cqdrrd642v36o\">BBC Business</a>, <a href=\"https://www.vietnamplus.vn/ha-lan-cam-ban-kinh-thong-minh-cua-meta-vi-lo-ngai-xam-pham-quyen-rieng-tu-post1156634.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Khai mạc các không gian quảng bá nông sản và đặc sản tại Lâm Đồng và Hưng Yên:</b> Phố Trà-Càphê-Rượu vang và Phiên chợ Rau-Hoa đã chính thức khai mạc tại Đà Lạt nhằm quảng bá thương hiệu nông sản, đồng thời Festival Hoa và Sinh vật cảnh Hưng Yên lần thứ I cũng chính thức khởi động.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/quang-ba-san-pham-da-lat-ket-tinh-ky-dieu-tu-dat-lanh-den-dong-dao-du-khach-post1156650.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://www.vietnamplus.vn/hung-yen-ket-noi-di-san-mo-huong-phat-trien-tu-nghe-hoa-va-cay-canh-post1156652.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Vụ đánh bom xe tại thủ đô Damascus (Syria):</b> Một vụ đánh bom xe xảy ra tại quận Mazzeh thuộc thủ đô Damascus, làm nhiều người bị thương và dấy lên lo ngại về an ninh trong bối cảnh Syria đang nỗ lực ổn định và tái thiết đất nước.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/syria-danh-bom-xe-tai-thu-do-damascus-lam-nhieu-nguoi-bi-thuong-post1156655.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Phản đối kế hoạch trục xuất người tị nạn Somali tại Mỹ:</b> Cao ủy Nhân quyền Liên hợp quốc Volker Türk bày tỏ sự \"bàng hoàng\" trước quyết định của Mỹ về việc loại bỏ những người tị nạn Somali chưa có quy chế thường trú, đồng thời kêu gọi chính quyền Mỹ hủy bỏ kế hoạch này.\n— Nguồn: <a href=\"https://news.un.org/feed/view/en/story/2026/12/1169073\">UN News</a>",
+            "<b>Phi hành đoàn thực hiện không gian bước đi để sửa chữa hệ thống làm mát Trạm ISS:</b> Các phi hành gia từ NASA và Cơ quan Vũ trụ Canada đã hoàn thành chuyến đi bộ ngoài không gian kéo dài hơn 5 giờ để thay thế máy bơm bị hỏng trên hệ thống làm mát của Trạm Vũ trụ Quốc tế (ISS).\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss\">Al Jazeera</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
