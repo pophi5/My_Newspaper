@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-26",
+  "date_display": "26/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 26/12/2026",
+      "updated_display": "01:54 · 26/12/2026",
+      "time_short": "01:54",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 26/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Tỷ phú Elon Musk dự báo AI có thể vượt con người vào năm 2027:</b> Trong bài đăng trên mạng xã hội X, CEO Tesla và xAI nhận định siêu trí tuệ số sẽ vượt qua gần như tất cả con người trong mọi lĩnh vực vào năm 2027. Dự báo này dấy lên lo ngại về việc con người có nguy cơ mất khả năng kiểm soát các hệ thống AI ngày càng tiên tiến.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/ty-phu-elon-musk-du-bao-ai-co-the-vuot-con-nguoi-vao-nam-2027-post1156819.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Indonesia thúc đẩy dự án nhà máy điện hạt nhân nổi đầu tiên:</b> Indonesia đang đẩy mạnh chuẩn bị nguồn nhân lực với gần 500 nhân sự tham gia, trong đó có khoảng 64 chuyên gia Nga từ tập đoàn Rosatom. Dự án nhà máy điện hạt nhân nổi này dự kiến được đưa vào vận hành vào năm 2032 nhằm giảm chi phí sản xuất điện xuống còn khoảng 0,15 USD/kWh.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/indonesia-thuc-day-du-an-nha-may-dien-hat-nhan-noi-dau-tien-post1156792.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Xuất khẩu thủy sản hướng tới tăng trưởng bằng chất lượng và giá trị:</b> Tổng kim ngạch xuất khẩu thủy sản năm 2026 ước đạt 12,5 tỷ USD, tăng 11% so với năm trước. Ngành thủy sản đang chuyển mạnh sang cạnh tranh bằng năng suất, chất lượng và công nghệ trong bối cảnh các rào cản thương mại gia tăng.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/xuat-khau-thuy-san-huong-toi-tang-truong-bang-chat-luong-va-gia-tri-post1156812.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Nigeria: Giẫm đạp tại điểm phát quà Giáng sinh khiến 19 người chết:</b> Vụ việc thương tâm xảy ra tại thành phố Calabar, bang Cross River khi đông đảo người dân chen lấn, xô đẩy tại một chương trình phân phát gạo và cứu trợ nhân dịp Giáng sinh. Sự cố khiến ít nhất 19 người thiệt mạng và 12 người khác bị thương.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nigeria-giam-dap-tai-diem-phat-qua-giang-sinh-19-nguoi-chet-post1156821.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Pháp: Nổ súng ở ngoại ô thủ đô Paris:</b> Một vụ nổ súng xảy ra tại thành phố Villejuif, ngoại ô phía Đông Nam Paris gần một địa điểm buôn bán ma túy, khiến 1 người tử vong và 1 người bị thương nặng trong tình trạng nguy kịch. Lực lượng chức năng đã thiết lập vành đai an ninh và đang khẩn trương truy lùng các nghi phạm.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/phap-no-sung-o-ngoai-o-thu-do-paris-post1156818.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Bão tuyết tại Mỹ làm hơn 200.000 hộ mất điện và gián đoạn di chuyển ngày Giáng sinh:</b> Các trận bão mùa đông kèm theo gió giật mạnh, tuyết và mưa lớn đã ảnh hưởng nghiêm trọng đến nhiều bang của Mỹ đúng dịp lễ Giáng sinh. Hơn 1.800 chuyến bay bị hoãn và hàng trăm chuyến bị hủy, trong khi hơn 200.000 khách hàng trên Bờ Đông rơi vào cảnh mất điện.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/ck055pjm7gyno\">BBC World</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
