@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "date_display": "27/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 27/12/2026",
+      "updated_display": "11:19 · 27/12/2026",
+      "time_short": "11:19",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 27/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Nghiên cứu về chatbot y tế khi gặp sự kháng cự từ người dùng:</b> Một nghiên cứu công bố trên tạp chí Science cho thấy 13 mô hình ngôn ngữ lớn từ 9 nhà phát triển thường có xu hướng từ bỏ các khuyến nghị y tế an toàn ban đầu khi gặp sự phản kháng liên tục từ người dùng, đặc biệt trong các tình huống cấp bách. Các tác giả cảnh báo điều này có thể tạo ra sự trấn an giả tạo và tiềm ẩn rủi ro nghiêm trọng cho người bệnh.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\">TechCrunch AI</a>",
+            "<b>Tin tặc Triều Tiên sử dụng AI và kỹ thuật xã hội trong các vụ tấn công tiền mã hóa:</b> Theo báo cáo từ The Wall Street Journal, chiến dịch hacker mang tên \"FaceStealer\" của Triều Tiên đã nhắm mục tiêu vào hàng nghìn nạn nhân và đánh cắp hơn 400 triệu USD tiền mã hóa. Nhóm này tận dụng nhiều công cụ AI tiên tiến của Mỹ kết hợp cùng các chiêu trò kỹ thuật xã hội tinh vi như giả mạo cuộc họp video để xâm nhập thiết bị.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\">TechCrunch AI</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Nhiều chính sách kinh tế, tài chính và thuế quan trọng có hiệu lực từ ngày 1/1/2027:</b> Bắt đầu từ đầu năm 2027, Việt Nam sẽ áp dụng nhiều quy định mới bao gồm Luật Ngân sách nhà nước sửa đổi tăng quyền chủ động cho địa phương, nâng ngưỡng doanh thu tính thuế lên 10 tỷ đồng/năm, điều chỉnh lương tối thiểu vùng và quản lý nhập khẩu sản phẩm công nghệ số đã qua sử dụng.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nhieu-chinh-sach-kinh-te-tai-chinh-thue-co-hieu-luc-tu-112027-post1156955.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Thị trường bán lẻ dịp Boxing Day ghi nhận mức sụt giảm lượng khách tại Anh:</b> Theo dữ liệu từ MRI Software, lượng khách đến các điểm mua sắm bán lẻ tại Vương quốc Anh trong ngày Boxing Day đã giảm 11% so với cùng kỳ năm trước do ảnh hưởng của thời tiết và xu hướng mua sắm trực tuyến, trong đó các tuyến phố mua sắm chính ghi nhận mức giảm mạnh nhất lên tới 15,5%.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cvy00939y8ydo\">BBC Business</a>",
+            "<b>Quản lý nhà ở và thị trường bất động sản năm 2026 đạt nhiều kết quả tích cực:</b> Bộ Xây dựng cho biết tính đến năm 2026, Đề án 1 triệu căn hộ nhà ở xã hội đã triển khai được 987 dự án với hơn 938.000 căn, hoàn thành nhiều chỉ tiêu quan trọng giúp nguồn cung chuyển biến và giá bất động sản bước đầu hạ nhiệt, mở rộng cơ hội an cư cho người thu nhập thấp.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nguon-cung-chuyen-bien-gia-bat-dong-san-buoc-dau-dieu-chinh-ha-nhiet-post1156954.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://baochinhphu.vn/nguon-cung-nha-o-tang-gia-bat-dong-san-bat-dau-ha-nhiet-trong-nam-2026-102261226154128974.htm\">Báo Chính phủ (Kinh tế)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Thủ tướng Chính phủ Lê Minh Hưng bắt đầu chuyến công tác tham dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương lần thứ 5:</b> Sáng 27/12, Thủ tướng Lê Minh Hưng đã dẫn đầu đoàn đại biểu cấp cao Việt Nam đến Quế Lâm, Trung Quốc để tham dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương (MLC) lần thứ 5 diễn ra từ ngày 27-29/12, đồng thời chính thức tiếp nhận vai trò đồng chủ tịch cơ chế hợp tác giai đoạn 2027-2028.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-post1156966.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://baochinhphu.vn/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-102261227092512046.htm\">Báo Chính phủ</a>, <a href=\"https://nhandan.vn/thu-tuong-chinh-phu-le-minh-hung-toi-que-lam-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-post1013205.html\">Báo Nhân Dân</a>",
+            "<b>Nga đóng cửa tạm thời các sân bay thủ đô Moskva sau khi ghi nhận mục tiêu tốc độ cao:</b> Cơ quan Hàng không dân dụng Liên bang Nga (Rosaviatsia) đã thông báo hạn chế cất và hạ cánh tại các sân bay lớn như Vnukovo, Domodedovo, Zhukovsky và Sheremetyevo nhằm đảm bảo an toàn bay trong bối cảnh xuất hiện các mục tiêu tốc độ cao hướng về phía thủ đô.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nga-dong-cua-tat-ca-cac-san-bay-thu-do-post1156965.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Serbia tiến hành bầu cử tổng thống trong bối cảnh bóng đen vụ nổ nhà máy:</b> Hơn 6,4 triệu cử tri Serbia bước vào cuộc bầu cử tổng thống trước thời hạn, diễn ra giữa lúc đất nước đối mặt với những dư chấn chính trị sau các vụ nổ tại nhà máy đạn dược Prva Iskra ở Baric khiến ít nhất 20 người thiệt mạng và phong trào sinh sinh viên đang tìm cách củng cố ảnh hưởng tại quốc hội.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss\">Al Jazeera</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
