@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "date_display": "28/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 28/12/2026",
+      "updated_display": "01:10 · 28/12/2026",
+      "time_short": "01:10",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 28/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Hàng loạt công ty thanh toán tại Trung Quốc dính đòn tấn công mạng hỗ trợ bởi AI:</b> Hơn 50 doanh nghiệp thanh toán bên thứ ba tại Trung Quốc đã bị ảnh hưởng trong tuần lễ Giáng sinh do các cuộc tấn công mạng liên quan đến AI, làm dấy lên lo ngại về lỗ hổng bảo mật trong hệ thống hoạch định nguồn lực doanh nghiệp (ERP) và kết nối ngân hàng. Các nhà chức trách tài chính Trung Quốc đã kêu gọi tăng cường các biện pháp bảo vệ an ninh mạng trong bối cảnh nhiều quốc gia khu vực Châu Á - Thái Bình Dương cũng đối mặt với các sự cố rò rỉ dữ liệu tương tự. — Nguồn: <a href=\"https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\">TechCrunch AI</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Hải Phòng đồng bộ chuỗi logistics hướng tới trung tâm quốc tế:</b> Thành phố Hải Phòng đang đẩy mạnh cải cách thủ tục hải quan, số hóa dữ liệu và kết nối doanh nghiệp để giảm chi phí vận tải, nâng cao sức cạnh tranh nhằm hướng tới mục tiêu trở thành trung tâm logistics quốc tế. Điểm nhấn là việc triển khai mô hình Thông quan tập trung tại Chi cục Hải quan khu vực III cùng nền tảng sàn trực tuyến phục vụ hoạt động liên ngành do Sở Công Thương chủ trì xây dựng. — Nguồn: <a href=\"https://www.vietnamplus.vn/hai-phong-dong-bo-chuoi-logistics-huong-toi-trung-tam-quoc-te-post1157026.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Quy mô thương mại điện tử Việt Nam năm 2026 vượt mốc 37 tỷ USD:</b> Theo số liệu từ Cục Thương mại điện tử công bố cuối tháng 12/2026, thị trường thương mại điện tử nước ta ghi nhận mức tăng trưởng 21,1% so với năm trước, ước đạt khoảng 37,5 tỷ USD và đánh dấu năm thứ 10 liên tiếp tăng trưởng. Hành lang pháp lý về định danh người bán, khấu trừ thuế qua nền tảng và quản lý hải quan hàng hóa số cũng đã cơ bản được hình thành nhằm đưa thị trường bước vào giai đoạn minh bạch bằng dữ liệu. — Nguồn: <a href=\"https://www.vietnamplus.vn/vuot-moc-37-ty-usd-thuong-mai-dien-tu-viet-dan-buoc-qua-vung-xam-post1157012.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Nga để ngỏ khả năng khôi phục quan hệ đầy đủ với châu Âu:</b> Trong cuộc trả lời phỏng vấn mới đây, Tổng thống Nga Vladimir Putin nhấn mạnh Moskva sẵn sàng khôi phục quan hệ đầy đủ với châu Âu ở mức độ và vào thời điểm mà phía châu Âu mong muốn. Nhà lãnh đạo Nga cũng bày tỏ hy vọng hòa bình tại Ukraine sẽ sớm đạt được, đồng thời cho biết ông kỳ vọng quá trình hợp tác với chính quyền Mỹ sẽ mang lại những kết quả tích cực trong tương lai. — Nguồn: <a href=\"https://www.vietnamplus.vn/nga-de-ngo-kha-nang-khoi-phuc-quan-he-day-du-voi-chau-au-post1157025.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Chính phủ Bangladesh cảnh báo lệnh bắt giữ đối với cựu Thủ tướng Sheikh Hasina:</b> Chính phủ Bangladesh phát đi cảnh báo rằng cựu Thủ tướng Sheikh Hasina sẽ bị bắt giữ ngay lập tức nếu bà có ý định trở về từ Ấn Độ. Trong khi đó, đảng của bà tuyên bố kế hoạch vượt biên giới về nước bất chấp việc bà đã bị kết án tử hình vắng mặt liên quan đến các cáo buộc đàn áp người biểu tình vào năm 2024. — Nguồn: <a href=\"https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government\">France 24</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
