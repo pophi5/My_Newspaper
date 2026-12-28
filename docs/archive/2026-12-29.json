@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-29",
+  "date_display": "29/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 29/12/2026",
+      "updated_display": "05:50 · 29/12/2026",
+      "time_short": "05:50",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 29/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Thủ tướng ban hành Đề án thiết lập hệ thống thông tin hai chiều trên nền tảng số:</b> Quyết định số 2616/QĐ-TTg được ban hành nhằm xây dựng hạ tầng liên thông phục vụ cung cấp thông tin chính thống và tiếp nhận, phản hồi ý kiến người dân. Hệ thống lấy người dân làm trung tâm, bảo đảm mọi người dân kể cả các nhóm yếu thế đều có cơ hội tiếp cận và tương tác.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/thiet-lap-he-thong-thong-tin-giua-nha-nuoc-va-nguoi-dan-tren-nen-tang-so-post1157219.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Thâm hụt thương mại hàng hóa tháng 11 của Mỹ lập kỷ lục mới do nhập khẩu thiết bị AI:</b> Mức thâm hụt thương mại hàng hóa tháng 11/2026 của Mỹ tăng 8,7% so với tháng trước lên mức cao kỷ lục 162,7 tỷ USD. Động lực chính đẩy nhập siêu tăng mạnh là do kim ngạch nhập khẩu máy tính, linh kiện, chip bán dẫn và thiết bị viễn thông phục vụ các trung tâm dữ liệu AI tăng 5,2%.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/tham-hut-thuong-mai-hang-hoa-cua-my-bat-ngo-lap-ky-luc-moi-post1157217.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Gần 300 cổ phiếu chính thức chuyển sang giao dịch trên sàn HOSE:</b> Từ ngày 28/12, có 299 cổ phiếu niêm yết trên Sở Giao dịch Chứng khoán Hà Nội (HNX) đã chuyển sang Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh (HOSE), đưa tổng số mã niêm yết tại đây lên 712 mã. Sự thay đổi này nhằm tập trung giao dịch về một đầu mối, giúp doanh nghiệp mở rộng cơ hội tiếp cận nhà đầu tư và dòng vốn mới.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/gan-300-co-phieu-chuyen-sang-hose-mo-rong-co-hoi-tiep-can-dong-von-post1157209.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Thị trường chứng khoán Mỹ giảm và đồng USD tăng sau diễn biến tại Cuba:</b> Chỉ số S&amp;P 500 giảm 0,4%, Dow Jones mất 88 điểm trong phiên giao dịch đầu ngày 28/12 sau khi Mỹ không kích các cơ sở quân sự và xưởng đóng tàu tại Cuba. Nhóm cổ phiếu du lịch, hãng hàng không và công nghệ sản xuất chip chịu áp lực bán mạnh trong khi dòng tiền chuyển dịch sang các tài sản an toàn.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/chung-khoan-my-giam-dong-usd-tang-gia-sau-dien-bien-tai-cuba-post1157215.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Tổng thống Trump tuyên bố không ký nhưng để luật kiểm soát xuất khẩu chip AI có hiệu lực:</b> Tổng thống Mỹ Donald Trump cho biết ông sẽ không ký dự luật siết chặt kiểm soát xuất khẩu chip AI vì cho rằng điều này gây tổn hại quan hệ Mỹ - Trung, nhưng sẽ để đạo luật này tự động có hiệu lực.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Cuba tuyên bố cắt đứt quan hệ ngoại giao với Mỹ sau vụ không kích:</b> Ngày 28/12, Bộ trưởng Ngoại giao Cuba Bruno Rodríguez Parrilla tuyên bố cắt đứt quan hệ ngoại giao với Mỹ và yêu cầu nhân viên ngoại giao Mỹ rời đi sau các cuộc không kích của Mỹ vào cơ sở quân sự tại thủ đô La Habana. Phía Cuba cho biết vụ tấn công khiến một người bị thương và khẳng định đang kiềm chế để tránh leo thang quân sự.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nga-trung-quoc-va-cuba-yeu-cau-lien-hop-quoc-hop-khan-sau-vu-tan-cong-cua-my-post1157222.vnp\">VietnamPlus (TTXVN)</a>, VietnamPlus (TTXVN), <a href=\"https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo\">BBC World</a>",
+            "<b>Nga và Trung Quốc yêu cầu Liên hợp quốc họp khẩn cấp về vụ tấn công Cuba:</b> Nga và Trung Quốc đã đề nghị Hội đồng Bảo an Liên hợp quốc triệu tập cuộc họp khẩn liên quan đến việc Mỹ sử dụng vũ lực đối với Cuba. Trong khi đó, Cuba yêu cầu cả Hội đồng Bảo an và Đại hội đồng Liên hợp quốc vào cuộc để bảo vệ hòa bình và an ninh quốc tế.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nga-trung-quoc-va-cuba-yeu-cau-lien-hop-quoc-hop-khan-sau-vu-tan-cong-cua-my-post1157222.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
