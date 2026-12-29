@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "date_display": "30/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 30/12/2026",
+      "updated_display": "03:16 · 30/12/2026",
+      "time_short": "03:16",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 30/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Tin tặc đánh cắp mã nguồn của hai mô hình AI Gemini:</b> Google xác nhận trong kỳ nghỉ lễ Giáng sinh, tin tặc đã xâm nhập môi trường thử nghiệm trên đám mây và đánh cắp mã nguồn của hai mô hình Gemini 4 Hydrogen và Gemini 4 Carbon thông qua lỗ hổng thông tin đăng nhập của nhân viên. Công ty đang phối hợp với cơ quan thực thi pháp luật để điều tra vụ việc.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/tin-tac-danh-cap-ma-nguon-cua-hai-mo-hinh-ai-gemini-post1157401.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Nvidia duy trì đầu tư mạnh mẽ vào hệ sinh thái AI dù đối mặt nhiều biến động:</b> Bất chấp sụt giảm giá cổ phiếu và những tranh cãi liên quan đến CEO Jensen Huang vào cuối năm 2026, Nvidia vẫn tiếp tục rót vốn vào các công ty khởi nghiệp và phòng thí nghiệm AI hàng đầu như OpenAI và Anthropic. Gã khổng lồ chip hiện sở hữu giá trị vốn hóa khoảng 3,4 nghìn tỷ USD và tham gia vào hàng loạt thương vụ đầu tư quy mô lớn nhằm mở rộng hạ tầng AI toàn cầu.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\">TechCrunch AI</a>",
+            "<b>Thị trường AI đối mặt xu hướng phân hóa về giá trong năm 2027:</b> Các chuyên gia dự báo chi phí sử dụng AI sẽ ngày càng rẻ hơn nhờ sự phổ biến của các mô hình nguồn mở và hiệu suất suy luận được tối ưu hóa, trong khi chi phí xây dựng hạ tầng phần cứng vẫn ở mức cao. Điều này đặt ra bài toán lớn cho các doanh nghiệp trong việc tối ưu hóa hiệu quả đầu tư và cân đối ngân sách công nghệ trong thời gian tới.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\">TechCrunch AI</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Thủ tướng Lê Minh Hưng: Mỗi chính sách tài chính phải thúc đẩy sản xuất, kinh doanh:</b> Phát biểu tại hội nghị tổng kết ngành tài chính, Thủ tướng nhấn mạnh Bộ Tài chính cần đóng vai trò nòng cốt trong cân đối nguồn lực quốc gia và bảo đảm mỗi quyết định thuế, đầu tư hay chi ngân sách phải trực tiếp hỗ trợ sự phát triển của doanh nghiệp và đời sống người dân. Ngành tài chính được định hướng đổi mới tư duy để tạo đà tăng trưởng mạnh mẽ trong năm 2027.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/thu-tuong-moi-chinh-sach-tai-chinh-phai-gop-phan-thuc-day-san-xuat-kinh-doanh-post1157394.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://baochinhphu.vn/nganh-tai-chinh-can-doi-moi-tu-duy-tao-da-tang-truong-hai-con-so-nam-2027-102261229204729637.htm\">Báo Chính phủ (Kinh tế)</a>",
+            "<b>Hệ thống bán lẻ giảm giá Poundstretcher bên bờ vực phá sản:</b> Nhà bán lẻ giảm giá hàng đầu Anh quốc Poundstretcher với khoảng 3.000 nhân viên đã nộp thông báo ý định bổ nhiệm người quản lý, nhằm tìm kiếm giải pháp tái cấu trúc hoặc người mua mới dưới sự hỗ trợ của quỹ đầu tư Mỹ Fortress Investment Group. Quyết định này diễn ra trong bối cảnh các nhà bán lẻ phải đối mặt với áp lực chi phí tăng cao và sức mua yếu từ người tiêu dùng.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cq999y8ezkxxo\">BBC Business</a>",
+            "<b>Zalopay lập cú đúp giải thưởng Make in Viet Nam và mở rộng thanh toán quốc tế:</b> Nền tảng thanh toán trực tuyến Zalopay vừa ghi dấu ấn quan trọng khi đạt cú đúp giải thưởng tại chương trình Make in Viet Nam và công bố mở rộng phạm vi kết nối thanh toán tới 60 quốc gia, góp phần thúc đẩy chuyển đổi số và nâng cao năng lực hội nhập quốc tế của doanh nghiệp Việt.\n— Nguồn: <a href=\"https://baochinhphu.vn/zalopay-lap-cu-dup-tai-make-in-viet-nam-mo-rong-thanh-toan-toi-60-nuoc-102261229195515054.htm\">Báo Chính phủ (Kinh tế)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Hội đồng Bảo an Liên hợp quốc tranh cãi gay gắt về cuộc không kích của Mỹ vào Cuba:</b> Trong phiên họp khẩn của Hội đồng Bảo an, Nga và Trung Quốc đã lên án mạnh mẽ vụ không kích của quân đội Mỹ nhắm vào một xưởng đóng tàu ở Havana, coi đây là hành vi vi phạm nghiêm trọng luật pháp quốc tế. Trong khi đó, phía Mỹ và Colombia lên tiếng bảo vệ hành động này, cho rằng Cuba đang đe dọa các tuyến hàng hải và an ninh khu vực.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo\">BBC World</a>, <a href=\"https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss\">Al Jazeera</a>",
+            "<b>Chủ tịch Quốc hội Trần Thanh Mẫn chủ trì hội nghị tổng kết công tác Đảng bộ Quốc hội năm 2026:</b> Tại hội nghị, Chủ tịch Quốc hội biểu dương những thành tựu toàn diện của Đảng bộ trong năm đầu thực hiện Nghị quyết Đại hội XIV của Đảng và chuẩn bị cho các nhiệm vụ trọng tâm năm 2027. Ông yêu cầu toàn thể cán bộ, đảng viên giữ nghiêm kỷ luật, kỷ cương, đẩy mạnh ứng dụng trí tuệ nhân tạo (AI) và kỹ năng số, đồng thời lấy chất lượng thực thi nhiệm vụ làm thước đo đánh giá hiệu quả công việc.\n— Nguồn: <a href=\"https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-giu-nghiem-ky-cuong-lay-chat-luong-thuc-hien-de-danh-gia-102261229185554497.htm\">Báo Chính phủ</a>",
+            "<b>Nhà Vua Tây Ban Nha chỉ định lãnh đạo đảng Nhân dân thành lập chính phủ:</b> Quốc vương Tây Ban Nha Felipe VI đã chính thức giao nhiệm vụ cho ông Alberto Núñez Feijóo, lãnh đạo đảng Nhân dân (PP) theo đường lối bảo thủ, tiến hành thành lập chính phủ mới sau cuộc tổng tuyển cử. Đảng PP hiện dẫn đầu với 132 ghế tại Hạ viện nhưng vẫn cần đạt được các thỏa thuận liên minh để đảm bảo đa số phiếu tín nhiệm.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nha-vua-tay-ban-nha-chi-dinh-lanh-dao-dang-nhan-dan-thanh-lap-chinh-phu-post1157398.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
