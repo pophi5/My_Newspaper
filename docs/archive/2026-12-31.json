@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "date_display": "31/12/2026",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 31/12/2026",
+      "updated_display": "02:49 · 31/12/2026",
+      "time_short": "02:49",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 31/12/2026</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Nvidia đối mặt thách thức lớn khi quyền lực dần suy yếu trong lĩnh vực AI:</b> Giới phân tích ghi nhận những thay đổi lớn trên thị trường công nghệ và tài chính toàn cầu, trong đó vị thế độc tôn của Nvidia đang gặp thách thức từ các đối thủ và sự dịch chuyển trong chuỗi cung ứng chip AI.\n— Nguồn: <a href=\"https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html\">VnExpress Kinh doanh</a>",
+            "<b>CEO XPeng dự báo robot hình người sẽ mang lại lợi nhuận vượt trội:</b> Nhà sáng lập kiêm CEO XPeng He Xiaopeng nhận định mảng kinh doanh robot hình người, với dòng sản phẩm IRON chuẩn bị sản xuất hàng loạt vào tháng 1/2027, có thể tạo ra lợi nhuận lớn hơn mảng ô tô điện trong vòng 3 đến 4 năm tới.\n— Nguồn: <a href=\"https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/\">TechCrunch AI</a>",
+            "<b>Nghiên cứu công nghệ kết nối não bộ ghi dấu ấn với các chuyên gia huấn luyện thần kinh:</b> Giới khoa học y sinh tiếp tục thúc đẩy các dự án giao diện não - máy tính (BCI), trong đó các chuyên gia tại Đại học California, Davis phối hợp cùng tập đoàn BrainGate đã thực hiện thành công hàng chục phiên huấn luyện thuật toán dịch tín hiệu não thành lời nói cho bệnh nhân.\n— Nguồn: <a href=\"https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/\">MIT Technology Review</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Ngành Tài chính công bố 10 sự kiện nổi bật năm 2026:</b> Bộ Tài chính tổng kết năm 2026 với nhiều dấu ấn lịch sử khi thu ngân sách nhà nước lần đầu vượt mốc 3 triệu tỷ đồng (ước đạt 3.134 nghìn tỷ đồng), tổng kim ngạch xuất nhập khẩu cán mốc 1.000 tỷ USD và thị trường chứng khoán chính thức được nâng hạng.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/10-su-kien-noi-bat-cua-nganh-tai-chinh-hoan-thien-the-che-khoi-thong-nguon-luc-post1157607.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Kering CEO xin lỗi sau phát ngôn gây tranh cãi về khách hàng cao cấp của Gucci:</b> Giám đốc điều hành tập đoàn Kering Luca de Meo đã chính thức lên tiếng xin lỗi công khai sau khi đoạn ghi âm họp nội bộ rò rỉ cho thấy ông có những lời lẽ so sánh các khách hàng VIP chi tiêu lớn của Gucci giống như \"bò bị vắt sữa\".\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c68jj04n48meo\">BBC Business</a>, <a href=\"https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1\">Financial Times</a>",
+            "<b>Thủ tướng Chính phủ chỉ đạo thành lập cơ chế điều phối liên ngành nâng cao hiệu quả nguồn lực kinh tế:</b> Thủ tướng Chính phủ Lê Minh Hưng đã ký quyết định ban hành Quy chế làm việc của Ban Chỉ đạo Đề án xây dựng Nghị quyết thay thế Nghị quyết 39-NQ/TW, với Bộ Tài chính được giao làm cơ quan thường trực để điều phối nghiên cứu và đề xuất giải pháp.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/lap-co-che-dieu-phoi-lien-nganh-nang-cao-hieu-qua-su-dung-nguon-luc-nen-kinh-te-post1157599.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Thường trực Ban Bí thư Trần Cẩm Tú chủ trì Hội nghị giao ban công tác quý IV/2026:</b> Đồng chí Trần Cẩm Tú chủ trì hội nghị tổng kết các kết quả toàn diện của đất nước trong năm đầu tiên thực hiện Nghị quyết Đại hội XIV của Đảng, ghi nhận tăng trưởng kinh tế đạt mục tiêu trên 10% và thu ngân sách vượt kế hoạch gần 24%.\n— Nguồn: <a href=\"https://baochinhphu.vn/thuong-truc-ban-bi-thu-tran-cam-tu-chu-tri-hoi-nghi-giao-ban-cong-tac-quy-iv-2026-va-trien-khai-nhiem-vu-nam-2027-102261230212856816.htm\">Báo Chính phủ</a>",
+            "<b>Nga và Ukraine tiến hành trao đổi 700 tù binh tại Belarus trước thềm năm mới:</b> Bộ Quốc phòng Nga cho biết hai bên đã tiến hành trao đổi tổng cộng 700 tù binh theo công thức 350 đổi 350 tại cửa khẩu Novaya Guta (Belarus), trong khuôn khổ thỏa thuận ngoại giao quy mô lớn do Mỹ thúc đẩy.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/nga-va-ukraine-trao-doi-700-tu-binh-truoc-them-nam-moi-post1157606.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Chủ tịch Cuba khẳng định không bao giờ đầu hàng sau các sức ép từ Mỹ:</b> Phát biểu trước dư luận quốc tế, Chủ tịch Cuba tuyên bố đất nước sẽ không bao giờ \"quỳ gối trước đế quốc\" trong bối cảnh các diễn biến căng thẳng ngoại giao và quân sự leo thang.\n— Nguồn: <a href=\"https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html\">VnExpress Thế giới</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
