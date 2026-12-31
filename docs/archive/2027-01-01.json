@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-01",
+  "date_display": "01/01/2027",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 01/01/2027",
+      "updated_display": "03:03 · 01/01/2027",
+      "time_short": "03:03",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 01/01/2027</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>AI giải quyết các bài toán toán học phức tạp:</b> OpenAI đã triển khai các tác nhân AI sử dụng phương pháp \"tensor geometry\" để chinh phục giả thuyết Riemann và các bài toán đại số lớn, trong khi các chuyên gia toán học đánh giá cao năng lực xây dựng lý thuyết mới của hệ thống này dù cách tiếp cận còn nhiều điểm khác lạ. — Nguồn: <a href=\"https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\">TechCrunch AI</a>",
+            "<b>Làn sóng đóng cửa và thu hẹp các dự án AI:</b> Nền tảng Character.ai đã nộp đơn phá sản cùng với việc nhiều startup và sản phẩm AI đáng chú ý như Mem, Anything và Sitch lần lượt thông báo dừng hoạt động do áp lực tài chính và thị trường. — Nguồn: <a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\">TechCrunch AI</a>",
+            "<b>Giải mã bí ẩn về các khối \"bánh mỳ bản địa\" ở Amazon:</b> Các nhà khảo cổ học thuộc Đại học São Paulo đã phân tích 44 mẫu vật được tìm thấy tại Amazon và xác định chúng thực chất là những ổ bánh mỳ được chôn cất từ thế kỷ 13 để lưu trữ thay vì sự phát triển của vi nấm dưới lòng đất. — Nguồn: <a href=\"https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/\">Ars Technica</a>"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>Tổng thống Mỹ ký luật cấm xe hơi Trung Quốc:</b> Tổng thống Donald Trump đã chính thức phê chuẩn Đạo luật An ninh Xe kết nối, cấm hoàn toàn việc nhập khẩu, sản xuất và tiêu thụ xe hơi từ Trung Quốc cùng một số quốc gia khác cho đến năm 2042 nhằm bảo vệ ngành công nghiệp ô tô nội địa. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o\">BBC Business</a>",
+            "<b>TP.HCM lần đầu tiên thu ngân sách vượt mốc 1 triệu tỷ đồng:</b> Trong năm 2026, tổng thu ngân sách nhà nước trên địa bàn Thành phố Hồ Chí Minh đạt 1.001.158 tỷ đồng, tăng 25% so với năm trước và đặt mục tiêu thu hơn 1,1 triệu tỷ đồng cùng mức tăng trưởng GRDP trên 11% trong năm 2027. — Nguồn: <a href=\"https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong-post1157778.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Gỡ bỏ tạm hoãn xuất cảnh cho hơn 250.000 trường hợp:</b> Nhờ triển khai cơ chế liên thông dữ liệu giữa cơ quan thuế và lực lượng quản lý xuất nhập cảnh sau khi Nghị quyết số 51/2026/NQ-CP có hiệu lực, cả nước đã gỡ bỏ thông báo tạm hoãn xuất cảnh cho hơn 250.000 người nộp thuế. — Nguồn: <a href=\"https://www.vietnamplus.vn/go-tam-hoan-xuat-canh-ket-qua-cua-co-che-lien-thong-du-lieu-post1157767.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Hóa đơn năng lượng tại Anh dự kiến tiếp tục ở mức cao:</b> Cornwall Insight dự báo hóa đơn khí đốt và tiền điện của các hộ gia đình Anh sẽ giảm nhẹ chưa tới 1% (tương đương 18 bảng Anh) vào mùa xuân tới, giữ mức chi phí sinh hoạt gần với đỉnh điểm kể từ năm 2023. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cr1eegddg6ewo\">BBC Business</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Lãnh đạo đối lập Cuba được trả tự do sau 57 giờ bị giam giữ:</b> Tổ chức nhân quyền Cubalex xác nhận nhà hoạt động Manuel Cuesta Morua đã được phóng thích với khoản tiền phạt 7.000 peso Mexico và lệnh quản thúc tại gia vô thời hạn sau một chiến dịch trấn áp diện rộng sau các cuộc không kích của Mỹ. — Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss\">Al Jazeera</a>",
+            "<b>Hoãn diễu hành hoa hồng Rose Parade lịch sử tại California:</b> Lần đầu tiên trong 137 năm lịch sử, sự kiện diễu hành đón năm mới nổi tiếng tại Pasadena phải hoãn lại do ảnh hưởng nghiêm trọng của một cơn bão lớn gây mưa lũ và gió mạnh diện rộng tại bang California. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cm2kkvd35dldo\">BBC World</a>",
+            "<b>Việt Nam và cộng đồng quốc tế chào đón năm mới 2027:</b> Khắp các tỉnh thành trên cả nước cùng cộng đồng quốc tế đã tưng bừng tổ chức các chương trình nghệ thuật đếm ngược và màn bắn pháo hoa rực rỡ để chào đón năm mới 2027 với hy vọng hòa bình, ổn định và thịnh vượng. — Nguồn: <a href=\"https://www.vietnamplus.vn/phao-hoa-ruc-sang-bau-troi-ha-noi-trong-khoanh-khac-chao-nam-moi-2027-post1157788.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://www.vietnamplus.vn/the-gioi-chao-don-nam-moi-2027-voi-hy-vong-ve-hoa-binh-va-thinh-vuong-post1157784.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
