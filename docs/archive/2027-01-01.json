@@ -5,8 +5,8 @@
   "editions": {
     "sang": {
       "headline": "☀️ BẢN TIN SÁNG — 01/01/2027",
-      "updated_display": "03:03 · 01/01/2027",
-      "time_short": "03:03",
+      "updated_display": "12:22 · 01/01/2027",
+      "time_short": "12:22",
       "sections": [
         {
           "id": "overview",
@@ -23,9 +23,7 @@
           "icon": "🤖",
           "heading": "I. AI & Công nghệ",
           "items": [
-            "<b>AI giải quyết các bài toán toán học phức tạp:</b> OpenAI đã triển khai các tác nhân AI sử dụng phương pháp \"tensor geometry\" để chinh phục giả thuyết Riemann và các bài toán đại số lớn, trong khi các chuyên gia toán học đánh giá cao năng lực xây dựng lý thuyết mới của hệ thống này dù cách tiếp cận còn nhiều điểm khác lạ. — Nguồn: <a href=\"https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\">TechCrunch AI</a>",
-            "<b>Làn sóng đóng cửa và thu hẹp các dự án AI:</b> Nền tảng Character.ai đã nộp đơn phá sản cùng với việc nhiều startup và sản phẩm AI đáng chú ý như Mem, Anything và Sitch lần lượt thông báo dừng hoạt động do áp lực tài chính và thị trường. — Nguồn: <a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\">TechCrunch AI</a>",
-            "<b>Giải mã bí ẩn về các khối \"bánh mỳ bản địa\" ở Amazon:</b> Các nhà khảo cổ học thuộc Đại học São Paulo đã phân tích 44 mẫu vật được tìm thấy tại Amazon và xác định chúng thực chất là những ổ bánh mỳ được chôn cất từ thế kỷ 13 để lưu trữ thay vì sự phát triển của vi nấm dưới lòng đất. — Nguồn: <a href=\"https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/\">Ars Technica</a>"
+            "<i>Không có tin mới nổi bật trong khung giờ vừa qua.</i>"
           ]
         },
         {
@@ -34,10 +32,9 @@
           "icon": "📈",
           "heading": "II. Kinh tế & Tài chính",
           "items": [
-            "<b>Tổng thống Mỹ ký luật cấm xe hơi Trung Quốc:</b> Tổng thống Donald Trump đã chính thức phê chuẩn Đạo luật An ninh Xe kết nối, cấm hoàn toàn việc nhập khẩu, sản xuất và tiêu thụ xe hơi từ Trung Quốc cùng một số quốc gia khác cho đến năm 2042 nhằm bảo vệ ngành công nghiệp ô tô nội địa. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o\">BBC Business</a>",
-            "<b>TP.HCM lần đầu tiên thu ngân sách vượt mốc 1 triệu tỷ đồng:</b> Trong năm 2026, tổng thu ngân sách nhà nước trên địa bàn Thành phố Hồ Chí Minh đạt 1.001.158 tỷ đồng, tăng 25% so với năm trước và đặt mục tiêu thu hơn 1,1 triệu tỷ đồng cùng mức tăng trưởng GRDP trên 11% trong năm 2027. — Nguồn: <a href=\"https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong-post1157778.vnp\">VietnamPlus (TTXVN)</a>",
-            "<b>Gỡ bỏ tạm hoãn xuất cảnh cho hơn 250.000 trường hợp:</b> Nhờ triển khai cơ chế liên thông dữ liệu giữa cơ quan thuế và lực lượng quản lý xuất nhập cảnh sau khi Nghị quyết số 51/2026/NQ-CP có hiệu lực, cả nước đã gỡ bỏ thông báo tạm hoãn xuất cảnh cho hơn 250.000 người nộp thuế. — Nguồn: <a href=\"https://www.vietnamplus.vn/go-tam-hoan-xuat-canh-ket-qua-cua-co-che-lien-thong-du-lieu-post1157767.vnp\">VietnamPlus (TTXVN)</a>",
-            "<b>Hóa đơn năng lượng tại Anh dự kiến tiếp tục ở mức cao:</b> Cornwall Insight dự báo hóa đơn khí đốt và tiền điện của các hộ gia đình Anh sẽ giảm nhẹ chưa tới 1% (tương đương 18 bảng Anh) vào mùa xuân tới, giữ mức chi phí sinh hoạt gần với đỉnh điểm kể từ năm 2023. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cr1eegddg6ewo\">BBC Business</a>"
+            "<b>Mỹ nâng thuế nhập khẩu ô tô từ Canada lên 35%:</b> Tổng thống Donald Trump vừa ký sắc lệnh nâng thuế nhập khẩu xe hơi và linh kiện cốt lõi từ Canada từ 25% lên 35%, có hiệu lực sau một tuần, trong bối cảnh căng thẳng thương mại leo thang. Thủ tướng Canada Mark Carney đã lên tiếng chỉ trích mạnh mẽ động thái này là hoàn toàn bất hợp lý và vi phạm các nghĩa vụ theo thỏa thuận USMCA.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cxr556j571y1o\">BBC Business</a>, Financial Times",
+            "<b>Giá vàng thế giới năm 2026 ghi nhận mức giảm mạnh nhất kể từ 2013:</b> Khép lại năm 2026, giá vàng thế giới sụt giảm khoảng 17% do áp lực từ lạm phát dai dẳng và chính sách thắt chặt tiền tệ của các ngân hàng trung ương toàn cầu. Dù vậy, trong phiên giao dịch cuối năm 31/12, giá vàng giao ngay vẫn ghi nhận mức tăng 1,6%, chốt ở 3.579,68 USD/ounce.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/gia-vang-the-gioi-nam-2026-giam-manh-nhat-ke-tu-2013-post1157836.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Hà Nội đề xuất thí điểm thu gom rác thực phẩm đến năm 2035:</b> Sở Nông nghiệp và Môi trường Hà Nội đang lấy ý kiến về đồ án Quy hoạch quản lý chất thải rắn với tầm nhìn 100 năm, trong đó đề xuất thí điểm phân loại và thu gom riêng rác thực phẩm tại các chợ, siêu thị, nhà hàng, khách sạn từ nay đến 2035. Trong khi đó, việc phân loại rác thực phẩm tại hộ gia đình được đề xuất lùi mốc thực hiện về sau năm 2035 để chờ hoàn thiện chuỗi xử lý và hạ tầng công nghệ.\n— Nguồn: <a href=\"https://vnexpress.net/ha-noi-de-xuat-thi-diem-gom-rac-thuc-pham-tu-cho-nha-hang-den-2035-5162568.html\">VnExpress Kinh doanh</a>"
           ]
         },
         {
@@ -46,9 +43,9 @@
           "icon": "🌍",
           "heading": "III. Chính trị & Thế giới",
           "items": [
-            "<b>Lãnh đạo đối lập Cuba được trả tự do sau 57 giờ bị giam giữ:</b> Tổ chức nhân quyền Cubalex xác nhận nhà hoạt động Manuel Cuesta Morua đã được phóng thích với khoản tiền phạt 7.000 peso Mexico và lệnh quản thúc tại gia vô thời hạn sau một chiến dịch trấn áp diện rộng sau các cuộc không kích của Mỹ. — Nguồn: <a href=\"https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss\">Al Jazeera</a>",
-            "<b>Hoãn diễu hành hoa hồng Rose Parade lịch sử tại California:</b> Lần đầu tiên trong 137 năm lịch sử, sự kiện diễu hành đón năm mới nổi tiếng tại Pasadena phải hoãn lại do ảnh hưởng nghiêm trọng của một cơn bão lớn gây mưa lũ và gió mạnh diện rộng tại bang California. — Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cm2kkvd35dldo\">BBC World</a>",
-            "<b>Việt Nam và cộng đồng quốc tế chào đón năm mới 2027:</b> Khắp các tỉnh thành trên cả nước cùng cộng đồng quốc tế đã tưng bừng tổ chức các chương trình nghệ thuật đếm ngược và màn bắn pháo hoa rực rỡ để chào đón năm mới 2027 với hy vọng hòa bình, ổn định và thịnh vượng. — Nguồn: <a href=\"https://www.vietnamplus.vn/phao-hoa-ruc-sang-bau-troi-ha-noi-trong-khoanh-khac-chao-nam-moi-2027-post1157788.vnp\">VietnamPlus (TTXVN)</a>, <a href=\"https://www.vietnamplus.vn/the-gioi-chao-don-nam-moi-2027-voi-hy-vong-ve-hoa-binh-va-thinh-vuong-post1157784.vnp\">VietnamPlus (TTXVN)</a>"
+            "<b>Nga và Ukraine thực thi lệnh ngừng bắn dịp Năm mới và trao đổi tù nhân:</b> Trong ngày đầu tiên của lệnh ngừng bắn 48 giờ nhân dịp Năm mới 2027, Nga và Ukraine đã tiến hành trao đổi mỗi bên 350 tù binh. Đợt trao đổi diễn ra mặc dù hai bên vẫn cáo buộc lẫn nhau vi phạm thỏa thuận ngừng bắn sau một vụ tấn công bằng máy bay không người lái tại Kharkiv.\n— Nguồn: <a href=\"https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire\">France 24</a>",
+            "<b>Lãnh đạo Triều Tiên kêu gọi Cuba bảo vệ chủ quyền sau các cuộc không kích của Mỹ:</b> Nhà lãnh đạo Triều Tiên Kim Jong Un đã gửi thư chúc mừng nhân dịp kỷ niệm 68 năm cách mạng Cuba, trong đó bày tỏ sự ủng hộ và kêu gọi Chủ tịch Cuba Miguel Diaz-Canel kiên quyết bảo vệ chủ quyền đất nước trước các mối đe dọa từ Mỹ. Sự việc diễn ra sau khi Washington tiến hành các cuộc tấn công quân sự nhằm vào đảo quốc này.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss\">Al Jazeera</a>",
+            "<b>Tòa án Tối cao California chặn lệnh ân xá tử hình của Thống đốc Gavin Newsom:</b> Tòa án Tối cao bang California đã ra phán quyết chặn kế hoạch của Thống đốc sắp mãn nhiệm Gavin Newsom nhằm chuyển đổi toàn bộ 548 bản án tử hình tại bang này thành tù chung thân không ân xá. Đây là nỗ lực bất thành nhằm giảm nhẹ hình phạt cho quy mô tử tù lớn nhất tại Tây Bán cầu trước khi ông kết thúc nhiệm kỳ.\n— Nguồn: <a href=\"https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss\">Al Jazeera</a>"
           ]
         }
       ]
