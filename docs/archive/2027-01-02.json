@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-02",
+  "date_display": "02/01/2027",
+  "latest_edition": "sang",
+  "editions": {
+    "sang": {
+      "headline": "☀️ BẢN TIN SÁNG — 02/01/2027",
+      "updated_display": "03:13 · 02/01/2027",
+      "time_short": "03:13",
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Điểm tin",
+          "icon": "📰",
+          "heading": "Điểm tin nổi bật",
+          "items": [
+            "<b>☀️ BẢN TIN SÁNG — 02/01/2027</b>"
+          ]
+        },
+        {
+          "id": "ai",
+          "label": "AI & Công nghệ",
+          "icon": "🤖",
+          "heading": "I. AI & Công nghệ",
+          "items": [
+            "<b>Anthropic thừa nhận vô tình gửi dữ liệu chat và vị trí cho bên thứ ba:</b> Công ty trí tuệ nhân tạo Anthropic cho biết họ đã vô tình truyền dữ liệu hội thoại của người dùng và thông tin vị trí đến một bên thứ ba, làm dấy lên những lo ngại mới về quyền riêng tư dữ liệu. Sự cố này thu hút sự quan tâm lớn trong bối cảnh các công cụ AI ngày càng thâm nhập sâu vào đời sống hàng ngày.\n— Nguồn: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">The Verge</a>",
+            "<b>Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký tham gia các hoạt động năm 2027:</b> Cổng Thông tin điện tử Chính phủ thông báo mạng lưới chuyên gia trí tuệ nhân tạo Việt Nam trên toàn cầu chính thức mở cổng đăng ký để thu hút nguồn lực chất lượng cao tham gia các chương trình và sáng kiến công nghệ trọng điểm trong năm mới 2027.\n— Nguồn: <a href=\"https://baochinhphu.vn/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-tham-gia-cac-hoat-dong-nam-2027-10227010113464215.htm\">Báo Chính phủ (KH&amp;CN;)</a>",
+            "<b>Xu hướng mạng xã hội chuyển dịch sang thuật toán do người dùng tự kiểm soát bằng AI:</b> Các nền tảng mạng xã hội lớn như Threads, Instagram, TikTok và Bluesky đang triển khai các công cụ tích hợp trí tuệ nhân tạo, cho phép người dùng tự điều chỉnh và huấn luyện thuật toán đề xuất để kiểm soát nội dung hiển thị trên bảng tin cá nhân.\n— Nguồn: <a href=\"https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/\">TechCrunch AI</a>",
+            "<b>Nga chế tạo thành công hai máy tính lượng tử ngưỡng 100 qubit:</b> Các nhà khoa học Nga đã đạt được bước tiến lớn trong lĩnh vực công nghệ lượng tử khi chế tạo thành công hai hệ thống máy tính lượng tử đạt ngưỡng 100 qubit, đánh dấu mốc quan trọng trong cuộc đua phát triển năng lực tính toán siêu tốc.\n— Nguồn: VietnamPlus (TTXVN)"
+          ]
+        },
+        {
+          "id": "economy",
+          "label": "Kinh tế & Tài chính",
+          "icon": "📈",
+          "heading": "II. Kinh tế & Tài chính",
+          "items": [
+            "<b>RCEP đánh dấu cột mốc 5 năm hiệu lực, khẳng định vai trò trụ cột thương mại tự do:</b> Hiệp định Đối tác Kinh tế Toàn diện Khu vực (RCEP) chính thức kỷ niệm 5 năm có hiệu lực vào ngày 1/1/2027, tiếp tục khẳng định vai trò củng cố chuỗi cung ứng và thúc đẩy hợp tác đa phương tại khu vực châu Á - Thái Bình Dương trước các biến động toàn cầu.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/rcep-dong-luc-thuong-mai-khu-vuc-giua-song-gio-kinh-te-toan-cau-post1157939.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Hóa đơn năng lượng tại Anh tăng mạnh 26% do áp lực giá bán buôn:</b> Cơ quan quản lý năng lượng Ofgem của Anh vừa áp dụng mức giá trần mới, làm tăng hóa đơn năng lượng thêm 26% đối với các hộ gia đình sử dụng biểu phí biến đổi, trong bối cảnh giá khí đốt quốc tế leo thang vì xung đột tại Trung Đông.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo\">BBC Business</a>",
+            "<b>Ấn Độ miễn thuế lợi nhuận bất thường đối với mặt hàng dầu diesel xuất khẩu:</b> Chính phủ Ấn Độ đã quyết định hạ thuế lợi nhuận bất thường đối với dầu diesel xuất khẩu từ 0,5 rupee xuống mức 0 rupee/lít có hiệu lực ngay lập tức, nhằm linh hoạt điều chỉnh theo biến động giá dầu thô trên thị trường thế giới.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/an-do-mien-thue-loi-nhuan-bat-thuong-doi-voi-dau-diesel-xuat-khau-post1157935.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Ngày đầu năm mới 2027, Nghệ An khởi công các dự án lớn hàng nghìn tỷ đồng:</b> Tỉnh Nghệ An đã tổ chức lễ khởi công khu công nghiệp hơn 1.325 tỷ đồng cùng các dự án trọng điểm khác với tổng mức đầu tư vượt 8.500 tỷ đồng, tạo động lực thúc đẩy phát triển kinh tế địa phương ngay từ những ngày đầu năm.\n— Nguồn: <a href=\"https://vneconomy.vn/ngay-dau-nam-moi-nghe-an-khoi-cong-khu-cong-nghiep-hon-1325-ty-dong.htm\">VnEconomy</a>, <a href=\"https://baochinhphu.vn/ngay-dau-nam-moi-nghe-an-khoi-cong-hai-du-an-hon-8500-ty-dong-102270101111112972.htm\">Báo Chính phủ</a>"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Chính trị & Thế giới",
+          "icon": "🌍",
+          "heading": "III. Chính trị & Thế giới",
+          "items": [
+            "<b>Các cuộc không kích tại Dải Gaza làm 18 người thiệt mạng ngay đầu năm mới:</b> Các nguồn tin y tế và nhân chứng tại Dải Gaza cho biết các đợt oanh kích và pháo kích của Israel đã cướp đi sinh mạng của 18 người Palestine, trong đó có một gia đình 7 người thiệt mạng ngay sau thời điểm bước sang năm 2027.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o\">BBC World</a>",
+            "<b>Nổ xe tải tại khu vực Manhattan của New York khiến 8 người bị thương:</b> Một xe tải đã phát nổ tại khu vực East Village thuộc quận Manhattan (New York, Mỹ), làm 8 người bị thương với hai trường hợp trong tình trạng nghiêm trọng. Lực lượng chức năng cho biết ban đầu không tìm thấy dấu hiệu khủng bố hay có ý đồ phạm tội.\n— Nguồn: <a href=\"https://www.bbc.co.uk/news/articles/ck3008qlzrg3o\">BBC World</a>",
+            "<b>Ấn Độ trải qua năm nóng nhất trong lịch sử khí tượng:</b> Cục Khí tượng Ấn Độ (IMD) công bố năm 2026 là năm nóng nhất kể từ khi dữ liệu quan trắc bắt đầu được lưu trữ vào năm 1901, với nền nhiệt trung bình cao hơn mức bình thường 0,67 độ C và đi kèm nhiều hiện tượng thời tiết cực đoan trên diện rộng.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/an-do-trai-qua-nam-nong-nhat-trong-lich-su-khi-tuong-post1157930.vnp\">VietnamPlus (TTXVN)</a>",
+            "<b>Đại học Quốc gia Seoul tại Hàn Quốc tiếp tục hứng chịu tấn công mạng:</b> Hệ thống email của Đại học Quốc gia Seoul (SNU) vừa bị tin tặc xâm nhập vào ngày 30/12/2026 qua một công ty quản lý bên ngoài, làm rò rỉ dữ liệu cá nhân gồm họ tên, email và chuyên ngành của người dùng, dấy lên lo ngại lớn về an ninh mạng trong ngành giáo dục Hàn Quốc.\n— Nguồn: <a href=\"https://www.vietnamplus.vn/an-ninh-mang-dai-hoc-quoc-gia-seoul-han-quoc-lai-bi-tan-cong-post1157934.vnp\">VietnamPlus (TTXVN)</a>"
+          ]
+        }
+      ]
+    }
+  }
+}
